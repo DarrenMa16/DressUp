@@ -13,7 +13,7 @@ public struct StatEntry
     public float value;
 }
 
-[CreateAssetMenu(fileName = "ClothingData", menuName = "Clothes/ClothingData")]
+[CreateAssetMenu(fileName = "ClothingData", menuName = "Scriptable Objects/ClothingData")]
 public class Clothing : ScriptableObject
 {
     [Header("Name & Description")]
