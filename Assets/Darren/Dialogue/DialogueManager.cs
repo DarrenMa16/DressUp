@@ -5,6 +5,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using Ink.Runtime;
+using Ink.UnityIntegration;
 using TMPro;
 
 public class DialogueManager : MonoBehaviour
@@ -15,7 +16,8 @@ public class DialogueManager : MonoBehaviour
     TextArchitect architect;
     
     [Header("Ink File")]
-    public TextAsset inkFile;
+    //public TextAsset inkFile;
+    public InkFile inkFile;
 
     [Header("Choice UI")]
     public Transform choicePanel;
@@ -51,7 +53,7 @@ public class DialogueManager : MonoBehaviour
         }
 
         //Load Inky
-        story = new Story(inkFile.text);
+        story = new Story(inkFile.storyJson);
 
         // Connect Architect to your DialogueSystem text
         architect = new TextArchitect(DialogueSystem.instance.dialogueContainer.dialogueText);
