@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Beret
   itemDescription: 
-  itemOwned: 1
-  clothingType: 3
+  clothingType: 5
   style: 6
+  itemOwned: 1
   statEntries:
   - stat: 1
     value: 10

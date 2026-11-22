@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: HAC_Headphones
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Fluffy Hat
+  itemName: Headphones
   itemDescription: 
-  itemOwned: 1
-  clothingType: 3
+  clothingType: 0
   style: 4
+  itemOwned: 1
   statEntries:
   - stat: 0
     value: 5

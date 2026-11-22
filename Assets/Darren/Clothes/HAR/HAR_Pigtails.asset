@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Pigtails
   itemDescription: 
-  itemOwned: 1
-  clothingType: 3
+  clothingType: 1
   style: 1
+  itemOwned: 1
   statEntries:
   - stat: 0
     value: 20

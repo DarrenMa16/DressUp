@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Booty Shorts
   itemDescription: 
-  itemOwned: 1
-  clothingType: 1
+  clothingType: 3
   style: 1
+  itemOwned: 1
   statEntries:
   - stat: 1
     value: 15

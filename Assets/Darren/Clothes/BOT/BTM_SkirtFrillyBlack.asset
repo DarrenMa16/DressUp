@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Black Skirt Frilly
   itemDescription: 
-  itemOwned: 1
-  clothingType: 1
+  clothingType: 3
   style: 0
+  itemOwned: 1
   statEntries:
   - stat: 0
     value: 10

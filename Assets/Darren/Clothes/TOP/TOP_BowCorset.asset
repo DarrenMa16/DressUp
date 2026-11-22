@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Bow Corset
   itemDescription: 
-  itemOwned: 1
-  clothingType: 0
+  clothingType: 2
   style: 8
+  itemOwned: 1
   statEntries:
   - stat: 0
     value: 15

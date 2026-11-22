@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Baggy Jeans
   itemDescription: 
-  itemOwned: 1
-  clothingType: 1
+  clothingType: 3
   style: 4
+  itemOwned: 1
   statEntries:
   - stat: 1
     value: 5

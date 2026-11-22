@@ -17,10 +17,6 @@ public class ClosetManager : MonoBehaviour
     [SerializeField] private Transform slotContainer;
     [SerializeField] private ClothingType startingTab = ClothingType.Tops;
 
-    [Header("Input")]
-    [Tooltip("Set to None to disable keyboard toggling (e.g. if the closet is always visible).")]
-    [SerializeField] private KeyCode toggleKey = KeyCode.E;
-
     // Runtime state (the ScriptableObjects are never modified at runtime)
     private readonly HashSet<Clothing> owned = new HashSet<Clothing>();
     private readonly Dictionary<ClothingType, Clothing> equipped = new Dictionary<ClothingType, Clothing>();
@@ -29,12 +25,12 @@ public class ClosetManager : MonoBehaviour
     private readonly List<ClosetSlot> slotPool = new List<ClosetSlot>();
     private readonly List<Clothing> visibleItems = new List<Clothing>();
     private ClothingType currentTab;
-    private bool menuActive;
 
     // Events
     public event Action<Clothing> OnItemPurchased;
     public event Action<Clothing> OnItemEquipped;
     public event Action<Clothing> OnItemUnequipped;
+    public event Action<Clothing> OnItemSelected;
     public event Action<ClothingType> OnTabChanged;
 
     void Awake()
@@ -48,8 +44,6 @@ public class ClosetManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
-        // Use the asset's itemOwned flag as the STARTING state only.
-        // Writing to it at runtime would permanently modify the asset in the editor.
         foreach (var item in catalog)
         {
             if (item != null && item.itemOwned)
@@ -61,29 +55,14 @@ public class ClosetManager : MonoBehaviour
     {
         currentTab = startingTab;
         RefreshUI();
-
-        if (closetMenu != null)
-            menuActive = closetMenu.activeSelf;
     }
 
     void Update()
     {
-        if (toggleKey != KeyCode.None && Input.GetKeyDown(toggleKey))
-            ToggleCloset();
+        
     }
 
-    // ---------- Menu ----------
-
-    public void ToggleCloset()
-    {
-        menuActive = !menuActive;
-        closetMenu.SetActive(menuActive);
-
-        if (menuActive)
-            RefreshUI();
-    }
-
-    // ---------- Tabs ----------
+    // --- Tab Switching --- //
 
     public void SetTab(ClothingType type)
     {
@@ -92,9 +71,12 @@ public class ClosetManager : MonoBehaviour
         OnTabChanged?.Invoke(type);
     }
 
-    public ClothingType CurrentTab => currentTab;
+    public ClothingType CurrentTab
+    {
+        get { return currentTab; }
+    }
 
-    // ---------- Ownership ----------
+    // --- Ownership --- //
 
     public bool IsOwned(Clothing item) => item != null && owned.Contains(item);
 
@@ -111,7 +93,7 @@ public class ClosetManager : MonoBehaviour
         return true;
     }
 
-    // ---------- Equipping ----------
+    // --- Equipping --- //
 
     public bool IsEquipped(Clothing item) =>
         item != null && equipped.TryGetValue(item.clothingType, out var current) && current == item;
@@ -141,26 +123,29 @@ public class ClosetManager : MonoBehaviour
         RefreshUI();
     }
 
-    // ---------- Slot interaction ----------
+    // --- Slot interaction --- //
 
     private void OnSlotClicked(Clothing item)
     {
+        //See if item was selected
+        OnItemSelected?.Invoke(item);
+
+        //Not Owned = Shop Behaviour
         if (!IsOwned(item))
         {
-            // Not owned -> shop behavior.
-            // Later: open a "Buy for X?" popup here and call TryPurchase on confirm.
+            //Add in Pop Up to Confirm Purchase
             TryPurchase(item);
             return;
         }
 
-        // Owned -> closet behavior (click again to take it off)
+        //Owned = closet behavior (click again to take it off)
         if (IsEquipped(item))
             Unequip(item.clothingType);
         else
             Equip(item);
     }
 
-    // ---------- UI ----------
+    // --- UI --- //
 
     private void RefreshUI()
     {

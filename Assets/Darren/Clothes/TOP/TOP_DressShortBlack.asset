@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Black Short Dress
   itemDescription: 
-  itemOwned: 1
-  clothingType: 0
+  clothingType: 2
   style: 6
+  itemOwned: 1
   statEntries:
   - stat: 1
     value: 15
