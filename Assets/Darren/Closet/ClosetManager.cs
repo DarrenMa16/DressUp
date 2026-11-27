@@ -63,7 +63,6 @@ public class ClosetManager : MonoBehaviour
     }
 
     // --- Tab Switching --- //
-
     public void SetTab(ClothingType type)
     {
         currentTab = type;
@@ -105,7 +104,7 @@ public class ClosetManager : MonoBehaviour
     {
         if (!IsOwned(item)) return;
 
-        // Swapping: unequip whatever is in this slot first
+        //Swapping: unequip whatever is in this slot first
         if (equipped.TryGetValue(item.clothingType, out var previous) && previous != null && previous != item)
             OnItemUnequipped?.Invoke(previous);
 
@@ -155,7 +154,7 @@ public class ClosetManager : MonoBehaviour
             return;
         }
 
-        // 1. Filter the catalog by the current tab
+        //Filter the catalog by the current tab
         visibleItems.Clear();
         foreach (var item in catalog)
         {
@@ -163,11 +162,11 @@ public class ClosetManager : MonoBehaviour
                 visibleItems.Add(item);
         }
 
-        // 2. Make sure there are enough slots (pooled, never destroyed)
+        //Make sure there are enough slots
         while (slotPool.Count < visibleItems.Count)
             slotPool.Add(Instantiate(slotPrefab, slotContainer));
 
-        // 3. Bind visible items, hide the leftovers
+        //Bind visible items, hide the leftovers
         for (int i = 0; i < slotPool.Count; i++)
         {
             bool inUse = i < visibleItems.Count;
@@ -179,8 +178,8 @@ public class ClosetManager : MonoBehaviour
             slotPool[i].Bind(item, IsOwned(item), IsEquipped(item), OnSlotClicked);
         }
 
-        // 4. Make sure layout groups catch up if the menu is open
-        if (slotContainer is RectTransform rect && slotContainer.gameObject.activeInHierarchy)
-            LayoutRebuilder.ForceRebuildLayoutImmediate(rect);
+        //Make sure layout groups catch up if the menu is open
+        // if (slotContainer is RectTransform rect && slotContainer.gameObject.activeInHierarchy)
+        //     LayoutRebuilder.ForceRebuildLayoutImmediate(rect);
     }
 }

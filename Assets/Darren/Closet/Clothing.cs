@@ -2,8 +2,7 @@ using System;
 using UnityEngine;
 using System.Collections.Generic;
 
-public enum ClothingType { Face, Hair, Tops, Bottoms, Shoes, Accessories }
-public enum Style { Gothic_Lolita, Y2K, Alt, Basic, Street, Gothic, Formal, Ball, Princess }
+public enum ClothingType { Hair, Tops, Bottoms, Shoes, HeadAccess, FaceAccess, NeckAccess }
 public enum Stats { Cute, Cunty, Dark, Simple, Glamorous }
 
 [Serializable]
@@ -21,9 +20,8 @@ public class Clothing : ScriptableObject
     [TextArea(3, 6)]
     [SerializeField] public string itemDescription;
 
-    [Header("Category & Style")]
+    [Header("Category")]
     public ClothingType clothingType;
-    public Style style;
 
     [Header("Item Status")]
     public bool itemOwned;

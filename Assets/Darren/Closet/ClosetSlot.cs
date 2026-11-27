@@ -25,6 +25,7 @@ public class ClosetSlot : MonoBehaviour
 
     public Clothing Item { get; private set; }
 
+    //Called by ClosetManager every time the grid refreshes
     public void Bind(Clothing item, bool isOwned, bool isEquipped, Action<Clothing> onClick)
     {
         Item = item;
@@ -40,9 +41,11 @@ public class ClosetSlot : MonoBehaviour
                 iconImage.color = lockedColor;
         }
         
+        //Set the locked indicator depending on the isOwned status
         if(lockedIndicator != null)
             lockedIndicator.SetActive(!isOwned);
         
+        //Set the equipped indicator depending on the isEquipped status
         if(equippedIndicator != null)
             equippedIndicator.SetActive(isEquipped);
         
