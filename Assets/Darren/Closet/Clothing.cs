@@ -3,7 +3,7 @@ using UnityEngine;
 using System.Collections.Generic;
 
 public enum ClothingType { Hair, Tops, Bottoms, Shoes, HeadAccess, FaceAccess, NeckAccess }
-public enum Stats { Cute, Cunty, Dark, Simple, Glamorous }
+public enum Stats { Cute, Cunty, Dark, Simple, Glamourous }
 
 [Serializable]
 public struct StatEntry

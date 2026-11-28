@@ -22,7 +22,7 @@ public class ClosetSlot : MonoBehaviour
     [SerializeField] private Sprite cuntyIcon;
     [SerializeField] private Sprite darkIcon;
     [SerializeField] private Sprite simpleIcon;
-    [SerializeField] private Sprite glamorousIcon;
+    [SerializeField] private Sprite glamourousIcon;
 
     [Header("Colors")]
     [SerializeField] private Color ownedColor = Color.white;
@@ -106,7 +106,7 @@ public class ClosetSlot : MonoBehaviour
             case Stats.Cunty: return cuntyIcon;
             case Stats.Dark: return darkIcon;
             case Stats.Simple: return simpleIcon;
-            case Stats.Glamorous: return glamorousIcon;
+            case Stats.Glamourous: return glamourousIcon;
             default: return null;
         }
     }

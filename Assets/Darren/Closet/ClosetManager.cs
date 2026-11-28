@@ -108,6 +108,12 @@ public class ClosetManager : MonoBehaviour
         RefreshUI();
     }
 
+    // Returns a list of all currently equipped items
+    public List<Clothing> GetEquippedItems()
+    {
+        return new List<Clothing>(equipped.Values);
+    }
+
     public void Unequip(ClothingType type)
     {
         if (!equipped.TryGetValue(type, out var item) || item == null) return;
