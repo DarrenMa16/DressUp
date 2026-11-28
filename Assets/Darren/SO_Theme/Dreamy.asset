@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Dreamy
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
   theme: 7
-  themeDescription: 
+  themeDescription: A charming and delicate style that surprises you with its surreal cuteness.
   statEntries:
   - stat: 0
     value: 55

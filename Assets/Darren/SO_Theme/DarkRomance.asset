@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: DarkRomance
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
   theme: 0
-  themeDescription: 
+  themeDescription: Romanitc, classy, and surprisingly cute, a style that even Dracula would fall for.
   statEntries:
   - stat: 2
     value: 55

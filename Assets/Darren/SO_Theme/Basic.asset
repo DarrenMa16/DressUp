@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Basic
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
   theme: 3
-  themeDescription: 
+  themeDescription: A style that is versatile and understated, it's the foundation for many wardrobes.
   statEntries:
   - stat: 3
     value: 60

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Street
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
   theme: 4
-  themeDescription: 
+  themeDescription: Playful and stylish, a cool style that makes heads turn.
   statEntries:
   - stat: 1
     value: 50

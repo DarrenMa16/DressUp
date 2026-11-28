@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Sophisticated
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
   theme: 8
-  themeDescription: 
+  themeDescription: Effortlessly timeless, this is a style appreciated by those with refined tastes.
   statEntries:
   - stat: 4
     value: 55

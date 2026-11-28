@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Noir
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
   theme: 5
-  themeDescription: 
+  themeDescription: Glamourous with an edge, a style that draws from film noir with its contrasts and bold statements.
   statEntries:
   - stat: 2
     value: 60

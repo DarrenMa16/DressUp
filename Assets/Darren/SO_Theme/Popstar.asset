@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Popstar
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
   theme: 1
-  themeDescription: 
+  themeDescription: A trendy style that balances sexy and cute on the big stage.
   statEntries:
   - stat: 1
     value: 60

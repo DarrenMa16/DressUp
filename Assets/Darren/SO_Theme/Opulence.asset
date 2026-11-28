@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Opulence
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
   theme: 6
-  themeDescription: 
+  themeDescription: A style that carries a grand sense of allure, it is irresistably appealing.
   statEntries:
   - stat: 4
     value: 55

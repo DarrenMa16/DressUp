@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Alt
   m_EditorClassIdentifier: Assembly-CSharp::ThemeData
   theme: 2
-  themeDescription: 
+  themeDescription: Bold and sensual, it's a style that goes against conventions and is all the better for it.
   statEntries:
   - stat: 2
     value: 55

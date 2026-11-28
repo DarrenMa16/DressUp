@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -105,6 +106,25 @@ public class ClosetManager : MonoBehaviour
         //Check if something else is already worn in that category
         equipped[item.clothingType] = item;
         OnItemEquipped?.Invoke(item);
+        RefreshUI();
+    }
+
+    public void UnequipAll()
+    {
+        //Do nothing if there is nothing equipped
+        if(equipped.Count == 0) return;
+
+        //Copy the worn items first
+        //About to clear the dictionary
+        List<Clothing> worn = new List<Clothing>(equipped.Values);
+        equipped.Clear();
+
+        //Announce the removal of each item for listeners
+        for(int i = 0; i < worn.Count; i++)
+        {
+            OnItemUnequipped?.Invoke(worn[i]);
+        }
+
         RefreshUI();
     }
 

@@ -47,4 +47,9 @@ public class ThemeData : ScriptableObject
             return statsDictionary;
         }
     }
+
+    public List<StatEntry> StatEntries
+    {
+        get { return statEntries; }
+    }
 }
