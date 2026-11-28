@@ -249,6 +249,13 @@ MonoBehaviour:
   iconImage: {fileID: 6399780402316001460}
   stat1: {fileID: 7749814543450143079}
   stat2: {fileID: 3354933815440031490}
+  stat1Icon: {fileID: 6413153022813910464}
+  stat2Icon: {fileID: 8887942548666212930}
+  cuteIcon: {fileID: 21300000, guid: 8dcedb4158739452cac66f4f0be31dcc, type: 3}
+  cuntyIcon: {fileID: 21300000, guid: b69607eb2517a4be48b4df0de7cb897e, type: 3}
+  darkIcon: {fileID: 21300000, guid: e08c580412cfb4f2c8c2ad1f62f43813, type: 3}
+  simpleIcon: {fileID: 21300000, guid: 010c8e80b85014557a814d8f454940a0, type: 3}
+  glamorousIcon: {fileID: 21300000, guid: 351c1f86a57d0480793ce0d4169367ca, type: 3}
   ownedColor: {r: 1, g: 1, b: 1, a: 1}
   lockedColor: {r: 0.35, g: 0.35, b: 0.35, a: 1}
   lockedIndicator: {fileID: 0}

@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
+using System.Linq;
 
 [System.Serializable]
 public class ClosetSlot : MonoBehaviour
@@ -13,6 +14,15 @@ public class ClosetSlot : MonoBehaviour
     [SerializeField] private Image iconImage;
     [SerializeField] private TMP_Text stat1;
     [SerializeField] private TMP_Text stat2;
+    [SerializeField] private Image stat1Icon;
+    [SerializeField] private Image stat2Icon;
+
+    [Header("Stat Icons")]
+    [SerializeField] private Sprite cuteIcon;
+    [SerializeField] private Sprite cuntyIcon;
+    [SerializeField] private Sprite darkIcon;
+    [SerializeField] private Sprite simpleIcon;
+    [SerializeField] private Sprite glamorousIcon;
 
     [Header("Colors")]
     [SerializeField] private Color ownedColor = Color.white;
@@ -20,6 +30,7 @@ public class ClosetSlot : MonoBehaviour
 
     //Lock / Price Tag on Item
     [SerializeField] private GameObject lockedIndicator;
+    
     //Border / Checkmark to Show Item is Equipped
     [SerializeField] private GameObject equippedIndicator;
 
@@ -40,6 +51,8 @@ public class ClosetSlot : MonoBehaviour
             else
                 iconImage.color = lockedColor;
         }
+
+        ShowStats(item);
         
         //Set the locked indicator depending on the isOwned status
         if(lockedIndicator != null)
@@ -51,5 +64,50 @@ public class ClosetSlot : MonoBehaviour
         
         button.onClick.RemoveAllListeners();
         button.onClick.AddListener(() => onClick?.Invoke(item));
+    }
+
+    //Show item's 2 highest stats
+    private void ShowStats(Clothing item)
+    {
+        //Sort from highest to lowest
+        var topStats = item.stats.OrderByDescending(entry => entry.Value).Take(2).ToList();
+
+        //Stat 1
+        ShowStat(stat1Icon, stat1, topStats, 0);
+
+        //Stat2
+        ShowStat(stat2Icon, stat2, topStats, 1);
+    }
+
+    //Fills in one icon + text pair
+    //Hides them if the item has no stats
+    // -- List<KeyValuePair<Stats, float>> topStats: The list of the item's top stats, sorted from highest to lowest
+    private void ShowStat(Image icon, TMP_Text text, List<KeyValuePair<Stats, float>> topStats, int index)
+    {
+        bool hasStat = index < topStats.Count;
+
+        //Set the gameobject active it has a stat to show
+        icon.gameObject.SetActive(hasStat);
+        text.gameObject.SetActive(hasStat);
+
+        if(!hasStat) return;
+
+        //Fill in the icon and text with the stat's value
+        icon.sprite = GetStatIcon(topStats[index].Key);
+        text.text = topStats[index].Value.ToString("0.#");
+    }
+
+    //Picks the icon that matches the stat attribute
+    private Sprite GetStatIcon(Stats stat)
+    {
+        switch (stat)
+        {
+            case Stats.Cute: return cuteIcon;
+            case Stats.Cunty: return cuntyIcon;
+            case Stats.Dark: return darkIcon;
+            case Stats.Simple: return simpleIcon;
+            case Stats.Glamorous: return glamorousIcon;
+            default: return null;
+        }
     }
 }
