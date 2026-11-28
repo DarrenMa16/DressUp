@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Cunty Bob
   itemDescription: 
-  clothingType: 1
+  clothingType: 0
   itemOwned: 1
+  isEquipped: 0
   statEntries:
   - stat: 0
     value: 1

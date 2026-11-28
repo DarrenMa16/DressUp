@@ -16,6 +16,7 @@ MonoBehaviour:
   itemDescription: 
   clothingType: 2
   itemOwned: 1
+  isEquipped: 0
   statEntries:
   - stat: 0
     value: 11
@@ -27,5 +28,5 @@ MonoBehaviour:
     value: 3
   - stat: 4
     value: 6
-  icon: {fileID: 0}
+  icon: {fileID: -7490180441346702064, guid: 08bc94fad312e49fea879d1c5951e0ac, type: 3}
   itemModel: {fileID: 0}

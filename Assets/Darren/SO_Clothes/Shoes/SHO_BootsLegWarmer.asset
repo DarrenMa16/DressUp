@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Boots
   itemDescription: Warm, cute, and a nice little detail that shows you know how to brave the cold fashionably.
-  clothingType: 4
+  clothingType: 3
   itemOwned: 1
+  isEquipped: 0
   statEntries:
   - stat: 0
     value: 15

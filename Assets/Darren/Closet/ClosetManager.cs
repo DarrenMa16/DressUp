@@ -57,11 +57,6 @@ public class ClosetManager : MonoBehaviour
         RefreshUI();
     }
 
-    void Update()
-    {
-        
-    }
-
     // --- Tab Switching --- //
     public void SetTab(ClothingType type)
     {
@@ -93,7 +88,6 @@ public class ClosetManager : MonoBehaviour
     }
 
     // --- Equipping --- //
-
     public bool IsEquipped(Clothing item) =>
         item != null && equipped.TryGetValue(item.clothingType, out var current) && current == item;
 
@@ -102,12 +96,13 @@ public class ClosetManager : MonoBehaviour
 
     public void Equip(Clothing item)
     {
+        //Can't wear something you don't own
         if (!IsOwned(item)) return;
 
-        //Swapping: unequip whatever is in this slot first
         if (equipped.TryGetValue(item.clothingType, out var previous) && previous != null && previous != item)
             OnItemUnequipped?.Invoke(previous);
 
+        //Check if something else is already worn in that category
         equipped[item.clothingType] = item;
         OnItemEquipped?.Invoke(item);
         RefreshUI();
