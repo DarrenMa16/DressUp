@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: TOP_DressShortBlack
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Black Short Dress
-  itemDescription: 
+  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
   clothingType: 1
   itemOwned: 1
   isEquipped: 0

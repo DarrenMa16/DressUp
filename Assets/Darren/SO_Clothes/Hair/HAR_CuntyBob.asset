@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: HAR_CuntyBob
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Cunty Bob
-  itemDescription: 
+  itemDescription: A style meant to be worn with confidance, it makes you 10x more attractive.
   clothingType: 0
   itemOwned: 1
   isEquipped: 0
@@ -21,10 +21,10 @@ MonoBehaviour:
   - stat: 0
     value: 1
   - stat: 1
+    value: 5
+  - stat: 2
     value: 2
   - stat: 3
-    value: 6
-  - stat: 4
     value: 1
   icon: {fileID: 0}
   itemModel: {fileID: 0}

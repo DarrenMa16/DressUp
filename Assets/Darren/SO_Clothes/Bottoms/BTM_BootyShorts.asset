@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: BTM_BootyShorts
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Booty Shorts
-  itemDescription: 
+  itemDescription: Don't be shy, show some cheek! Just not too much, or it'll cause a scandal...
   clothingType: 2
   itemOwned: 1
   isEquipped: 0
   statEntries:
   - stat: 0
-    value: 10
+    value: 2
+  - stat: 1
+    value: 13
   - stat: 2
-    value: 9
+    value: 8
   - stat: 3
-    value: 4
-  - stat: 4
-    value: 5
+    value: 3
   icon: {fileID: 21300000, guid: 612b341accb9a4a7c8c63a90bbea1f81, type: 3}
   itemModel: {fileID: 0}

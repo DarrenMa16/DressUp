@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: TOP_BowCorset
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Bow Corset
-  itemDescription: 
+  itemDescription: A classic vibe with a cutesy twist.
   clothingType: 1
   itemOwned: 1
   isEquipped: 0

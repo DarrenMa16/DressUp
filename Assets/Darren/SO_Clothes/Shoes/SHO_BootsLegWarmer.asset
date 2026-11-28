@@ -19,10 +19,12 @@ MonoBehaviour:
   isEquipped: 0
   statEntries:
   - stat: 0
-    value: 15
-  - stat: 1
-    value: 5
+    value: 7
+  - stat: 2
+    value: 2
   - stat: 3
-    value: 5
+    value: 8
+  - stat: 4
+    value: 1
   icon: {fileID: 21300000, guid: a5fda6b1e419b43899f9e22be6b5e83f, type: 3}
   itemModel: {fileID: 0}

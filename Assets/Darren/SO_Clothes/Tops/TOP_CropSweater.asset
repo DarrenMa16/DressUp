@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: TOP_CropSweater
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Crop Sweater
-  itemDescription: 
+  itemDescription: It's not just cute, but it'll keep you warm too.
   clothingType: 1
   itemOwned: 1
   isEquipped: 0

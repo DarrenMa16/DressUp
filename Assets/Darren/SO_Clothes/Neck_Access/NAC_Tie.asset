@@ -16,12 +16,13 @@ MonoBehaviour:
   itemDescription: Perfect for formals and pulling off that put-together look.
   clothingType: 6
   itemOwned: 1
+  isEquipped: 0
   statEntries:
   - stat: 1
     value: 1
   - stat: 2
-    value: 3
-  - stat: 4
     value: 1
+  - stat: 4
+    value: 3
   icon: {fileID: 0}
   itemModel: {fileID: 0}

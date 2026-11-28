@@ -13,14 +13,16 @@ MonoBehaviour:
   m_Name: HAR_Pigtails
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Pigtails
-  itemDescription: 
+  itemDescription: Cutesy and youthful, perfect for when you want a charming look.
   clothingType: 0
   itemOwned: 1
   isEquipped: 0
   statEntries:
   - stat: 0
-    value: 5
+    value: 4
   - stat: 3
-    value: 5
+    value: 3
+  - stat: 4
+    value: 1
   icon: {fileID: 0}
   itemModel: {fileID: 0}

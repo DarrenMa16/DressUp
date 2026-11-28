@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: BTM_LeggingsStriped
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Stripped Leggings
-  itemDescription: 
+  itemDescription: Simple, yet adds a cute touch to your outfit.
   clothingType: 2
   itemOwned: 1
   isEquipped: 0
