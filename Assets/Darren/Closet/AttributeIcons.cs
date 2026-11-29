@@ -1,6 +1,7 @@
 using UnityEngine;
 
-public class AttributeIcons : MonoBehaviour
+[CreateAssetMenu(fileName = "AttributesIcon", menuName = "Scriptable Objects/AttributeIcons")]
+public class AttributeIcons : ScriptableObject
 {
     [Header("Stat Icons")]
     [SerializeField] private Sprite cuteIcon;
