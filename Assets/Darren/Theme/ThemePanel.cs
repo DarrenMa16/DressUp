@@ -37,8 +37,7 @@ public class ThemePanel : MonoBehaviour
     {
         //Replace '_' with a ' ' (Space)
         //Dark_Romance = "Dark Romance"
-        theme.theme.ToString().Replace('_', ' ');
-        themeNameText.text = theme.theme.ToString();
+        themeNameText.text = theme.theme.ToString().Replace('_', ' ');
         themeDescriptionText.text = theme.themeDescription;
 
         //Use ShowStat to output both icon & text
