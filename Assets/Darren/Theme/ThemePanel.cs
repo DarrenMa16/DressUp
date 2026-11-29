@@ -6,11 +6,14 @@ public class ThemePanel : MonoBehaviour
 {
     [Header("Source")]
     [SerializeField] private MiniGame miniGame;
+    [SerializeField] private AttributeIcons icons;
 
     [Header("Theme Panel")]
     [SerializeField] private TMP_Text themeNameText;
     [SerializeField] private TMP_Text mainStatText;
+    [SerializeField] private Image mainStatImage;
     [SerializeField] private TMP_Text secondaryStatText;
+    [SerializeField] private Image secondaryStatImage;
     [SerializeField] private TMP_Text themeDescriptionText;
 
     void Start()
@@ -38,20 +41,27 @@ public class ThemePanel : MonoBehaviour
         themeNameText.text = theme.theme.ToString();
         themeDescriptionText.text = theme.themeDescription;
 
-        //1st Entry on Asset is main stat
-        //2nd Entry on Asset is secondary
-        mainStatText.text = FormatStat(theme, 0);
-        secondaryStatText.text = FormatStat(theme, 1);
+        //Use ShowStat to output both icon & text
+        ShowStat(theme, 0, mainStatImage, mainStatText);
+        ShowStat(theme, 1, secondaryStatImage, secondaryStatText);
     }
 
-    private string FormatStat(ThemeData theme, int index)
+    private void ShowStat(ThemeData theme, int position, Image icon, TMP_Text text)
     {
-        //Theme doesn't have a stat at this position
-        if(index >= theme.StatEntries.Count) return "";
+        //Theme has no stats at this posiiton -> hide the stats
+        if(position >= theme.StatEntries.Count)
+        {
+            icon.gameObject.SetActive(false);
+            text.gameObject.SetActive(false);
+        }
 
-        StatEntry entry = theme.StatEntries[index];
+        //First entry on the asset = main stat
+        StatEntry entry = theme.StatEntries[position];
 
-        //Output in correct format
-        return $"{entry.stat}: {entry.value:0.#}%";
+        icon.gameObject.SetActive(true);
+        text.gameObject.SetActive(true);
+
+        icon.sprite = icons.GetStatIcon(entry.stat);
+        text.text = $"{entry.stat}: {entry.value:0.#}%";
     }
 }

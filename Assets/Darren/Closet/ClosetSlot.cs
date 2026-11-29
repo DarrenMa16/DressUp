@@ -9,6 +9,9 @@ using System.Linq;
 [System.Serializable]
 public class ClosetSlot : MonoBehaviour
 {
+    [Header("Scripts")]
+    [SerializeField] private AttributeIcons icons;
+
     [Header("References")]
     [SerializeField] private Button button;
     [SerializeField] private Image iconImage;
@@ -16,13 +19,6 @@ public class ClosetSlot : MonoBehaviour
     [SerializeField] private TMP_Text stat2;
     [SerializeField] private Image stat1Icon;
     [SerializeField] private Image stat2Icon;
-
-    [Header("Stat Icons")]
-    [SerializeField] private Sprite cuteIcon;
-    [SerializeField] private Sprite cuntyIcon;
-    [SerializeField] private Sprite darkIcon;
-    [SerializeField] private Sprite simpleIcon;
-    [SerializeField] private Sprite glamourousIcon;
 
     [Header("Colors")]
     [SerializeField] private Color ownedColor = Color.white;
@@ -93,21 +89,7 @@ public class ClosetSlot : MonoBehaviour
         if(!hasStat) return;
 
         //Fill in the icon and text with the stat's value
-        icon.sprite = GetStatIcon(topStats[index].Key);
+        icon.sprite = icons.GetStatIcon(topStats[index].Key);
         text.text = topStats[index].Value.ToString("0.#");
-    }
-
-    //Picks the icon that matches the stat attribute
-    private Sprite GetStatIcon(Stats stat)
-    {
-        switch (stat)
-        {
-            case Stats.Cute: return cuteIcon;
-            case Stats.Cunty: return cuntyIcon;
-            case Stats.Dark: return darkIcon;
-            case Stats.Simple: return simpleIcon;
-            case Stats.Glamourous: return glamourousIcon;
-            default: return null;
-        }
     }
 }
