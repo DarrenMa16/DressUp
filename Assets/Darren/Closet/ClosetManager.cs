@@ -89,11 +89,27 @@ public class ClosetManager : MonoBehaviour
     }
 
     // --- Equipping --- //
-    public bool IsEquipped(Clothing item) =>
-        item != null && equipped.TryGetValue(item.clothingType, out var current) && current == item;
 
-    public Clothing GetEquipped(ClothingType type) =>
-        equipped.TryGetValue(type, out var item) ? item : null;
+    //What is worn in this category?
+    //Check the dictionary has an entry for this category
+    //Ex. Head Accessory
+    //Return null if nothing is found
+    public Clothing GetEquipped(ClothingType type)
+    {
+        if(equipped.ContainsKey(type))
+            return equipped[type];
+        
+        return null;
+    }
+
+    //Is this exact item being worn?
+    //What's worn in this item's category & check whether that is the item
+    public bool IsEquipped(Clothing item)
+    {
+        if(item == null) return false;
+
+        return GetEquipped(item.clothingType) == item;
+    }
 
     public void Equip(Clothing item)
     {

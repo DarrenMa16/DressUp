@@ -7,9 +7,15 @@ public class MiniGame : MonoBehaviour
     [Header("Reference")]
     [SerializeField] public ClosetManager closetManager;
 
+
     [SerializeField] private List<ThemeData> themes = new List<ThemeData>();
     public ThemeData CurrentTheme { get; private set; }
     public event Action<ThemeData> OnThemeChosen;
+
+    void Start()
+    {
+        StartRound();
+    }
 
     public void StartRound()
     {
@@ -22,13 +28,38 @@ public class MiniGame : MonoBehaviour
 
     public void ConfirmOutfit()
     {
-        //Refuse to continue unless all slots are filled
-        //1 of Each Item & 2/3 Accessory Slots
+        //Ensure there is a theme
+        if (CurrentTheme == null)
+        {
+            Debug.LogWarning("No theme has been chosen yet!");
+            return;
+        }
 
-        Debug.Log("Outfit Confirmed");
+        //Make a list and fill it with all the currently equipped items
+        List<Clothing> outfit = ClosetManager.Instance.GetEquippedItems();
         
+        //Nothing worn -> don't score it
+        if(outfit.Count == 0) {
+            Debug.Log("Wear something before confirming!");
+            return;
+        }
+
+        //Theme Matching
+        var outfitStats = ScoreCalculator.GetOutfitStats(outfit);
+        var outfitShares = ScoreCalculator.Normalise(outfitStats);
+        var themeShares = ScoreCalculator.Normalise(CurrentTheme.stats);
+        float themeMatch = ScoreCalculator.DistributionMatch(outfitShares, themeShares);
+
+        //Clothing Score
+        float clothingPoints = ScoreCalculator.CalculateClothingPoints(outfit);
+        float clothingScore = clothingPoints / 100f * 40f;
+
         //Return the score
-        Debug.Log("");
+        Debug.Log($"Theme match: {themeMatch * 100f:0}%");
+        Debug.Log($"Clothing points: {clothingPoints}, clothing score: {clothingScore}");
+
+        //Last Step - Start Next Round
+        StartRound();
     }
 
     private void PickRandomTheme()

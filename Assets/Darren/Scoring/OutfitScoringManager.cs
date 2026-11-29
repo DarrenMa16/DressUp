@@ -4,6 +4,9 @@ using System;
 
 public class OutfitScoringManager : MonoBehaviour
 {
+    [Header("Reference")]
+    [SerializeField] public ClosetManager closetManager;
+
     [Header("Scoring")]
     float totalScore = 0f;
     private Dictionary<Stats, float> GetOutfitStats = new Dictionary<Stats, float>();
