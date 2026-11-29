@@ -6,6 +6,7 @@ using UnityEngine;
 public static class ScoreCalculator
 {
     [Header("Clothing Item Max Stats")]
+    public const float MaxStatTotal = 100f;
     private const float topsMax = 30f;
     private const float bottomsMax = 30f;
     private const float shoesMax = 20f;
@@ -13,6 +14,11 @@ public static class ScoreCalculator
     private const float headAccessMax = 5f;
     private const float neckAccessMax = 5f;
     private const float faceAccessMax = 5f;
+
+    [Header("Theme Check")]
+    public const float primaryAttributeBonus = 25f;
+    public const float secondaryAttributeBonus = 10f;
+    public const float tertiaryAttributeBonus = 5f;
 
     //Get Outfit Stats
         //Adds up each stat across every worn item
@@ -160,6 +166,23 @@ public static class ScoreCalculator
 
     //Client Request
     // DO LATER
+
+    //How well outfit meets one of the client's targets, out of maxPoints
+    public static float AttributeScore(Dictionary<Stats, float> outfitStats, Stats stat, float target, float maxPoints)
+    {
+        //Client didn't ask for any stats here so give full marks
+        if(target <= 0f)
+            return maxPoints;
+        
+        //How much of this stat does the outfit have?
+        float amount = 0f;
+
+        if(outfitStats.ContainsKey(stat))
+            amount = outfitStats[stat];
+        
+        //Min(amount / target, 1) * max points
+        return Mathf.Min(amount / target, 1f) * maxPoints;
+    }
 
     //Total Scoring
         //Base Score = Clothing Score + Primary Score + Secondary Score + Tertiary Score

@@ -38,7 +38,7 @@ public class CharacterDresser : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning($"No model found for {item.name} in {clothesRoot.name}");
+            //Debug.LogWarning($"No model found for {item.name} in {clothesRoot.name}");
         }
     }
 }

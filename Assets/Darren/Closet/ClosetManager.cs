@@ -187,7 +187,7 @@ public class ClosetManager : MonoBehaviour
     {
         if (slotContainer == null || slotPrefab == null)
         {
-            Debug.LogError("ClosetManager: slotContainer or slotPrefab is not assigned!");
+            //Debug.LogError("ClosetManager: slotContainer or slotPrefab is not assigned!");
             return;
         }
 
