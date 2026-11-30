@@ -61,6 +61,9 @@ public class ThemePanel : MonoBehaviour
         text.gameObject.SetActive(true);
 
         icon.sprite = icons.GetStatIcon(entry.stat);
-        text.text = $"{entry.stat}: {entry.value:0.#}%";
+        text.text = $"{entry.stat}";
+
+        //Text with percentage
+        //text.text = $"{entry.stat}: {entry.value:0.#}%";
     }
 }

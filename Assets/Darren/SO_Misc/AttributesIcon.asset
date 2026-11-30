@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 18807d736e8db46de90cb65984942b52, type: 3}
   m_Name: AttributesIcon
   m_EditorClassIdentifier: Assembly-CSharp::AttributeIcons
-  cuteIcon: {fileID: 21300000, guid: 8dcedb4158739452cac66f4f0be31dcc, type: 3}
-  cuntyIcon: {fileID: 21300000, guid: b69607eb2517a4be48b4df0de7cb897e, type: 3}
-  darkIcon: {fileID: 21300000, guid: e08c580412cfb4f2c8c2ad1f62f43813, type: 3}
-  simpleIcon: {fileID: 21300000, guid: 010c8e80b85014557a814d8f454940a0, type: 3}
-  glamourousIcon: {fileID: 21300000, guid: 351c1f86a57d0480793ce0d4169367ca, type: 3}
+  cuteIcon: {fileID: 8393649927468083019, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+  cuntyIcon: {fileID: -1037070460, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+  darkIcon: {fileID: 734227264, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+  simpleIcon: {fileID: 380708601, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+  glamourousIcon: {fileID: -1625014224, guid: c935ecde2d815479e801ca12fc631495, type: 3}
