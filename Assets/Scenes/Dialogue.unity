@@ -526,7 +526,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ef26d446097a4ef6a03d13b30a0c6f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
-  inkFile: {fileID: 6231892579173505729, guid: c878891e1b83d3d41b79009da873ccdf, type: 3}
+  inkFile: {fileID: 6231892579173505729, guid: fbe7f0c5ab74fff40abbdf4e567204ea, type: 3}
   choicePanel: {fileID: 1787404552}
   choiceButtonPrefab: {fileID: 1901438327551193338, guid: ed14d15bc8bd84e6cbe72065f3eebcca, type: 3}
   dialogueRoot: {fileID: 981195155}
