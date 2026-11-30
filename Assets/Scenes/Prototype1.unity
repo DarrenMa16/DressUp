@@ -585,7 +585,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MiniGame
   closetManager: {fileID: 376532875}
-  scorePanel: {fileID: 0}
+  soundManager: {fileID: 1853819860}
   themes:
   - {fileID: 11400000, guid: 2c307188702334d2eae06112f287018d, type: 2}
   - {fileID: 11400000, guid: 8304aefd47fd4416495ac4e630643292, type: 2}
@@ -1577,6 +1577,18 @@ MonoBehaviour:
       - m_Target: {fileID: 1386493364}
         m_TargetAssemblyTypeName: ScorePanel, Assembly-CSharp
         m_MethodName: ClosePanel
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1853819860}
+        m_TargetAssemblyTypeName: SoundManager, Assembly-CSharp
+        m_MethodName: PlayButtonPress
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -6277,11 +6289,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
   snd_DressupMusic: {fileID: 8300000, guid: c273097441e544df7876325af2874b2a, type: 3}
-  musicVolume: 0.5
+  musicVolume: 0.7
   snd_ButtonPress: {fileID: 8300000, guid: bc5065f122a9e4525bf7ef5ff1d30b62, type: 3}
   buttonVolume: 0.4
   snd_EquipItem: {fileID: 8300000, guid: 9f08edd9adf974858bec7a9da0c57de5, type: 3}
   equipVolume: 0.45
+  snd_GoodScore: {fileID: 8300000, guid: 570b262bc4fdd409da245acfddadbdb6, type: 3}
+  goodScoreVolume: 0.7
+  snd_BadScore: {fileID: 8300000, guid: 1b04a9f377d7645b287fe5f787d57544, type: 3}
+  badScoreVolume: 0.7
+  normalVolume: 1
+  loweredVolume: 0.25
+  fadeDuration: 0.3
 --- !u!82 &1853819861
 AudioSource:
   m_ObjectHideFlags: 0

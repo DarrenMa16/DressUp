@@ -30,7 +30,7 @@ public class ScorePanel : MonoBehaviour
     //MiniGame will call this function when Invoke is called
     public void ShowScore(ScoreBreakdown score)
     {
-        Debug.Log("ShowScore was called!");
+        //Debug.Log("ShowScore was called!");
 
         scoreText.text = "Score: " + score.finalScore.ToString("0");
 

@@ -13,6 +13,9 @@ public static class ScoreCalculator
     public const float tertiaryMax = 5f;
     public const float themeBonusMax = 0.10f;
 
+    [Header("Score Tier Variables")]
+    public const float goodScoreMin = 70;
+
     [Header("Clothing Item Max Stats")]
     private const float topsMax = 30f;
     private const float bottomsMax = 30f;
@@ -230,5 +233,18 @@ public static class ScoreCalculator
     public static float CalculateFinalScore(float baseScore, float totalBonus)
     {
         return Mathf.Round(baseScore * (1f + totalBonus));
+    }
+
+    //Good or Bad Score
+    public static bool GoodScore(float finalScore)
+    {
+        if(finalScore >= goodScoreMin)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 }

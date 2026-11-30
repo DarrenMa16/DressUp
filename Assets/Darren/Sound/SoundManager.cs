@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 [RequireComponent(typeof(AudioSource))]
 public class SoundManager : MonoBehaviour
@@ -8,15 +9,28 @@ public class SoundManager : MonoBehaviour
     [Header("BG Music")]
     [SerializeField] private AudioClip snd_DressupMusic;
     [Range(0f, 1f)]
-    [SerializeField] private float musicVolume = 0.5f;
+    [SerializeField] private float musicVolume = 0.7f;
 
     [Header("SFX")]
     [SerializeField] private AudioClip snd_ButtonPress;
     [Range(0f, 1f)]
-    [SerializeField] private float buttonVolume = 0.5f;
+    [SerializeField] private float buttonVolume = 0.4f;
     [SerializeField] private AudioClip snd_EquipItem;
     [Range(0f, 1f)]
-    [SerializeField] private float equipVolume = 0.5f;
+    [SerializeField] private float equipVolume = 0.4f;
+    [SerializeField] private AudioClip snd_GoodScore;
+    [Range(0f, 1f)]
+    [SerializeField] private float goodScoreVolume = 0.4f;
+    [SerializeField] private AudioClip snd_BadScore;
+    [Range(0f, 1f)]
+    [SerializeField] private float badScoreVolume = 0.4f;
+
+    [Header("Music Settings")]
+    [SerializeField] private float normalVolume = 0.7f;
+    [SerializeField] private float loweredVolume = 0.1f;
+    [SerializeField] private float fadeDuration = 0.3f;
+
+    private Coroutine volumeCoroutine;
 
     private AudioSource musicSource;
 
@@ -71,5 +85,56 @@ public class SoundManager : MonoBehaviour
     {
         musicSource.PlayOneShot(snd_EquipItem);
         musicSource.volume = equipVolume;
+    }
+
+    public void PlayGoodScore()
+    {
+        musicSource.PlayOneShot(snd_GoodScore);
+        musicSource.volume = goodScoreVolume;
+
+        if(volumeCoroutine != null)
+            StopCoroutine(volumeCoroutine);
+
+        volumeCoroutine = StartCoroutine(LowerMusicVolume(snd_GoodScore.length));
+    }
+
+    public void PlayBadScore()
+    {
+        musicSource.PlayOneShot(snd_GoodScore);
+        musicSource.volume = goodScoreVolume;
+
+        if(volumeCoroutine != null)
+            StopCoroutine(volumeCoroutine);
+
+        volumeCoroutine = StartCoroutine(LowerMusicVolume(snd_GoodScore.length));
+    }
+
+    private IEnumerator LowerMusicVolume(float duration)
+    {
+        //Lower music volume
+        yield return StartCoroutine(FadeMusic(loweredVolume));
+
+        //Wait for SFX to finish
+        yield return new WaitForSeconds(duration);
+
+        //Restore Music Volume
+        yield return StartCoroutine(FadeMusic(normalVolume));
+    }
+
+    private IEnumerator FadeMusic(float targetVolume)
+    {
+        float startVolume = musicSource.volume;
+        float elapsed = 0f;
+
+        while(elapsed < fadeDuration)
+        {
+            elapsed += Time.deltaTime;
+
+            musicSource.volume = Mathf.Lerp(startVolume, targetVolume, elapsed / fadeDuration);
+
+            yield return null;
+        }
+        
+        musicSource.volume = targetVolume;
     }
 }

@@ -6,7 +6,7 @@ public class MiniGame : MonoBehaviour
 {
     [Header("Reference")]
     [SerializeField] public ClosetManager closetManager;
-    [SerializeField] public ScorePanel scorePanel;
+    [SerializeField] public SoundManager soundManager;
     [SerializeField] private List<ThemeData> themes = new List<ThemeData>();
     [SerializeField] private ScoreTierData tierData;
 
@@ -86,12 +86,19 @@ public class MiniGame : MonoBehaviour
 
         Debug.Log($"TOTAL SCORE: {score.finalScore} TIER: {score.tier.tierName}");
 
+        //Temporary Sound Placement
+        if (ScoreCalculator.GoodScore(score.finalScore))
+        {
+            soundManager.PlayGoodScore();
+        }
+        else
+        {
+            soundManager.PlayBadScore();
+        }
+
         //Hand the numbers to the UI
         LastScore = score;
         OnOutfitScored?.Invoke(score);
-
-        //Turn on UI Screen
-        //scorePanel.ShowScore(score);
 
         //Last Step - Start Next Round
         StartRound();
