@@ -3,7 +3,9 @@ using UnityEngine;
 // Holds every number from one scored outfit, so a UI panel can display them
 public class ScoreBreakdown
 {
+    [Header("Reference")]
     public ThemeData theme;
+    public ScoreTier tier;
 
     // Which stats were primary, secondary and tertiary (for labels and icons)
     public Stats primaryStat;

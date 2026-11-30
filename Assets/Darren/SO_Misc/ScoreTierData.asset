@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 610e40d15faa54449a6c9460440c8d60, type: 3}
+  m_Name: ScoreTierData
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreTierData
+  tiers:
+  - tierName: Absolutely Iconic
+    minScore: 99
+  - tierName: Iconic
+    minScore: 96
+  - tierName: Outstanding
+    minScore: 90
+  - tierName: Good
+    minScore: 85
+  - tierName: Pretty Good
+    minScore: 80
+  - tierName: Decent
+    minScore: 70
+  - tierName: Acceptable
+    minScore: 65
+  - tierName: Mediocore
+    minScore: 60
+  - tierName: Disappointing
+    minScore: 50
+  - tierName: Disaster
+    minScore: 40
+  - tierName: Absolute Disaster
+    minScore: 0

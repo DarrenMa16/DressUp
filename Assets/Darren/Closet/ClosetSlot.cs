@@ -11,6 +11,7 @@ public class ClosetSlot : MonoBehaviour
 {
     [Header("Scripts")]
     [SerializeField] private AttributeIcons icons;
+    private SoundManager soundManager;
 
     [Header("References")]
     [SerializeField] private Button button;
@@ -33,6 +34,12 @@ public class ClosetSlot : MonoBehaviour
     [SerializeField] private GameObject equippedIndicator;
 
     public Clothing Item { get; private set; }
+
+
+    void Start()
+    {
+        soundManager = FindFirstObjectByType<SoundManager>();
+    }
 
     //Called by ClosetManager every time the grid refreshes
     public void Bind(Clothing item, bool isOwned, bool isEquipped, Action<Clothing> onClick)
@@ -75,7 +82,11 @@ public class ClosetSlot : MonoBehaviour
         }
         
         button.onClick.RemoveAllListeners();
-        button.onClick.AddListener(() => onClick?.Invoke(item));
+        button.onClick.AddListener(() =>
+        {
+            onClick?.Invoke(item);
+            soundManager.PlayEquipItem();
+        });
     }
 
     //Show item's 2 highest stats

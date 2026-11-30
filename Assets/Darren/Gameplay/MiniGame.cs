@@ -6,7 +6,12 @@ public class MiniGame : MonoBehaviour
 {
     [Header("Reference")]
     [SerializeField] public ClosetManager closetManager;
+    [SerializeField] public ScorePanel scorePanel;
     [SerializeField] private List<ThemeData> themes = new List<ThemeData>();
+    [SerializeField] private ScoreTierData tierData;
+
+    //C# Events
+    //Create the Notice Boards -> will broadcast when Invoke is called
     public event Action<ThemeData> OnThemeChosen;
     public event Action<ScoreBreakdown> OnOutfitScored;
     public ThemeData CurrentTheme { get; private set; }
@@ -75,13 +80,18 @@ public class MiniGame : MonoBehaviour
         score.totalBonus = score.themeBonus; //Add on other bonuses later
 
         //Final score
+        //Get the final score + tier it belongs to
         score.finalScore = ScoreCalculator.CalculateFinalScore(score.baseScore, score.totalBonus);
+        score.tier = tierData.GetTier(score.finalScore);
 
-        Debug.Log($"TOTAL SCORE: {score.finalScore}");
+        Debug.Log($"TOTAL SCORE: {score.finalScore} TIER: {score.tier.tierName}");
 
         //Hand the numbers to the UI
         LastScore = score;
         OnOutfitScored?.Invoke(score);
+
+        //Turn on UI Screen
+        //scorePanel.ShowScore(score);
 
         //Last Step - Start Next Round
         StartRound();
