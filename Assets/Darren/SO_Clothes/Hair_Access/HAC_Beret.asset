@@ -16,7 +16,6 @@ MonoBehaviour:
   itemDescription: A classy accessory that can be styled into something glamourous (or otherwise).
   clothingType: 4
   itemOwned: 1
-  isEquipped: 0
   statEntries:
   - stat: 0
     value: 1
@@ -24,5 +23,5 @@ MonoBehaviour:
     value: 2
   - stat: 4
     value: 2
-  icon: {fileID: 21300000, guid: fb7b14b6c8ea2471c832677379bf2643, type: 3}
+  icon: {fileID: 349209207, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}

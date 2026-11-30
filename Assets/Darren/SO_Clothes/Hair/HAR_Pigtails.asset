@@ -16,7 +16,6 @@ MonoBehaviour:
   itemDescription: Cutesy and youthful, perfect for when you want a charming look.
   clothingType: 0
   itemOwned: 1
-  isEquipped: 0
   statEntries:
   - stat: 0
     value: 4
@@ -24,5 +23,5 @@ MonoBehaviour:
     value: 3
   - stat: 4
     value: 1
-  icon: {fileID: 0}
+  icon: {fileID: -740977202, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}

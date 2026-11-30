@@ -23,5 +23,5 @@ MonoBehaviour:
     value: 3
   - stat: 4
     value: 1
-  icon: {fileID: 0}
+  icon: {fileID: -2025870927, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}

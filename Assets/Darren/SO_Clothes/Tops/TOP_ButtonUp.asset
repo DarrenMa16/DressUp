@@ -16,7 +16,6 @@ MonoBehaviour:
   itemDescription: "A top that pairs well with almost any bottom\u2014a staple in any wardrobe."
   clothingType: 1
   itemOwned: 1
-  isEquipped: 0
   statEntries:
   - stat: 0
     value: 2
@@ -26,5 +25,5 @@ MonoBehaviour:
     value: 12
   - stat: 4
     value: 5
-  icon: {fileID: -7490180441346702064, guid: 08bc94fad312e49fea879d1c5951e0ac, type: 3}
+  icon: {fileID: 1087724386, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}

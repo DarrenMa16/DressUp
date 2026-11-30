@@ -16,7 +16,6 @@ MonoBehaviour:
   itemDescription: Warm, cute, and a nice little detail that shows you know how to brave the cold fashionably.
   clothingType: 3
   itemOwned: 1
-  isEquipped: 0
   statEntries:
   - stat: 0
     value: 7
@@ -26,5 +25,5 @@ MonoBehaviour:
     value: 8
   - stat: 4
     value: 1
-  icon: {fileID: 21300000, guid: a5fda6b1e419b43899f9e22be6b5e83f, type: 3}
+  icon: {fileID: 1031955795, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}

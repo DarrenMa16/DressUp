@@ -25,7 +25,6 @@ public class Clothing : ScriptableObject
 
     [Header("Item Status")]
     public bool itemOwned;
-    public bool isEquipped;
 
     [Header("Stats")]
     [SerializeField] private List<StatEntry> statEntries = new List<StatEntry>();

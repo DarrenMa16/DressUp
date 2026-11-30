@@ -14,6 +14,7 @@ public class ClosetSlot : MonoBehaviour
 
     [Header("References")]
     [SerializeField] private Button button;
+    [SerializeField] private Image slotImage;
     [SerializeField] private Image iconImage;
     [SerializeField] private TMP_Text stat1;
     [SerializeField] private TMP_Text stat2;
@@ -22,6 +23,7 @@ public class ClosetSlot : MonoBehaviour
 
     [Header("Colors")]
     [SerializeField] private Color ownedColor = Color.white;
+    [SerializeField] private Color equippedColor = new Color(1f, 0.8f, 0.9f);
     [SerializeField] private Color lockedColor = new Color(0.35f, 0.35f, 0.35f);
 
     //Lock / Price Tag on Item
@@ -36,6 +38,18 @@ public class ClosetSlot : MonoBehaviour
     public void Bind(Clothing item, bool isOwned, bool isEquipped, Action<Clothing> onClick)
     {
         Item = item;
+
+        if(slotImage != null)
+        {
+            if (isEquipped)
+            {
+                slotImage.color = equippedColor;
+            }
+            else
+            {
+                slotImage.color = Color.white;
+            }
+        }
 
         if(iconImage != null)
         {
@@ -56,7 +70,9 @@ public class ClosetSlot : MonoBehaviour
         
         //Set the equipped indicator depending on the isEquipped status
         if(equippedIndicator != null)
+        {
             equippedIndicator.SetActive(isEquipped);
+        }
         
         button.onClick.RemoveAllListeners();
         button.onClick.AddListener(() => onClick?.Invoke(item));
