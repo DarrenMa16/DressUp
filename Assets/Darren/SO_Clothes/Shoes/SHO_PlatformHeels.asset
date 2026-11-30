@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SHO_PlatformHeels
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Chunky Platform Heels
-  itemDescription: 
+  itemDescription: "A pair of pink platform heels that even Glinda would be jealous of\u2014it's practical and fashionable."
   clothingType: 3
   itemOwned: 1
   statEntries:
