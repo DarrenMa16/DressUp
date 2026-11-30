@@ -1,0 +1,326 @@
+/* Default Colour Theme */
+:root {
+  --bg: #1e1e1e;
+  --surface: #252526;
+  --text: #d4d4d4;
+  --accent: #569cd6;
+  --accent-text: #9cdcfe;
+  --accent-hover: #9cdcfe;
+  --border: #3c3c3c;
+
+  --font-mono: "JetBrains Mono", Consolas, Menlo, monospace;
+}
+
+/* Terminal Colour Theme */
+:root[data-theme="terminal"] {
+  --bg: #0c0c0c;
+  --surface: #141414;
+  --text: #d0ffd0;
+  --accent: #33ff33;
+  --accent-text: #33ff33;
+  --accent-hover: #b6ffb6;
+  --border: #1f7a1f;
+  --font: "JetBrains Mono", Consolas, Menlo, monospace;
+}
+
+/* VS Code Colour Theme */
+:root[data-theme="vscode"] {
+  --bg: #1e1e1e;
+  --surface: #252526;
+  --text: #d4d4d4;
+  --accent: #569cd6;
+  --accent-text: #9cdcfe;
+  --accent-hover: #9cdcfe;
+  --border: #3c3c3c;
+  --font: "JetBrains Mono", Consolas, Menlo, monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  line-height: 1.6;
+
+  transition: background-color 0.03s ease, color 0.3s ease;
+  
+  /*  */
+  cursor: default;
+}
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 3px solid var(--border);
+  position: relative;
+}
+
+.header-text{
+  flex: 1 1 16rem;
+}
+
+.header-inner,
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+
+.social-links a {
+  display: block;
+  color: var(--accent);
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.social-links svg {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+.social-links .icon-linkedin {
+  width: 40px;
+  height: 40px;
+}
+
+.logo svg { width: 120px; height: auto; display: block; }
+.logo-fill { fill: var(--accent); transition: fill 0.3s ease; }
+.logo:hover .logo-fill,
+.logo:focus-visible .logo-fill { fill: var(--accent-hover); }
+
+h1, h2, .tagline {
+  font-family: var(--font-mono);
+}
+
+h1 { 
+  margin: 0; 
+  font-size: 2rem; 
+}
+
+h2 {
+  margin-top: 2.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--border);
+}
+.tagline { margin: 0; font-size: 1.1rem; color: var(--accent); }
+
+a { color: var(--accent); }
+a:hover,
+a:focus-visible { color: var(--accent-hover); }
+
+/* Theme Buttons */
+.theme-toggle {
+  margin-left: auto;
+  align-self: flex-end;
+  padding: 0.5rem 0.9rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--text);
+  background: transparent;
+  border: 2px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  color: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+/* Projects Grid and Cards */
+.projects-grid {
+  display: grid;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.project-card {
+  /* anchors the stretched link */
+  position: relative;
+  height: 100%;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.3s ease;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  transform: translateY(-4px);
+  border-color: var(--accent-hover);
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.project-body { padding: 1rem 1.25rem 1.25rem; }
+
+.project-body h3 { margin: 0 0 0.25rem; }
+
+.project-body h3 a {
+  color: var(--accent-text);
+  text-decoration: none;
+}
+
+/* makes the whole card clickable */
+.project-body h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.project-card:focus-within { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
+
+.project-role { margin: 0 0 0.75rem; font-size: 0.9rem; opacity: 0.85; }
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+
+.project-tags li {
+  font-size: 0.8rem;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.project-desc {
+  font-size: 0.8rem;
+}
+
+/* Mobile default */
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.logo svg { 
+  width: 90px; 
+}
+
+.theme-toggle {
+  /* make buttons full-width on phones, easy to tap */
+  width: 100%;
+  margin-left: 0;
+}
+
+/* Projects HTML Files */
+.back-home {
+  color: var(--accent-text);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.project-page h1 { margin-bottom: 0.25rem; }
+
+.project-hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.5rem 0;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+}
+
+.project-facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+}
+
+.project-facts dt { font-size: 0.8rem; opacity: 0.75; text-transform: uppercase; }
+.project-facts dd { margin: 0; font-weight: 700; }
+
+.video-embed {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.video-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.project-links { padding-left: 1.25rem; }
+
+.project-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--border);
+}
+
+/* Tablet and Larger */
+@media (min-width: 768px) {
+  .logo svg { 
+    width: 120px; 
+  }
+
+  .theme-toggle {
+    width: auto;
+    margin-left: auto;
+    align-self: flex-end;
+  }
+
+  .projects-grid { 
+    grid-template-columns: repeat(2, 1fr); 
+  }
+
+  .project-facts { 
+    grid-template-columns: repeat(4, 1fr); 
+  }
+}
