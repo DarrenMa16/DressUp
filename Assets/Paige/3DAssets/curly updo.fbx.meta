@@ -3,7 +3,12 @@ guid: ef08348b6fd0e434594f000a91ea2b38
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Callmehbob1Mtl
+    second: {fileID: 2100000, guid: 00a0e0c880acd44e59de54723e1ce066, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
