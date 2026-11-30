@@ -5,8 +5,15 @@ using UnityEngine;
 
 public static class ScoreCalculator
 {
+    [Header("Score Breakdown")]
+    public const float maxStatTotal = 100f;
+    public const float clothingMax = 50f;
+    public const float primaryMax = 25f;
+    public const float secondaryMax = 10f;
+    public const float tertiaryMax = 5f;
+    public const float themeBonusMax = 0.10f;
+
     [Header("Clothing Item Max Stats")]
-    public const float MaxStatTotal = 100f;
     private const float topsMax = 30f;
     private const float bottomsMax = 30f;
     private const float shoesMax = 20f;
@@ -14,11 +21,6 @@ public static class ScoreCalculator
     private const float headAccessMax = 5f;
     private const float neckAccessMax = 5f;
     private const float faceAccessMax = 5f;
-
-    [Header("Theme Check")]
-    public const float primaryAttributeBonus = 25f;
-    public const float secondaryAttributeBonus = 10f;
-    public const float tertiaryAttributeBonus = 5f;
 
     //Get Outfit Stats
         //Adds up each stat across every worn item
@@ -184,10 +186,49 @@ public static class ScoreCalculator
         return Mathf.Min(amount / target, 1f) * maxPoints;
     }
 
-    //Total Scoring
+    //Clothing Score
+        //Out of 40
+    public static float CalculateClothingScore(List<Clothing> outfit)
+    {
+        float points = CalculateClothingPoints(outfit);
+        return points / maxStatTotal * clothingMax;
+    }
+
+    //Theme Attribute Score
+        //Pos 0 = Primary
+        //Pos 1 = Secondary
+        //Pos 2 = Tertiary
+    public static float CalculateThemeAttributeScore(Dictionary<Stats, float> outfitStats, ThemeData theme, int position, float maxPoints)
+    {
+        Dictionary<Stats, float> themeShares = Normalise(theme.stats);
+        Stats stat = theme.StatEntries[position].stat;
+
+        //Target - theme's share of this stat out of the outfits' max stat total
+        float target = themeShares[stat] * maxStatTotal;
+
+        return AttributeScore(outfitStats, stat, target, maxPoints);
+    }
+
+    //Theme Match
+        //How closely the outfit's mix matches the theme's mix from 0 to 1
+    public static float CalculateThemeMatch(Dictionary<Stats, float> outfitStats, ThemeData theme)
+    {
+        Dictionary<Stats, float> outfitShares = Normalise(outfitStats);
+        Dictionary<Stats, float> themeShares = Normalise(theme.stats);
+
+        return DistributionMatch(outfitShares, themeShares);
+    }
+
+    //Theme Bonus
+    public static float CalculateThemeBonus(float themeMatch)
+    {
+        return themeMatch * themeBonusMax;
+    }
+
+     //Total Scoring
         //Base Score = Clothing Score + Primary Score + Secondary Score + Tertiary Score
     public static float CalculateFinalScore(float baseScore, float totalBonus)
     {
-        return baseScore * (1f + totalBonus);
+        return Mathf.Round(baseScore * (1f + totalBonus));
     }
 }
