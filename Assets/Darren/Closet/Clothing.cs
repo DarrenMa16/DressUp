@@ -3,8 +3,8 @@ using UnityEngine;
 using System.Collections.Generic;
 
 public enum ClothingType { Hair, Tops, Bottoms, Shoes, HeadAccess, FaceAccess, NeckAccess }
+public enum FeetType { None, Heel, Flat }
 public enum Stats { Cute, Cunty, Dark, Simple, Glamourous }
-
 public enum House { Base, Seduisant, Bellaire, Vespera, Splain, MooMoo }
 
 [Serializable]
@@ -24,6 +24,7 @@ public class Clothing : ScriptableObject
 
     [Header("Category")]
     public ClothingType clothingType;
+    public FeetType feetType;
 
     [Header("House")]
     public House house;

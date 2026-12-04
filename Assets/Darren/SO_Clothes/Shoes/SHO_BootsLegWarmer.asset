@@ -15,6 +15,8 @@ MonoBehaviour:
   itemName: Boots
   itemDescription: Warm, cute, and a nice little detail that shows you know how to brave the cold fashionably.
   clothingType: 3
+  feetType: 2
+  house: 0
   itemOwned: 1
   statEntries:
   - stat: 0
