@@ -5,6 +5,8 @@ using System.Collections.Generic;
 public enum ClothingType { Hair, Tops, Bottoms, Shoes, HeadAccess, FaceAccess, NeckAccess }
 public enum Stats { Cute, Cunty, Dark, Simple, Glamourous }
 
+public enum House { Base, Seduisant, Bellaire, Vespera, Splain, MooMoo }
+
 [Serializable]
 public struct StatEntry
 {
@@ -22,6 +24,9 @@ public class Clothing : ScriptableObject
 
     [Header("Category")]
     public ClothingType clothingType;
+
+    [Header("House")]
+    public House house;
 
     [Header("Item Status")]
     public bool itemOwned;
