@@ -1306,7 +1306,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 179009445}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 933604256}
+        m_TargetAssemblyTypeName: CatalogueUIManager, Assembly-CSharp
+        m_MethodName: SwitchToSplainPage
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &179009445
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3899,7 +3911,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 720574004}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 933604256}
+        m_TargetAssemblyTypeName: CatalogueUIManager, Assembly-CSharp
+        m_MethodName: SwitchToMooMooPage
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &720574004
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5180,6 +5204,16 @@ MonoBehaviour:
   cataloguePanel: {fileID: 1706578231}
   phonePanel: {fileID: 1444310357}
   model: {fileID: 299517189}
+  seidusant: {fileID: 1311472247}
+  bellaire: {fileID: 2063588265}
+  vespera: {fileID: 1193147909}
+  splain: {fileID: 179009444}
+  moomoo: {fileID: 720574003}
+  seidusantPage: {fileID: 27763895}
+  bellairePage: {fileID: 1201723552}
+  vesperaPage: {fileID: 672364867}
+  splainPage: {fileID: 130547283}
+  moomooPage: {fileID: 1839713175}
 --- !u!4 &933604257
 Transform:
   m_ObjectHideFlags: 0
@@ -6355,7 +6389,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1193147910}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 933604256}
+        m_TargetAssemblyTypeName: CatalogueUIManager, Assembly-CSharp
+        m_MethodName: SwitchToVesperaPage
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1193147910
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6722,7 +6768,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1311472248}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 933604256}
+        m_TargetAssemblyTypeName: CatalogueUIManager, Assembly-CSharp
+        m_MethodName: SwitchToSeidusantPage
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1311472248
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9881,7 +9939,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1839713176
 RectTransform:
   m_ObjectHideFlags: 0
@@ -12147,7 +12205,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2063588266}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 933604256}
+        m_TargetAssemblyTypeName: CatalogueUIManager, Assembly-CSharp
+        m_MethodName: SwitchToBellairePage
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2063588266
 MonoBehaviour:
   m_ObjectHideFlags: 0
