@@ -4,6 +4,10 @@ using System.Collections.Generic;
 public class CharacterDresser : MonoBehaviour
 {
     [SerializeField] private Transform clothesRoot;
+    [SerializeField] private GameObject bra;
+    [SerializeField] private GameObject panties;
+    [SerializeField] private GameObject heelsModel;
+    [SerializeField] private GameObject flatsModel;
 
     void Start()
     {
@@ -20,11 +24,46 @@ public class CharacterDresser : MonoBehaviour
 
     private void Show(Clothing item)
     {
+        //Check which clothing type is being put on
+        if(item.clothingType == ClothingType.Tops)
+        {
+            bra.SetActive(false);
+        }
+
+        if(item.clothingType == ClothingType.Bottoms)
+        {
+            panties.SetActive(false);
+        }
+
+        if(item.clothingType == ClothingType.Shoes)
+        {
+            if(item.feetType == FeetType.Heel)
+            {
+                flatsModel.SetActive(false);
+                heelsModel.SetActive(true);
+            }
+            else if(item.feetType == FeetType.Flat)
+            {
+                flatsModel.SetActive(true);
+                heelsModel.SetActive(false);
+            }
+        }
+
         SetVisible(item, true);
     }
 
     private void Hide(Clothing item)
     {
+        if(item.clothingType == ClothingType.Tops)
+        {
+            bra.SetActive(true);
+        }
+
+        if(item.clothingType == ClothingType.Bottoms)
+        {
+            panties.SetActive(true);
+        }
+        
         SetVisible(item, false);
     }
 

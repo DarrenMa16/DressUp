@@ -15,6 +15,8 @@ MonoBehaviour:
   itemName: Chunky Platform Heels
   itemDescription: "A pair of pink platform heels that even Glinda would be jealous of\u2014it's practical and fashionable."
   clothingType: 3
+  feetType: 1
+  house: 0
   itemOwned: 1
   statEntries:
   - stat: 0
