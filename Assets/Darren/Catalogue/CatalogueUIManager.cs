@@ -10,10 +10,7 @@ public class CatalogueUIManager : MonoBehaviour
     [SerializeField] private GameObject tablePanel;
     [SerializeField] private GameObject cataloguePanel;
     [SerializeField] private GameObject phonePanel;
-    
-    [SerializeField] private Button catalogueCloseButton;
-    [SerializeField] private Button phoneCloseButton;
-
+    [SerializeField] private GameObject model;
     void Start()
     {
         tablePanel.SetActive(true);
@@ -33,10 +30,12 @@ public class CatalogueUIManager : MonoBehaviour
     public void OpenPhonePanel()
     {
         StartCoroutine(SwitchPanel(phonePanel, tablePanel));
+        model.SetActive(false);
     }
     public void ClosePhonePanel()
     {
         StartCoroutine(SwitchPanel(tablePanel, phonePanel));
+        model.SetActive(true);
     }
 
     //Open & Close Panel Helper
@@ -55,7 +54,7 @@ public class CatalogueUIManager : MonoBehaviour
     private IEnumerator SwitchPanel(GameObject panelToOpen, GameObject panelToClose)
     {
         yield return StartCoroutine(ClosePanel(panelToClose));
-        yield return new WaitForSeconds(0.1f);
+        //yield return new WaitForSeconds(0.01f);
         yield return StartCoroutine(OpenPanel(panelToOpen));
     }
 
