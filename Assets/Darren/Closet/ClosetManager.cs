@@ -11,6 +11,7 @@ public class ClosetManager : MonoBehaviour
     [Header("Data")]
     //Add all clothes in the game into this list of Scriptable Objects
     [SerializeField] private List<Clothing> catalog = new List<Clothing>();
+    [SerializeField] private HouseIconLibrary houseIcons;
 
     [Header("UI")]
     [SerializeField] private GameObject closetMenu;
@@ -212,7 +213,7 @@ public class ClosetManager : MonoBehaviour
             if (!inUse) continue;
 
             var item = visibleItems[i];
-            slotPool[i].Bind(item, IsOwned(item), IsEquipped(item), OnSlotClicked);
+            slotPool[i].Bind(item, IsOwned(item), IsEquipped(item), houseIcons.GetIcon(item.house), OnSlotClicked);
         }
 
         //Make sure layout groups catch up if the menu is open

@@ -10,22 +10,22 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
-  m_Name: HAR_Ponytail_Ginger
+  m_Name: DRE_DressShortBlack
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Ponytail (Ginger)
-  itemDescription: "Classy, sporty, sexy\u2014a hairstyle that's whatever you want it to be."
-  clothingType: 0
+  itemName: Black Short Dress
+  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
+  clothingType: 7
   feetType: 0
-  house: 1
+  house: 0
   itemOwned: 1
   statEntries:
   - stat: 0
-    value: 1
-  - stat: 1
     value: 2
-  - stat: 3
+  - stat: 1
+    value: 11
+  - stat: 2
     value: 5
   - stat: 4
-    value: 1
-  icon: {fileID: -740977202, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+    value: 8
+  icon: {fileID: 443396536, guid: 6da2af6e9b12e4cf6814eb0dcd53293b, type: 3}
   itemModel: {fileID: 0}
