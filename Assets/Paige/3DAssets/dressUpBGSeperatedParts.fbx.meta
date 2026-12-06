@@ -1,9 +1,39 @@
 fileFormatVersion: 2
-guid: d0473bf2ad5a342688b45916d2552bea
+guid: 3f561a1e2b2974af3bddebc32bc3e5d7
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Blue
+    second: {fileID: 2100000, guid: 2293723683e7b45aea975a55e2f14d75, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Cream
+    second: {fileID: 2100000, guid: b5cc7e9f07e384ccba7aa528c1b0cec5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_DarkPink
+    second: {fileID: 2100000, guid: 94ee05bc208a64412b8a71e9224838a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Green
+    second: {fileID: 2100000, guid: 10283f1b6b4104e848d588ed74f7173b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_PalePink
+    second: {fileID: 2100000, guid: d32002c649a344fa9b4ced6b768df2b2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Tan
+    second: {fileID: 2100000, guid: c7df700819e5e49fcb28a9f591b4721b, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
