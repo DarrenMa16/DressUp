@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: TOP_DarkCorset_Brown
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Black Short Dress
+  itemName: Dark Corset (Brown)
   itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
   clothingType: 1
   feetType: 0
-  house: 0
+  house: 1
   itemOwned: 1
   statEntries:
   - stat: 1

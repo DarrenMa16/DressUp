@@ -2131,6 +2131,21 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f79218f98712f4ae1aaf91421befb546, type: 3}
   m_PrefabInstance: {fileID: 1939348315}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &299517190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 299517189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1119095f37ff4ca7b2ba4bfa375450a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterTurner
+  rotationSpeed: 0.4
+  damping: 10
+  invertDirection: 1
 --- !u!1001 &303805207
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11238,7 +11253,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f79218f98712f4ae1aaf91421befb546, type: 3}
       insertIndex: 5
       addedObject: {fileID: 1995550407}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f79218f98712f4ae1aaf91421befb546, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 299517190}
   m_SourcePrefab: {fileID: 100100000, guid: f79218f98712f4ae1aaf91421befb546, type: 3}
 --- !u!1 &1967269624
 GameObject:

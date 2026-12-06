@@ -10,18 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
-  m_Name: TOP_Ballgown_Blue
+  m_Name: DRE_Lolita_Pink
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Black Short Dress
+  itemName: Lolita Dress (Pink)
   itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
-  clothingType: 1
+  clothingType: 7
   feetType: 0
   house: 0
   itemOwned: 1
   statEntries:
-  - stat: 4
-    value: 20
   - stat: 0
+    value: 20
+  - stat: 4
     value: 6
   - stat: 3
     value: 4

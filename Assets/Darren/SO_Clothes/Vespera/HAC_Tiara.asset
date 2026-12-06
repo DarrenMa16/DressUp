@@ -12,16 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: HAC_Tiara
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Black Short Dress
+  itemName: Tiara
   itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
   clothingType: 4
   feetType: 0
-  house: 0
+  house: 3
   itemOwned: 1
   statEntries:
   - stat: 2
     value: 3
   - stat: 4
     value: 2
-  icon: {fileID: 1087724386, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+  icon: {fileID: -2025870927, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}

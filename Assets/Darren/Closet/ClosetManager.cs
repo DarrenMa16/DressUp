@@ -219,4 +219,26 @@ public class ClosetManager : MonoBehaviour
         // if (slotContainer is RectTransform rect && slotContainer.gameObject.activeInHierarchy)
         //     LayoutRebuilder.ForceRebuildLayoutImmediate(rect);
     }
+
+    //--- Automatically Populate the Catalog with Clothing Items --//
+    #if UNITY_EDITOR
+    [ContextMenu("Populate Catalog")]
+    private void PopulateCatalog()
+    {
+        UnityEditor.Undo.RecordObject(this, "Populate Catalog");
+        catalog.Clear();
+
+        string[] guids = UnityEditor.AssetDatabase.FindAssets("t:Clothing");
+
+        for(int i = 0; i < guids.Length; i++)
+        {
+            string path = UnityEditor.AssetDatabase.GUIDToAssetPath(guids[i]);
+            Clothing item = UnityEditor.AssetDatabase.LoadAssetAtPath<Clothing>(path);
+            
+            if (item != null)
+                catalog.Add(item);
+        }
+        UnityEditor.EditorUtility.SetDirty(this);
+    }
+    #endif
 }
