@@ -1,0 +1,51 @@
+using UnityEngine;
+using UnityEngine.UI;
+using Ink.UnityIntegration;
+
+public class PhoneCallScript : MonoBehaviour
+{
+
+    public InkFile inkFileToPlay;
+    public InkFile alreadyCalledFile;
+    public CatalogueUIManager uiManager;
+
+    bool alreadyCalled = false;
+
+    void Awake()
+    {
+        alreadyCalled = false;
+    }
+
+    public void pressed(){
+
+        if(DialogueManager.IsDialogueActive)
+        {
+            return;
+        }
+
+        uiManager.ClosePhonePanel();
+
+        if(!alreadyCalled){
+
+            alreadyCalled = true;
+            DialogueManager.Instance.LoadInky(inkFileToPlay);
+
+        } else
+        {
+            DialogueManager.Instance.LoadInky(alreadyCalledFile, uiManager.OpenPhonePanel);
+        }
+
+    }
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+       
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}

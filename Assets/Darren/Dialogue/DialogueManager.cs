@@ -7,10 +7,14 @@ using UnityEngine.SceneManagement;
 using Ink.Runtime;
 using Ink.UnityIntegration;
 using TMPro;
+using Unity.VisualScripting;
 
 public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instance { get; private set; }
+    // for phone calls tuff, so players can't interact with catalogue while on call
+    public static bool IsDialogueActive {get; private set;}
+
 
     Story story;
     TextArchitect architect;
@@ -32,9 +36,27 @@ public class DialogueManager : MonoBehaviour
     public AudioSource typeSource;
     public AudioClip type;
 
+    Action onPhoneCallFinished;
+
     void Awake()
     {
         Instance = this;
+    }
+
+    public void LoadInky(InkFile newFile, Action callFinished = null)
+    {
+
+        onPhoneCallFinished = callFinished;
+
+        inkFile = newFile;
+        story = new Story(inkFile.storyJson);
+
+        choicePanel.gameObject.SetActive(false);
+        dialogueRoot.gameObject.SetActive(true);
+        IsDialogueActive = true;
+
+        ShowFirstLine();
+        
     }
 
     void Start()
@@ -63,6 +85,7 @@ public class DialogueManager : MonoBehaviour
 
         //Automatically go to first line
         ShowFirstLine();
+        IsDialogueActive = true;
 
         //Declare Vars
         char_choice = (string) story.variablesState["char_choice"];
@@ -70,6 +93,13 @@ public class DialogueManager : MonoBehaviour
 
     void Update()
     {
+
+        // when dialogue is hidden
+        if (!IsDialogueActive)
+        {
+            return;
+        }
+
         if(Input.GetKeyDown(KeyCode.Space))
         {
             //If text is still typing
@@ -115,11 +145,44 @@ public class DialogueManager : MonoBehaviour
             return;
         }
 
+        if(onPhoneCallFinished != null)
+        {
+            onPhoneCallFinished();
+            onPhoneCallFinished = null;
+        }
+
         Debug.Log("END OF STORY " + SceneManager.GetActiveScene().name);
+        
+        // new for phone scene, come back here if it screws things up
+        EndDialogue();
         //SceneManagerScript sm = SceneManagerScript.Instance;
         //Debug.Log("Calling Scene Manager should be done?");
         //sm.SwitchSceneTime(SceneManager.GetActiveScene().name);
     }
+
+    // Ends dialogue when text runs out
+    void EndDialogue()
+    {
+        IsDialogueActive = false;
+       
+        choicePanel.gameObject.SetActive(false);
+        dialogueRoot.gameObject.SetActive(false);
+
+    }
+
+    // to start dialogue manager again when phone call buttons
+    // This might cause issues when stringing dialogue sequences, so
+    // I'm flagging it for now
+    public void startDialogue()
+    {
+
+        IsDialogueActive = true;
+        dialogueRoot.gameObject.SetActive(true);
+        
+        AdvanceStory();
+
+    }
+
 
     void ShowFirstLine()
     {
