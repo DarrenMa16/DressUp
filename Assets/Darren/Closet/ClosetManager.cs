@@ -11,6 +11,7 @@ public class ClosetManager : MonoBehaviour
     [Header("Data")]
     //Add all clothes in the game into this list of Scriptable Objects
     [SerializeField] private List<Clothing> catalog = new List<Clothing>();
+    [SerializeField] private HouseIconLibrary houseIcons;
 
     [Header("UI")]
     [SerializeField] private GameObject closetMenu;
@@ -212,11 +213,33 @@ public class ClosetManager : MonoBehaviour
             if (!inUse) continue;
 
             var item = visibleItems[i];
-            slotPool[i].Bind(item, IsOwned(item), IsEquipped(item), OnSlotClicked);
+            slotPool[i].Bind(item, IsOwned(item), IsEquipped(item), houseIcons.GetIcon(item.house), OnSlotClicked);
         }
 
         //Make sure layout groups catch up if the menu is open
         // if (slotContainer is RectTransform rect && slotContainer.gameObject.activeInHierarchy)
         //     LayoutRebuilder.ForceRebuildLayoutImmediate(rect);
     }
+
+    //--- Automatically Populate the Catalog with Clothing Items --//
+    #if UNITY_EDITOR
+    [ContextMenu("Populate Catalog")]
+    private void PopulateCatalog()
+    {
+        UnityEditor.Undo.RecordObject(this, "Populate Catalog");
+        catalog.Clear();
+
+        string[] guids = UnityEditor.AssetDatabase.FindAssets("t:Clothing");
+
+        for(int i = 0; i < guids.Length; i++)
+        {
+            string path = UnityEditor.AssetDatabase.GUIDToAssetPath(guids[i]);
+            Clothing item = UnityEditor.AssetDatabase.LoadAssetAtPath<Clothing>(path);
+            
+            if (item != null)
+                catalog.Add(item);
+        }
+        UnityEditor.EditorUtility.SetDirty(this);
+    }
+    #endif
 }

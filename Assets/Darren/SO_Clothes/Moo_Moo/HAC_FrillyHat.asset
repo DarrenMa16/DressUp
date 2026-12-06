@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: HAC_FrillyHat
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Black Short Dress
+  itemName: Frlly Hat
   itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
   clothingType: 4
   feetType: 0

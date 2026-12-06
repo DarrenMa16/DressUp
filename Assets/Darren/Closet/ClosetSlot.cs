@@ -21,6 +21,7 @@ public class ClosetSlot : MonoBehaviour
     [SerializeField] private TMP_Text stat2;
     [SerializeField] private Image stat1Icon;
     [SerializeField] private Image stat2Icon;
+    [SerializeField] private Image houseIconImage;
 
     [Header("Colors")]
     [SerializeField] private Color ownedColor = Color.white;
@@ -42,7 +43,7 @@ public class ClosetSlot : MonoBehaviour
     }
 
     //Called by ClosetManager every time the grid refreshes
-    public void Bind(Clothing item, bool isOwned, bool isEquipped, Action<Clothing> onClick)
+    public void Bind(Clothing item, bool isOwned, bool isEquipped, Sprite houseIcon,Action<Clothing> onClick)
     {
         Item = item;
 
@@ -70,7 +71,13 @@ public class ClosetSlot : MonoBehaviour
         }
 
         ShowStats(item);
-        
+
+        //Set the house icon
+        if(houseIconImage != null)
+        {
+            houseIconImage.sprite = houseIcon;
+        }
+
         //Set the locked indicator depending on the isOwned status
         if(lockedIndicator != null)
             lockedIndicator.SetActive(!isOwned);

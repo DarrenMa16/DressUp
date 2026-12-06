@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: 3958008669b6b48a9bb154df674ff757
+guid: cc0f1df2a9bce4cfbbd460caf13fb13a
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Hair
+    second: {fileID: 2100000, guid: 1b50ab01a91654fef9e9665b2054dadd, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
