@@ -136,7 +136,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7049b30efd361499e8c895cd65526f0e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TabButton
-  clothingType: 1
+  clothingType: 8
   selectedIndicator: {fileID: 0}
 --- !u!114 &7123383654524610737
 MonoBehaviour:
