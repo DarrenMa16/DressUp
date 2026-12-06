@@ -17,6 +17,10 @@ public class CharacterDresser : MonoBehaviour
             child.gameObject.SetActive(false);
         }
 
+        //Turn on default foot model
+        heelsModel.SetActive(false);
+        flatsModel.SetActive(true);
+
         //Listen for equip / unequip events from the ClosetManager
         ClosetManager.Instance.OnItemEquipped += Show;
         ClosetManager.Instance.OnItemUnequipped += Hide;
@@ -47,6 +51,12 @@ public class CharacterDresser : MonoBehaviour
                 flatsModel.SetActive(true);
                 heelsModel.SetActive(false);
             }
+        }
+
+        if(item.clothingType == ClothingType.Dress)
+        {
+            bra.SetActive(false);
+            panties.SetActive(false);
         }
 
         SetVisible(item, true);
