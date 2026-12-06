@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: SHO_Loafers
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Black Short Dress
+  itemName: Loafers
   itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
   clothingType: 3
   feetType: 0

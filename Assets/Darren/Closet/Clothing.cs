@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using System.Collections.Generic;
 
-public enum ClothingType { Hair, Tops, Bottoms, Shoes, HeadAccess, FaceAccess, NeckAccess }
+public enum ClothingType { Hair, Tops, Bottoms, Shoes, HeadAccess, FaceAccess, NeckAccess , Dress}
 public enum FeetType { None, Heel, Flat }
 public enum Stats { Cute, Cunty, Dark, Simple, Glamourous }
 public enum House { Base, Seduisant, Bellaire, Vespera, Splain, MooMoo }
