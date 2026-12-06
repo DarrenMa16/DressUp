@@ -25,5 +25,5 @@ MonoBehaviour:
     value: 10
   - stat: 1
     value: 5
-  icon: {fileID: 1087724386, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+  icon: {fileID: 443396536, guid: 6da2af6e9b12e4cf6814eb0dcd53293b, type: 3}
   itemModel: {fileID: 0}

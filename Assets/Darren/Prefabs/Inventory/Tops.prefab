@@ -302,7 +302,7 @@ GameObject:
   - component: {fileID: 7738299629111406595}
   - component: {fileID: 6412915519037834897}
   m_Layer: 5
-  m_Name: TopImage
+  m_Name: DressImage
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

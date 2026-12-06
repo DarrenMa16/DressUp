@@ -330,6 +330,7 @@ GameObject:
   - component: {fileID: 4582510604232876606}
   - component: {fileID: 2971113211480997653}
   - component: {fileID: 4954058664368887462}
+  - component: {fileID: 4416334770524038087}
   m_Layer: 5
   m_Name: ItemSlotNew
   m_TagString: Untagged
@@ -466,6 +467,20 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &4416334770524038087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4856228347250718727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03f19ef455724a96bcd365fd8f80524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnHover
+  hoverScale: 1.1
+  lerpSpeed: 10
 --- !u!1 &4910208419815191152
 GameObject:
   m_ObjectHideFlags: 0
