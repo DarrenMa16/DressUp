@@ -68,7 +68,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 55293ab8e6dd84f9ead0a628e17f357c, type: 3}
+  m_Sprite: {fileID: 4746112049140090040, guid: 446a04c252c3a404bad9d8f53b5d484f, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -92,7 +92,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Character
   characterName: Blair
   portrait: {fileID: 7316787201290264028}
-  defaultPortrait: {fileID: 21300000, guid: 55293ab8e6dd84f9ead0a628e17f357c, type: 3}
+  defaultPortrait: {fileID: 4746112049140090040, guid: 446a04c252c3a404bad9d8f53b5d484f, type: 3}
   spriteRenderer: {fileID: 4013166655674282968}
   expressionList: []
   canvasGroup: {fileID: 6835522509041995932}

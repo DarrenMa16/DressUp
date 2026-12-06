@@ -68,7 +68,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 7c1447645f874411b8724e2c20200abf, type: 3}
+  m_Sprite: {fileID: 567599012758189377, guid: df2f9a855e84c4ee89df926508efe380, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -92,7 +92,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Character
   characterName: '?'
   portrait: {fileID: 5639960262392759736}
-  defaultPortrait: {fileID: 21300000, guid: 7c1447645f874411b8724e2c20200abf, type: 3}
+  defaultPortrait: {fileID: 567599012758189377, guid: df2f9a855e84c4ee89df926508efe380, type: 3}
   spriteRenderer: {fileID: 9102806435912888526}
   expressionList: []
   canvasGroup: {fileID: 3464878749186585200}
