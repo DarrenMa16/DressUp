@@ -73,6 +73,12 @@ public class CharacterDresser : MonoBehaviour
         {
             panties.SetActive(true);
         }
+
+        if(item.clothingType == ClothingType.Dress)
+        {
+            bra.SetActive(true);
+            panties.SetActive(true);
+        }
         
         SetVisible(item, false);
     }

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: HAC_FrillyHat
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Frlly Hat
-  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
+  itemDescription: 
   clothingType: 4
   feetType: 0
   house: 5

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SHO_Loafers
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Loafers
-  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
+  itemDescription: 
   clothingType: 3
   feetType: 0
   house: 5
