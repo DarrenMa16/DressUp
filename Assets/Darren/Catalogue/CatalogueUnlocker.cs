@@ -23,7 +23,7 @@ public class CatalogueUnlocker : MonoBehaviour
         new CatalogueEntry("vespera_catalogue",   House.Vespera),
         new CatalogueEntry("splain_catalogue",    House.Splain),
         new CatalogueEntry("seduisant_catalogue", House.Seduisant),
-        new CatalogueEntry("belaire_catalogue",   House.Bellaire),   // spelling differs on purpose
+        new CatalogueEntry("bellaire_catalogue",   House.Bellaire),   // spelling differs on purpose
     };
 
     private Story story;

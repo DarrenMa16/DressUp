@@ -39,4 +39,11 @@ public static class CatalogueState
 
         Debug.Log(result);
     }
+
+    //Reset everytime we Play
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetState()
+    {
+        unlockedHouses.Clear();
+    }
 }
