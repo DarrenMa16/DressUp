@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 using TMPro;
+using System.ComponentModel;
 
 public class ScorePanel : MonoBehaviour
 {
@@ -10,6 +12,10 @@ public class ScorePanel : MonoBehaviour
     [Header("Score Panel")]
     [SerializeField] private TMP_Text scoreText;
     [SerializeField] private TMP_Text rankText;
+    [SerializeField] private TMP_Text messageText;
+
+    [Header("Vars")]
+    private bool win = false;
 
     void Awake()
     {
@@ -34,6 +40,8 @@ public class ScorePanel : MonoBehaviour
 
         scoreText.text = "Score: " + score.finalScore.ToString("0");
 
+        messageText.text = score.tier.message;
+
         if(score.tier != null) 
             rankText.text = "Rank: " + score.tier.tierName;
         else 
@@ -42,8 +50,19 @@ public class ScorePanel : MonoBehaviour
         gameObject.SetActive(true);
     }
 
+    //Win or Lose
+    public void Win(ScoreBreakdown score)
+    {
+        if(score.finalScore >= 60)
+        {
+            win = true;
+        }
+    }
+
     public void ClosePanel()
     {
+        SceneManager.LoadScene("TitleScreen");
+
         gameObject.SetActive(false);
     }
 }

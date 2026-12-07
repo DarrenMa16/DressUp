@@ -15,23 +15,34 @@ MonoBehaviour:
   tiers:
   - tierName: Absolutely Iconic
     minScore: 99
+    message: Perfection achieved. They broke the scale and set the gold standard for everyone else.
   - tierName: Iconic
     minScore: 96
+    message: Legendary status unlocked. Effortlessly brilliant and impossible to forget.
   - tierName: Outstanding
     minScore: 90
+    message: Top-tier execution from start to finish. Truly impressive work that stands out from the crowd.
   - tierName: Good
     minScore: 85
+    message: Solid, reliable, and well above average. Nothing to complain about here
   - tierName: Pretty Good
     minScore: 80
+    message: A respectable showing with plenty of bright spots, just missing that extra spark to be great.
   - tierName: Decent
     minScore: 70
+    message: Gets the job done without much flair. Middle-of-the-road and entirely passable.
   - tierName: Acceptable
     minScore: 65
+    message: Barely cleared the bar, so consider this a warning shot to step it up next time.
   - tierName: Mediocore
     minScore: 60
+    message: "Completely uninspired and painfully average\u2014if you even want to call it that. You are fired."
   - tierName: Disappointing
     minScore: 50
+    message: Expected way more, got way less. A total letdown across the board. You are fired.
   - tierName: Disaster
     minScore: 40
+    message: Everything that could go wrong did go wrong. Pack your bags immediately. You are fired.
   - tierName: Absolute Disaster
     minScore: 0
+    message: A historic catastrophe that should be studied as a cautionary tale. You are fired.

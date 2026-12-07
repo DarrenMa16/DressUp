@@ -8,6 +8,8 @@ public class ScoreTier
     public string tierName;
     public float minScore;
     //public float followerChange;
+
+    [TextArea(2, 4)] public string message;
 }
 
 [CreateAssetMenu(fileName = "ScoreTierData", menuName = "Scriptable Objects/ScoreTierData")]

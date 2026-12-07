@@ -26,6 +26,15 @@ public class SceneManager1 : MonoBehaviour
         SceneManager.LoadScene(nextIndex);
     }
 
+    public void FreeDressMode()
+    {
+    }
+
+    public void NarrativeMode()
+    {
+        SceneManager.LoadScene("Prototype2_Dialogue");
+    }
+
 
     void Start()
     {
