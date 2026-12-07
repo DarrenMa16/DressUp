@@ -44,6 +44,12 @@ public class CatalogueUIManager : MonoBehaviour
     //Open & Close Catalogue / Phone Panels
     public void OpenCataloguePanel()
     {
+
+        if (DialogueManager.IsDialogueActive)
+        {
+            return;
+        }
+
         StartCoroutine(SwitchPanel(cataloguePanel, tablePanel));
     }
     public void CloseCataloguePanel()
@@ -52,6 +58,12 @@ public class CatalogueUIManager : MonoBehaviour
     }
     public void OpenPhonePanel()
     {
+
+        if (DialogueManager.IsDialogueActive)
+        {
+            return;
+        }
+
         StartCoroutine(SwitchPanel(phonePanel, tablePanel));
         model.SetActive(false);
     }
