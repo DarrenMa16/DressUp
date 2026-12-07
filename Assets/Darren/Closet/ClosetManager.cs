@@ -20,6 +20,11 @@ public class ClosetManager : MonoBehaviour
     [SerializeField] private ScrollRect scrollRect;
     [SerializeField] private ClothingType startingTab = ClothingType.Tops;
 
+    //Houses whose catalogue is unlocked
+    //Base - always available
+    public bool IsHouseUnlocked(House house) => CatalogueState.IsUnlocked(house);
+    public event Action<House, bool> OnHouseUnlocked;
+
     // Runtime state (the ScriptableObjects are never modified at runtime)
     private readonly HashSet<Clothing> owned = new HashSet<Clothing>();
     private readonly Dictionary<ClothingType, Clothing> equipped = new Dictionary<ClothingType, Clothing>();
@@ -91,6 +96,29 @@ public class ClosetManager : MonoBehaviour
         return true;
     }
 
+    // --- House Ownership --- //
+    public void SetHouseUnlocked(House house, bool unlocked)
+    {
+        bool changed = CatalogueState.Set(house, unlocked);
+
+        if(!changed) return;
+
+        if (!unlocked)
+        {
+            for(int i = 0; i < catalog.Count; i++)
+            {
+                Clothing item = catalog[i];
+                if (item != null && item.house == house && IsEquipped(item))
+                {
+                    Unequip(item.clothingType);
+                }
+            }
+        }
+        
+        RefreshUI();
+        OnHouseUnlocked?.Invoke(house, unlocked);
+    }
+
     // --- Equipping --- //
 
     //What is worn in this category?
@@ -117,7 +145,7 @@ public class ClosetManager : MonoBehaviour
     public void Equip(Clothing item)
     {
         //Can't wear something you don't own
-        if (!IsOwned(item)) return;
+        if(!IsOwned(item) || !IsHouseUnlocked(item.house)) return;
 
         //When Equipping a Dress, Unequip the Top & Bottoms
         //When Equipping a Top or Bottom, Unequip the Dress
@@ -208,10 +236,14 @@ public class ClosetManager : MonoBehaviour
 
         //Filter the catalog by the current tab
         visibleItems.Clear();
-        foreach (var item in catalog)
+        for(int i = 0; i < catalog.Count; i++)
         {
-            if (item != null && item.clothingType == currentTab)
+            Clothing item = catalog[i];
+
+            if(item != null && item.clothingType == currentTab && IsHouseUnlocked(item.house))
+            {
                 visibleItems.Add(item);
+            }
         }
 
         //Make sure there are enough slots

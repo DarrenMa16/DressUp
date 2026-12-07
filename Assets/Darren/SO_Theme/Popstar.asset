@@ -16,8 +16,8 @@ MonoBehaviour:
   themeDescription: A trendy style that balances sexy and cute on the big stage.
   statEntries:
   - stat: 1
-    value: 60
+    value: 50
   - stat: 0
     value: 35
   - stat: 4
-    value: 5
+    value: 15

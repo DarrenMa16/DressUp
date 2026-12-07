@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: NAC_Necklace
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Necklace
-  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
+  itemDescription: 
   clothingType: 6
   feetType: 0
   house: 2
   itemOwned: 1
+  itemUnlocked: 0
   statEntries:
   - stat: 4
     value: 4
@@ -25,3 +26,4 @@ MonoBehaviour:
     value: 1
   icon: {fileID: 462755244, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

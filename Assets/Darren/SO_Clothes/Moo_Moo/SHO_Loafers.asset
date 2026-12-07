@@ -16,8 +16,9 @@ MonoBehaviour:
   itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
   clothingType: 3
   feetType: 0
-  house: 0
+  house: 5
   itemOwned: 1
+  itemUnlocked: 0
   statEntries:
   - stat: 0
     value: 12
@@ -25,3 +26,4 @@ MonoBehaviour:
     value: 8
   icon: {fileID: 1031955795, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

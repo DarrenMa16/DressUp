@@ -32,6 +32,9 @@ public class DialogueManager : MonoBehaviour
     [Header("Ink Variables")]
     public string char_choice;
 
+    [Header("Catalogue")]
+    public CatalogueUnlocker catalogueUnlocker;
+
     [Header("Audio")]
     public AudioSource typeSource;
     public AudioClip type;
@@ -59,6 +62,8 @@ public class DialogueManager : MonoBehaviour
         inkFile = newFile;
         story = new Story(inkFile.storyJson);
 
+        if(catalogueUnlocker != null) catalogueUnlocker.Bind(story);
+
         choicePanel.gameObject.SetActive(false);
         dialogueRoot.gameObject.SetActive(true);
         IsDialogueActive = true;
@@ -84,6 +89,9 @@ public class DialogueManager : MonoBehaviour
 
         //Load Inky
         story = new Story(inkFile.storyJson);
+
+        //Bind Catalogue Unlocker to Ink Story
+        if(catalogueUnlocker != null) catalogueUnlocker.Bind(story);
 
         // Connect Architect to your DialogueSystem text
         architect = new TextArchitect(DialogueSystem.instance.dialogueContainer.dialogueText);

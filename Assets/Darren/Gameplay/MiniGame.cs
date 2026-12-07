@@ -107,7 +107,6 @@ public class MiniGame : MonoBehaviour
     private void PickRandomTheme()
     {
         ThemeData newTheme;
-
         do
         {
             newTheme = themes[UnityEngine.Random.Range(0, themes.Count)];

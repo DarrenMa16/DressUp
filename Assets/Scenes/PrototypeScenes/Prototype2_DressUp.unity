@@ -824,15 +824,7 @@ MonoBehaviour:
   closetManager: {fileID: 376532875}
   soundManager: {fileID: 1853819860}
   themes:
-  - {fileID: 11400000, guid: 2c307188702334d2eae06112f287018d, type: 2}
-  - {fileID: 11400000, guid: 8304aefd47fd4416495ac4e630643292, type: 2}
-  - {fileID: 11400000, guid: a7b3a6ddc5e0d4cf8897bd1b9387b46d, type: 2}
-  - {fileID: 11400000, guid: eb3a275097793416da09d2778451b319, type: 2}
-  - {fileID: 11400000, guid: 71eb1f3a5ff3149d0b918725e58728ae, type: 2}
-  - {fileID: 11400000, guid: 1f40d4bb130c34915991ce890276d673, type: 2}
   - {fileID: 11400000, guid: c0727e5f0f8fd43e6a5171e449932738, type: 2}
-  - {fileID: 11400000, guid: dfcf4ee5e312645069cb7e820e9ab37f, type: 2}
-  - {fileID: 11400000, guid: fff873ac8836f4ad2802a0d57ed5c463, type: 2}
   tierData: {fileID: 11400000, guid: 34f58603ba7e445a4ad4864771110457, type: 2}
 --- !u!1 &202328673
 GameObject:
@@ -2183,9 +2175,9 @@ RectTransform:
   - {fileID: 1070789377}
   m_Father: {fileID: 1386493361}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 960, y: -717.0216}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 300, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &357817862
@@ -3699,9 +3691,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1386493361}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 960, y: -565.213}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 800, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &849996236
@@ -4567,9 +4559,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1386493361}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 960, y: -388.40433}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 800, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1023245389
@@ -6120,7 +6112,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1386493361
 RectTransform:
   m_ObjectHideFlags: 0
