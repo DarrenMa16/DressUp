@@ -25,4 +25,4 @@ MonoBehaviour:
     value: 3
   icon: {fileID: -6495685435669503566, guid: 6da2af6e9b12e4cf6814eb0dcd53293b, type: 3}
   itemModel: {fileID: 0}
-  makeupTexture: {fileID: 2800000, guid: 8268c676175d443849abc3b3b34d7240, type: 3}
+  makeupFaceMaterial: {fileID: 2100000, guid: abf9007a919b747b08950a81348dcbc8, type: 2}

@@ -62,5 +62,5 @@ public class Clothing : ScriptableObject
     [Header("Assets")]
     public Sprite icon;
     public GameObject itemModel;
-    public Texture2D makeupTexture;
+    public Material makeupFaceMaterial;
 }

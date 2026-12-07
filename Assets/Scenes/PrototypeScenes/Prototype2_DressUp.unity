@@ -3292,7 +3292,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MakeupApplier
   faceRenderer: {fileID: 1556186305}
-  materialIndex: 0
+  faceIndex: 0
 --- !u!1001 &757103509
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3912,8 +3912,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 5.7095947, y: -53.859985}
-  m_SizeDelta: {x: -75.109, y: 37.901}
+  m_AnchoredPosition: {x: 0, y: -53.859985}
+  m_SizeDelta: {x: -40, y: 37.901}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &893126400
 MonoBehaviour:
@@ -8270,6 +8270,18 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -4396642182433536433, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4396642182433536433, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 6a4ed6b1d613d471c8754180fc2fa64f, type: 2}
+    - target: {fileID: -4396642182433536433, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e1f4b224c9a84a07ae0a8201c1a0ddb, type: 2}
     - target: {fileID: 635547659545568360, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: m_Name
       value: HeelBody
