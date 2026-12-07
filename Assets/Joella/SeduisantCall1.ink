@@ -75,7 +75,7 @@ Then the phone clicks, ending the call.
 
 === PitchEstelle ===
 #speaker Blair
-I'm not sure if you're aware, but Estelle is a rising star, and she would really lift up Séduiant's image.
+I'm not sure if you're aware, but Estelle is a rising star, and she would really lift up Séduisant's image.
 
 #speaker Sébastion
 Hah!
@@ -123,15 +123,15 @@ And I think the concept suits Estelle well.
 #speaker Sébastion
 Is that so?
 
-+ [Mention Séduisant's cutsey vibe] ->CutseyVibe
++ [Mention Séduisant's cutesy vibe] ->CutesyVibe
 + [Mention Séduiant's collaboration peices] ->CollabPiece
 
-=== CutseyVibe ===
+=== CutesyVibe ===
 #speaker Blair
 Yes!
 
 #speaker Blair
-Estelle's features naturally compliment Séduisan't s cutsey vibe.
+Estelle's features naturally compliment Séduisant's cutesy vibe.
 
 #speaker Sébastion
 I see...
@@ -155,7 +155,7 @@ Then the phone clicks, and the call ends.
 
 === CollabPiece ===
 #speaker Blair
-Séduisant's newest piece and collabortion with Moo Moo would be perfect for Estelle!
+Séduisant's newest piece and collaboration with Moo Moo would be perfect for Estelle!
 
 #speaker Blair
 She really suits that cute and sultry vibe.

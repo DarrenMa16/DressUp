@@ -50,7 +50,7 @@ Finally, on the last ring, someone picks up.
 I heard you call the first time.
 
 #speaker Dorian
-Do you, pherpas, not know how to read social cues?
+Do you, perhaps, not know how to read social cues?
 
 #speaker Blair
 I'm so sorry. Is now a bad time?
@@ -130,7 +130,7 @@ Now, goodbye.
 The call ends, leaving me baffled.
 
 #speaker Narrator
-I promptly notifiy Eliza of the situation, who gives me a sad smile.
+I promptly notify Eliza of the situation, who gives me a sad smile.
 
 #speaker Eliza
 He's usually a nicer guy.

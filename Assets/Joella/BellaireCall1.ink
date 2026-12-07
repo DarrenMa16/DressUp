@@ -5,7 +5,7 @@ VAR bellaire_catalogue = false
 
 === Start ===
 #speaker Narrator
-I pick up the phone and dial the number for Bellaire
+I pick up the phone and dial the number for Bellaire.
 
 #speaker Narrator
 Luckily, they pick up on the first ring.
@@ -35,10 +35,10 @@ I'd love to. She's a lovely young lady.
 But our collection is highly coveted.
 
 #speaker Daniel
-Why should we sponor Estelle over someone else?
+Why should we sponsor Estelle over someone else?
 
 +[Estelle fits the glamourous look] ->FitsGlamour
-+[Estelle fits the cutsey look] ->FitsCute
++[Estelle fits the cutesy look] ->FitsCute
 
 
 === FitsGlamour ===
@@ -81,19 +81,19 @@ I look forward to hearing from you!
 Yes, well, talk soon, Blair.
 
 #speaker Narrator
-The call ends, leaving your shoulders feeling lighter.
+The call ends, leaving my shoulders feeling lighter.
 
 ->END
 
 === FitsCute ===
 #speaker Blair
-Estelle fits the cutsey look perfectly.
+Estelle fits the cutesy look perfectly.
 
 #speaker Blair
 That pairs well with your brand's image, doesn't it?
 
 #speaker Daniel
-While I appreciate the thought, I'm afriad that's not quite the direction we were thinking of.
+While I appreciate the thought, I'm afraid that's not quite the direction we were thinking of.
 
 #speaker Daniel
 That being said, perhaps we can attempt a partnership at another time.

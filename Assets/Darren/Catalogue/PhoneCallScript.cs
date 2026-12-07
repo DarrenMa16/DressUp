@@ -28,12 +28,17 @@ public class PhoneCallScript : MonoBehaviour
         if(!alreadyCalled){
 
             alreadyCalled = true;
-            DialogueManager.Instance.LoadInky(inkFileToPlay);
+            DialogueManager.Instance.currentCallAttempts += 1;
+            DialogueManager.Instance.LoadInky(inkFileToPlay, uiManager.OpenPhonePanel);
 
         } else
         {
+
             DialogueManager.Instance.LoadInky(alreadyCalledFile, uiManager.OpenPhonePanel);
+        
         }
+
+
 
     }
 

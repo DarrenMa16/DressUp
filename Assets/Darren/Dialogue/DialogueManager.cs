@@ -37,6 +37,14 @@ public class DialogueManager : MonoBehaviour
     public AudioClip type;
 
     Action onPhoneCallFinished;
+    public int maxCallAttempts = 3;
+    public int currentCallAttempts = 0;
+
+    // scene switching bullpoop
+    [Header("Scene Management")]
+    public bool nextSceneIntro;
+    public bool nextSceneCatalogue;
+    public string[] catalogueAccessVariables;
 
     void Awake()
     {
@@ -152,7 +160,44 @@ public class DialogueManager : MonoBehaviour
         }
 
         Debug.Log("END OF STORY " + SceneManager.GetActiveScene().name);
-        
+
+        if (nextSceneIntro)
+        {
+
+            IsDialogueActive = false;
+            SceneManager1.Instance.LoadNextScene();
+            return;
+
+        }
+
+        if (nextSceneCatalogue)
+        {
+            // checking if any of the catalogues have been turned on
+            foreach(string var in catalogueAccessVariables)
+            {
+                if (story.variablesState.GlobalVariableExistsWithName(var))
+                {
+                    if(Convert.ToInt32(story.variablesState[var]) == 1)
+                    {
+                        
+                        IsDialogueActive = false;
+                        SceneManager1.Instance.LoadNextScene();
+                        return;
+
+                    }
+                }
+            }
+
+            if(nextSceneCatalogue && currentCallAttempts >= maxCallAttempts)
+            {
+                IsDialogueActive = false;
+                SceneManager1.Instance.LoadNextScene();
+                return;
+            }
+
+
+        }
+
         // new for phone scene, come back here if it screws things up
         EndDialogue();
         //SceneManagerScript sm = SceneManagerScript.Instance;

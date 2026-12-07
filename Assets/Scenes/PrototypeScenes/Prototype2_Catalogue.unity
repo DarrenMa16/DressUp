@@ -11620,6 +11620,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1921459201}
   m_CullTransparentMesh: 1
+--- !u!1 &1922811351
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1922811352}
+  - component: {fileID: 1922811353}
+  m_Layer: 0
+  m_Name: SceneManager1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1922811352
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1922811351}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.97391003, y: -1.90376, z: -470.83292}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2074174496}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1922811353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1922811351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbc4a0792a51a4a43ac3c1f6d0facd12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneManager1
 --- !u!1001 &1929243017
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13383,6 +13427,7 @@ Transform:
   - {fileID: 2140258942}
   - {fileID: 1946402613}
   - {fileID: 935036673}
+  - {fileID: 1922811352}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2097436013
@@ -13660,6 +13705,16 @@ MonoBehaviour:
   char_choice: 
   typeSource: {fileID: 0}
   type: {fileID: 0}
+  maxCallAttempts: 3
+  currentCallAttempts: 0
+  nextSceneIntro: 0
+  nextSceneCatalogue: 1
+  catalogueAccessVariables:
+  - moomoo_catalogue
+  - seduisant_catalogue
+  - bellaire_catalogue
+  - splain_catalogue
+  - vespera_catalogue
 --- !u!1001 &4357213741685596030
 PrefabInstance:
   m_ObjectHideFlags: 0

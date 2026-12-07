@@ -20,7 +20,7 @@ Hi! This is Blair, Estelle's stylist.
 Oh, yes! Hi!
 
 #speaker Blair
-I'm calling to ask about a possible partnership for the upcoming Newk York Fashion Week.
+I'm calling to ask about a possible partnership for the upcoming New York Fashion Week.
 
 #speaker Momo
 Ah, that.
@@ -65,7 +65,7 @@ That is correct.
 Nice.
 
 #speaker Momo
-But to be honest, it was a really easy question, wans't it?
+But to be honest, it was a really easy question, wasn't it?
 
 #speaker Narrator
 Momo let out a loud cackle.
@@ -184,7 +184,7 @@ It's Bellaire, isn't it?
 Erm... No.
 
 #speaker Momo
-Our aesthetics are so different. How could yo u get it confused?
+Our aesthetics are so different. How could you get it confused?
 
 #speaker Momo
 Did you even do any research?
