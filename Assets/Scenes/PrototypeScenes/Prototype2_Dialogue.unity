@@ -533,6 +533,16 @@ MonoBehaviour:
   char_choice: 
   typeSource: {fileID: 0}
   type: {fileID: 0}
+  maxCallAttempts: 3
+  currentCallAttempts: 0
+  nextSceneIntro: 1
+  nextSceneCatalogue: 1
+  catalogueAccessVariables:
+  - vespera_catalogue
+  - moomoo_catalogue
+  - seduisant_catalogue
+  - splain_catalogue
+  - bellaire_catalogue
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -1062,6 +1072,50 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 278001481959998616, guid: 34098b09fbb464b5b81a95409415d0bf, type: 3}
   m_PrefabInstance: {fileID: 6801520565821265249}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1118698496
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1118698497}
+  - component: {fileID: 1118698498}
+  m_Layer: 0
+  m_Name: SceneManager1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1118698497
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1118698496}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1179.177, y: 0.00002, z: 3636.4116}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1256721080}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1118698498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1118698496}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbc4a0792a51a4a43ac3c1f6d0facd12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneManager1
 --- !u!1 &1210984192
 GameObject:
   m_ObjectHideFlags: 0
@@ -1214,6 +1268,7 @@ Transform:
   - {fileID: 403658303}
   - {fileID: 1215816093}
   - {fileID: 1674323650}
+  - {fileID: 1118698497}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1280338478

@@ -6,7 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Dialogue.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/PrototypeScenes/TitleScene.unity
+    guid: 1bd510b35b142504e94baf4e679a7b85
+  - enabled: 1
+    path: Assets/Scenes/PrototypeScenes/Prototype2_Dialogue.unity
+    guid: 4a3ec8aaaa0c948dd86ad54aefbc2a3e
+  - enabled: 1
+    path: Assets/Scenes/PrototypeScenes/Prototype2_Catalogue.unity
+    guid: 6697d839524454c04bd248912691b1f7
+  - enabled: 1
+    path: Assets/Scenes/PrototypeScenes/Prototype2_DressUp.unity
+    guid: 9e66bf728c2534e62a9d413f9dcf6be4
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
