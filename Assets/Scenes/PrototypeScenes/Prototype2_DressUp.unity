@@ -2561,6 +2561,7 @@ MonoBehaviour:
   closetMenu: {fileID: 1286291825}
   slotPrefab: {fileID: 2971113211480997653, guid: e1890c21a044c4acf99baa2d93ed2479, type: 3}
   slotContainer: {fileID: 773077603}
+  scrollRect: {fileID: 1286291829}
   startingTab: 1
 --- !u!4 &376532876
 Transform:

@@ -17,6 +17,7 @@ public class ClosetManager : MonoBehaviour
     [SerializeField] private GameObject closetMenu;
     [SerializeField] private ClosetSlot slotPrefab;
     [SerializeField] private Transform slotContainer;
+    [SerializeField] private ScrollRect scrollRect;
     [SerializeField] private ClothingType startingTab = ClothingType.Tops;
 
     // Runtime state (the ScriptableObjects are never modified at runtime)
@@ -64,6 +65,7 @@ public class ClosetManager : MonoBehaviour
     {
         currentTab = type;
         RefreshUI();
+        ResetScroll();
         OnTabChanged?.Invoke(type);
     }
 
@@ -116,6 +118,18 @@ public class ClosetManager : MonoBehaviour
     {
         //Can't wear something you don't own
         if (!IsOwned(item)) return;
+
+        //When Equipping a Dress, Unequip the Top & Bottoms
+        //When Equipping a Top or Bottom, Unequip the Dress
+        if(item.clothingType == ClothingType.Dress)
+        {
+            Unequip(ClothingType.Tops);
+            Unequip(ClothingType.Bottoms);
+        }
+        else if(item.clothingType == ClothingType.Tops || item.clothingType == ClothingType.Bottoms)
+        {
+            Unequip(ClothingType.Dress);
+        }
 
         if (equipped.TryGetValue(item.clothingType, out var previous) && previous != null && previous != item)
             OnItemUnequipped?.Invoke(previous);
@@ -219,6 +233,14 @@ public class ClosetManager : MonoBehaviour
         //Make sure layout groups catch up if the menu is open
         // if (slotContainer is RectTransform rect && slotContainer.gameObject.activeInHierarchy)
         //     LayoutRebuilder.ForceRebuildLayoutImmediate(rect);
+    }
+
+    private void ResetScroll()
+    {
+        if(scrollRect == null) return;
+        Canvas.ForceUpdateCanvases();
+        scrollRect.StopMovement();
+        scrollRect.verticalNormalizedPosition = 1f;
     }
 
     //--- Automatically Populate the Catalog with Clothing Items --//

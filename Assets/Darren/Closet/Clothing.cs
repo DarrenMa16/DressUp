@@ -31,6 +31,7 @@ public class Clothing : ScriptableObject
 
     [Header("Item Status")]
     public bool itemOwned;
+    public bool itemUnlocked;
 
     [Header("Stats")]
     [SerializeField] private List<StatEntry> statEntries = new List<StatEntry>();

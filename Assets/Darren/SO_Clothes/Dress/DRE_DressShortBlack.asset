@@ -20,12 +20,13 @@ MonoBehaviour:
   itemOwned: 1
   statEntries:
   - stat: 0
-    value: 2
+    value: 4
   - stat: 1
-    value: 11
+    value: 22
   - stat: 2
-    value: 5
+    value: 10
   - stat: 4
-    value: 8
+    value: 16
   icon: {fileID: 443396536, guid: 6da2af6e9b12e4cf6814eb0dcd53293b, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}
