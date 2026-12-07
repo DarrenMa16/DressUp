@@ -65,12 +65,12 @@ public class CatalogueUIManager : MonoBehaviour
         }
 
         StartCoroutine(SwitchPanel(phonePanel, tablePanel));
-        model.SetActive(false);
+        //model.SetActive(false);
     }
     public void ClosePhonePanel()
     {
         StartCoroutine(SwitchPanel(tablePanel, phonePanel));
-        model.SetActive(true);
+        //model.SetActive(true);
     }
 
     //Switch Catalogue Pages
