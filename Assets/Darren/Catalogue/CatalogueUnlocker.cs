@@ -80,6 +80,17 @@ public class CatalogueUnlocker : MonoBehaviour
         }
     }
 
+    public static void UnlockAllHouses()
+    {
+        for(int i = 0; i < entries.Length; i++)
+        {
+            if(ClosetManager.Instance != null)
+            {
+                ClosetManager.Instance.SetHouseUnlocked(entries[i].house, true);
+            }
+        }
+    }
+
     private void Unbind()
     {
         if (story == null) return;

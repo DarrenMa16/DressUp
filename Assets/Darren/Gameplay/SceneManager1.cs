@@ -28,6 +28,7 @@ public class SceneManager1 : MonoBehaviour
 
     public void FreeDressMode()
     {
+        SceneManager.LoadScene("3_FreePlay");
     }
 
     public void NarrativeMode()

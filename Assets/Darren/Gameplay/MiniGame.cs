@@ -20,6 +20,8 @@ public class MiniGame : MonoBehaviour
     void Start()
     {
         StartRound();
+        CatalogueUnlocker.UnlockAllHouses();
+        closetManager.RefreshUI();
     }
 
     public void StartRound()
