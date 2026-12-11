@@ -17,8 +17,14 @@ public class ClosetManager : MonoBehaviour
     [SerializeField] private GameObject closetMenu;
     [SerializeField] private ClosetSlot slotPrefab;
     [SerializeField] private Transform slotContainer;
-    [SerializeField] private ScrollRect scrollRect;
     [SerializeField] private ClothingType startingTab = ClothingType.Tops;
+
+    [Header("Scroll Rect")]
+    [SerializeField] private ScrollRect scrollRect;
+    [SerializeField] private RectTransform scrollArea;
+    [SerializeField] private float minPanelHeight = 1000f;
+    [SerializeField] private float maxPanelHeight = 3100f;
+    [SerializeField] private float heightOffset = 300f;
 
     //Houses whose catalogue is unlocked
     //Base - always available
@@ -226,7 +232,7 @@ public class ClosetManager : MonoBehaviour
 
     // --- UI --- //
 
-    private void RefreshUI()
+    public void RefreshUI()
     {
         if (slotContainer == null || slotPrefab == null)
         {
@@ -262,11 +268,18 @@ public class ClosetManager : MonoBehaviour
             slotPool[i].Bind(item, IsOwned(item), IsEquipped(item), houseIcons.GetIcon(item.house), OnSlotClicked);
         }
 
+        //Resize Scroll Rect everytime the UI is refreshed
+        ResizeScroll();
+
+        //Reset Scroll so it'll always be at the top
+        ResetScroll();
+
         //Make sure layout groups catch up if the menu is open
         // if (slotContainer is RectTransform rect && slotContainer.gameObject.activeInHierarchy)
         //     LayoutRebuilder.ForceRebuildLayoutImmediate(rect);
     }
 
+    //--- Scroll Rect ---//
     private void ResetScroll()
     {
         if(scrollRect == null) return;
@@ -274,6 +287,22 @@ public class ClosetManager : MonoBehaviour
         scrollRect.StopMovement();
         scrollRect.verticalNormalizedPosition = 1f;
     }
+
+    private void ResizeScroll()
+    {
+        if(scrollRect == null || scrollRect.content == null || scrollArea == null) return;
+
+        RectTransform content = scrollRect.content;
+
+        //Let layout group calculate the content's real height first
+        LayoutRebuilder.ForceRebuildLayoutImmediate(content);
+
+        float contentHeight = LayoutUtility.GetPreferredHeight(content);
+        float height = Mathf.Clamp(contentHeight, minPanelHeight, maxPanelHeight);
+
+        scrollArea.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, height + heightOffset);
+    }
+
 
     //--- Automatically Populate the Catalog with Clothing Items --//
     #if UNITY_EDITOR

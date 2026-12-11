@@ -9,6 +9,9 @@ public class ScorePanel : MonoBehaviour
     [Header("Source")]
     [SerializeField] private MiniGame miniGame;
 
+    [Header("Model")]
+    [SerializeField] private GameObject model;
+
     [Header("Score Panel")]
     [SerializeField] private TMP_Text scoreText;
     [SerializeField] private TMP_Text rankText;
@@ -36,6 +39,9 @@ public class ScorePanel : MonoBehaviour
     //MiniGame will call this function when Invoke is called
     public void ShowScore(ScoreBreakdown score)
     {
+        //Turn Off Model
+        model.SetActive(false);
+
         //Debug.Log("ShowScore was called!");
 
         scoreText.text = "Score: " + score.finalScore.ToString("0");
@@ -61,8 +67,10 @@ public class ScorePanel : MonoBehaviour
 
     public void ClosePanel()
     {
-        SceneManager.LoadScene("TitleScreen");
-
+        //Turn Off Panel
         gameObject.SetActive(false);
+
+        //Turn On Model
+        model.SetActive(true);
     }
 }
