@@ -8,6 +8,7 @@ public class ScorePanel : MonoBehaviour
 {
     [Header("Source")]
     [SerializeField] private MiniGame miniGame;
+    [SerializeField] private NarrativeGame narrativeGame;
 
     [Header("Model")]
     [SerializeField] private GameObject model;
@@ -22,7 +23,11 @@ public class ScorePanel : MonoBehaviour
 
     void Awake()
     {
-        miniGame.OnOutfitScored += ShowScore;
+        if(miniGame != null)
+            miniGame.OnOutfitScored += ShowScore;
+        
+        if(narrativeGame != null)
+            narrativeGame.OnOutfitScored += ShowScore;
     }
 
     void Start()
@@ -34,9 +39,12 @@ public class ScorePanel : MonoBehaviour
     {
         if(miniGame != null)
             miniGame.OnOutfitScored -= ShowScore;
+        
+        if(narrativeGame != null)
+            narrativeGame.OnOutfitScored -= ShowScore;
     }
 
-    //MiniGame will call this function when Invoke is called
+    //MiniGame or NarrativeGame will call this function when Invoke is called
     public void ShowScore(ScoreBreakdown score)
     {
         //Turn Off Model

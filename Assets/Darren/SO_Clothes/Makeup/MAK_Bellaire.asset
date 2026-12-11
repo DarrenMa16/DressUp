@@ -18,6 +18,8 @@ MonoBehaviour:
   feetType: 0
   house: 0
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 800
   statEntries:
   - stat: 0
     value: 2

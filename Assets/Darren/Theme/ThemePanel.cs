@@ -6,6 +6,7 @@ public class ThemePanel : MonoBehaviour
 {
     [Header("Source")]
     [SerializeField] private MiniGame miniGame;
+    [SerializeField] private NarrativeGame narrativeGame;
     [SerializeField] private AttributeIcons icons;
 
     [Header("Theme Panel")]
@@ -18,17 +19,32 @@ public class ThemePanel : MonoBehaviour
 
     void Start()
     {
-        //Listen for new themes being chosen in the MiniGame
-        miniGame.OnThemeChosen += ShowTheme;
+        if(miniGame != null)
+        {
+             //Listen for new themes being chosen in the MiniGame
+            miniGame.OnThemeChosen += ShowTheme;
 
-        //Theme may have been picked before we started so show it now
-        if(miniGame.CurrentTheme != null) ShowTheme(miniGame.CurrentTheme);
+            //Theme may have been picked before we started so show it now
+            if(miniGame.CurrentTheme != null) ShowTheme(miniGame.CurrentTheme);
+        }
+
+        if(narrativeGame != null)
+        {
+             //Listen for new themes being chosen in the MiniGame
+            narrativeGame.OnThemeChosen += ShowTheme;
+
+            //Theme may have been picked before we started so show it now
+            if(narrativeGame.CurrentTheme != null) ShowTheme(narrativeGame.CurrentTheme);
+        }
     }
 
     void OnDestroy()
     {
         if(miniGame != null) 
             miniGame.OnThemeChosen -= ShowTheme;
+        
+        if(narrativeGame != null)
+            narrativeGame.OnThemeChosen -= ShowTheme;
     }
 
     //Note

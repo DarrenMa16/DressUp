@@ -33,7 +33,8 @@ public class SceneManager1 : MonoBehaviour
 
     public void NarrativeMode()
     {
-        SceneManager.LoadScene("Prototype2_Dialogue");
+        //Change this to narrative level 1
+        SceneManager.LoadScene("3_Dressup_1");
     }
 
 

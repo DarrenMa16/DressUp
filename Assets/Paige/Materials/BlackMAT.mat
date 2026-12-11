@@ -1,5 +1,22 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+<<<<<<< Updated upstream
+--- !u!114 &-4371359802914697731
+=======
+--- !u!114 &-1645347188783213725
+>>>>>>> Stashed changes
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -7,8 +24,12 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: BlackMAT
+  m_Name: Material
+<<<<<<< Updated upstream
   m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+=======
+  m_Shader: {fileID: -6465566751694194690, guid: b861a66b5f14e4abe9a9d72d49769967, type: 3}
+>>>>>>> Stashed changes
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -17,8 +38,12 @@ Material:
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
+<<<<<<< Updated upstream
   stringTagMap:
     RenderType: Opaque
+=======
+  stringTagMap: {}
+>>>>>>> Stashed changes
   disabledShaderPasses:
   - MOTIONVECTORS
   m_LockedProperties: 
@@ -69,6 +94,13 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+<<<<<<< Updated upstream
+=======
+    - _Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+>>>>>>> Stashed changes
     - unity_Lightmaps:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -101,14 +133,28 @@ Material:
     - _GlossMapScale: 1
     - _Glossiness: 0.16568337
     - _GlossyReflections: 1
+<<<<<<< Updated upstream
     - _Metallic: 0
     - _Mode: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.02
+=======
+    - _MaxBrightness: 1.5
+    - _Metallic: 0
+    - _MinBrighness: 0.5
+    - _Mode: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.02
+    - _QueueControl: 0
+>>>>>>> Stashed changes
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _ScreenSpaceReflections: 1
     - _ScreenSpaceReflectionsContributeTransparent: 1
+<<<<<<< Updated upstream
+=======
+    - _Shades: 0.2
+>>>>>>> Stashed changes
     - _Smoothness: 0.16568337
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
@@ -120,22 +166,14 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 0.26221728, g: 0.26221728, b: 0.26221728, a: 1}
-    - _Color: {r: 0.26221725, g: 0.26221725, b: 0.26221725, a: 1}
+<<<<<<< Updated upstream
+    - _BaseColor: {r: 0.29332623, g: 0.16783467, b: 0.25666988, a: 1}
+    - _Color: {r: 0.2933262, g: 0.16783464, b: 0.25666985, a: 1}
+=======
+    - _BaseColor: {r: 0.9063317, g: 0.882121, b: 0.80948865, a: 1}
+    - _Color: {r: 0.9063317, g: 0.882121, b: 0.80948865, a: 1}
+>>>>>>> Stashed changes
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!114 &2359111546085132015
-MonoBehaviour:
-  m_ObjectHideFlags: 11
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
-  version: 10
