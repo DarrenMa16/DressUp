@@ -69,6 +69,8 @@ public class ClosetManager : MonoBehaviour
     {
         currentTab = startingTab;
         RefreshUI();
+        //Reset Scroll so it'll always be at the top
+        ResetScroll();
     }
 
     // --- Tab Switching --- //
@@ -270,9 +272,6 @@ public class ClosetManager : MonoBehaviour
 
         //Resize Scroll Rect everytime the UI is refreshed
         ResizeScroll();
-
-        //Reset Scroll so it'll always be at the top
-        ResetScroll();
 
         //Make sure layout groups catch up if the menu is open
         // if (slotContainer is RectTransform rect && slotContainer.gameObject.activeInHierarchy)
