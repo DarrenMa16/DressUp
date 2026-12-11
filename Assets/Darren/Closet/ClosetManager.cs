@@ -91,18 +91,18 @@ public class ClosetManager : MonoBehaviour
 
     public bool IsOwned(Clothing item) => item != null && owned.Contains(item);
 
-    public bool TryPurchase(Clothing item)
-    {
-        if (item == null || IsOwned(item)) return false;
+    // public bool TryPurchase(Clothing item)
+    // {
+    //     if (item == null || IsOwned(item)) return false;
 
-        // TODO: add a price field to Clothing, then check/spend currency here.
-        // if (!CurrencyManager.Instance.TrySpend(item.price)) return false;
+    //     // TODO: add a price field to Clothing, then check/spend currency here.
+    //     // if (!CurrencyManager.Instance.TrySpend(item.price)) return false;
 
-        owned.Add(item);
-        OnItemPurchased?.Invoke(item);
-        RefreshUI();
-        return true;
-    }
+    //     owned.Add(item);
+    //     OnItemPurchased?.Invoke(item);
+    //     RefreshUI();
+    //     return true;
+    // }
 
     // --- House Ownership --- //
     public void SetHouseUnlocked(House house, bool unlocked)
@@ -218,12 +218,12 @@ public class ClosetManager : MonoBehaviour
         OnItemSelected?.Invoke(item);
 
         //Not Owned = Shop Behaviour
-        if (!IsOwned(item))
-        {
-            //Add in Pop Up to Confirm Purchase
-            TryPurchase(item);
-            return;
-        }
+        // if (!IsOwned(item))
+        // {
+        //     //Add in Pop Up to Confirm Purchase
+        //     TryPurchase(item);
+        //     return;
+        // }
 
         //Owned = closet behavior (click again to take it off)
         if (IsEquipped(item))
