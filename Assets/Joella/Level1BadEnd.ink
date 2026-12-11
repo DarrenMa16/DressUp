@@ -22,7 +22,7 @@ Absolutely ridiculous.
 Did you even try?
 
 #speaker Estelle
-Estelle points as my accusingly.
+Estelle points as me accusingly.
 
 #speaker Estelle
 If you mess up again, you're fucking fired.
