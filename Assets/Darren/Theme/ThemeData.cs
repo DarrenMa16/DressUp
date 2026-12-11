@@ -11,7 +11,8 @@ public enum Style {
     Noir, 
     Opulence, 
     Dreamy, 
-    Sophisticated
+    Sophisticated,
+    DarkAllure
 }
 
 [CreateAssetMenu(fileName = "ThemeData", menuName = "Scriptable Objects/ThemeData")]
