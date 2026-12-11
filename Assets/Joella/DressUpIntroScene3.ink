@@ -3,25 +3,7 @@
 === Start ===
 
 #speaker Narrator
-It's almost New York fashion week.
-
-#speaker Narrator
-The room is full of models and celebrities trying on clothes.
-
-#speaker Narrator
-But the only name I care about is Estelle Fanning.
-
-#speaker Narrator
-Rising actress, Estelle Fanning. Who doesn't know that name?
-
-#speaker Narrator
-She has such a lovely face and figure, hair pinned up like a doll.
-
-#speaker Narrator
-I've always said I would kill to work with a model like that.
-
-#speaker Narrator
-And today might finally be my chance to.
+Sitting in the waiting room, my hands start to get sweaty. The probation period for my styling job starts today.
 
 #speaker ?
 Blair? Do we have a Blair here?
@@ -33,15 +15,6 @@ I look up from my seat to find a brunette woman calling my name.
 That's would be me.
 
 #speaker Narrator
-The woman looks me up and down.
-
-#speaker ?
-You?
-
-#speaker Blair
-Yes. Me.
-
-#speaker Narrator
 The woman lets out a laugh.
 
 #speaker ?
@@ -51,6 +24,9 @@ Name's Eliza. Come with me.
 === MeetEstelle ===
 #speaker Narrator
 We wait for Estelle in a private room.
+
+#speaker Narrator
+Estelle Fanning, the rising actress everyone has their eyes on; it'll be an honour to style her.
 
 #speaker Narrator
 Finally, I hear the click of a lock, and I turn around to find Estelle stepping out of the change room.
@@ -75,9 +51,6 @@ And what's your name?
 
 #speaker Blair
 I'm Blair. It's so nice to—
-
-#speaker Estelle
-You can drop the formalities. I'm not interested.
 
 #speaker Estelle
 Eliza, could you please, ever so kindly, inform—
@@ -108,9 +81,6 @@ What's the assignment she's referring to?
 
 #speaker Eliza
 Well, your first assignment is to dress Estelle for New York Fashion Week.
-
-#speaker Blair
-Oh, wow.
 
 #speaker Eliza
 As you know, she's an actress, not a model.
@@ -177,10 +147,7 @@ Understood?
 Understood.
 
 #speaker Eliza
-Good.
-
-#speaker Eliza
-Each house has styles they're known for.
+Good. Each house has styles they're known for.
 
 #speaker Eliza
 I would study up on their history too, if I were you.
@@ -198,9 +165,6 @@ I nod, making a mental note to do some self-studying.
 I know how, of course.
 
 #speaker Eliza
-Perfect.
-
-#speaker Eliza
 Good to know you're not entirely incompetent, at least.
 
 -> Continue1
@@ -210,10 +174,7 @@ Good to know you're not entirely incompetent, at least.
 So, to be clear, securing fashion houses as partners is YOUR job.
 
 #speaker Eliza
-Be smart about it.
-
-#speaker Eliza
-Partnerships can be the difference between a viral moment and a tragic flop.
+Partnerships can be the difference between a viral moment and a tragic flop. So be smart about it.
 
 #speaker Narrator
 I nod.
@@ -240,7 +201,7 @@ And if you consistently perform well during this probation period, then maybe yo
 Oh, and I almost forgot.
 
 #speaker Eliza
-Your budget is $100,000.
+Your budget is $50,000.
 
 #speaker Eliza
 That's cumulative. Across all events. Don't mix that up.
