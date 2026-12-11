@@ -61,6 +61,7 @@ public static class ScoreCalculator
             }
         }
 
+
         return totals;
     }
 
