@@ -61,6 +61,9 @@ Blonde hair pinned up with a pink flush across her cheeks, she looks every bit a
 #speaker Estelle
 You're the new hire?
 
+#speaker Estelle
+Or I guess, you're on probation job period, right?
+
 #speaker Narrator
 I nod.
 
@@ -229,6 +232,9 @@ Estelle and I will be expecting something good.
 
 #speaker Eliza
 Great, even.
+
+#speaker Eliza
+And if you consistently perform well during this probation period, then maybe you'll be hired long-term!
 
 #speaker Eliza
 Oh, and I almost forgot.
