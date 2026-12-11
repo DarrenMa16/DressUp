@@ -117,7 +117,7 @@ Material:
     - _GlossMapScale: 1
     - _Glossiness: 0.5
     - _GlossyReflections: 1
-    - _MaxBrightness: 1.45
+    - _MaxBrightness: 1.97
     - _Metallic: 0
     - _MinBrighness: 0.55
     - _Mode: 0
