@@ -8,7 +8,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Material
-    second: {fileID: 2100000, guid: ac824c6e6f6a14e099435dc41a17d19a, type: 2}
+    second: {fileID: 2100000, guid: 9af419d9ce7614bfa95cf81de1a0fcb3, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
