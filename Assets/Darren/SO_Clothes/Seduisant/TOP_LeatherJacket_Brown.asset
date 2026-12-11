@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: TOP_LeatherJacket_Brown
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Leather Jacket (Brown)
-  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
+  itemDescription: A protective piece visually softened by its colour.
   clothingType: 1
   feetType: 0
   house: 1
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 8500
   statEntries:
   - stat: 1
     value: 15
@@ -27,3 +29,4 @@ MonoBehaviour:
     value: 8
   icon: {fileID: 1087724386, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

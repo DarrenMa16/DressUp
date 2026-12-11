@@ -26,6 +26,17 @@ public class SceneManager1 : MonoBehaviour
         SceneManager.LoadScene(nextIndex);
     }
 
+    public void FreeDressMode()
+    {
+        SceneManager.LoadScene("3_FreePlay");
+    }
+
+    public void NarrativeMode()
+    {
+        //Change this to narrative level 1
+        SceneManager.LoadScene("3_Dressup_1");
+    }
+
 
     void Start()
     {

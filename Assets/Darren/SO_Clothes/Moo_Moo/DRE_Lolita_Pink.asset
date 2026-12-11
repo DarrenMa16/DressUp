@@ -13,12 +13,13 @@ MonoBehaviour:
   m_Name: DRE_Lolita_Pink
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Lolita Dress (Pink)
-  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
+  itemDescription: Adorably stylish, it'll leave any passerby gushing.
   clothingType: 7
   feetType: 0
   house: 5
   itemOwned: 1
   itemUnlocked: 0
+  itemCost: 0
   statEntries:
   - stat: 0
     value: 40

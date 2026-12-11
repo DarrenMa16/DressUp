@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: MAK_Splain
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Splain Look
-  itemDescription: 
+  itemDescription: A clean no-make up make up look.
   clothingType: 8
   feetType: 0
-  house: 0
+  house: 4
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 3200
   statEntries:
   - stat: 1
     value: 2

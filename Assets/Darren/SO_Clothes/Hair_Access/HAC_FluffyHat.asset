@@ -15,7 +15,11 @@ MonoBehaviour:
   itemName: Fluffy Hat
   itemDescription: Soft as snow, it warms your heart AND your head.
   clothingType: 4
+  feetType: 0
+  house: 0
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 2500
   statEntries:
   - stat: 0
     value: 3
@@ -23,3 +27,4 @@ MonoBehaviour:
     value: 2
   icon: {fileID: 349209207, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

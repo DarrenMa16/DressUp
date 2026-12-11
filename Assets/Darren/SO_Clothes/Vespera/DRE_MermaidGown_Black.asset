@@ -13,12 +13,13 @@ MonoBehaviour:
   m_Name: DRE_MermaidGown_Black
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Mermaid Gown (Black)
-  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
+  itemDescription: Sexy and romantic, what more could you want?
   clothingType: 7
   feetType: 0
   house: 3
   itemOwned: 1
   itemUnlocked: 0
+  itemCost: 12500
   statEntries:
   - stat: 2
     value: 30

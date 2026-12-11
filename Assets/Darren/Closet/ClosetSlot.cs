@@ -5,6 +5,7 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
 using System.Linq;
+using System.Reflection;
 
 [System.Serializable]
 public class ClosetSlot : MonoBehaviour
@@ -22,6 +23,8 @@ public class ClosetSlot : MonoBehaviour
     [SerializeField] private Image stat1Icon;
     [SerializeField] private Image stat2Icon;
     [SerializeField] private Image houseIconImage;
+    [SerializeField] private Image priceTag;
+    [SerializeField] private TMP_Text price;
 
     [Header("Colors")]
     [SerializeField] private Color ownedColor = Color.white;
@@ -72,6 +75,12 @@ public class ClosetSlot : MonoBehaviour
 
         ShowStats(item);
 
+        //Set the price
+        if(price != null)
+        {
+            price.text = "$" + item.itemCost.ToString("N0");
+        }
+
         //Set the house icon
         if(houseIconImage != null)
         {
@@ -79,8 +88,8 @@ public class ClosetSlot : MonoBehaviour
         }
 
         //Set the locked indicator depending on the isOwned status
-        if(lockedIndicator != null)
-            lockedIndicator.SetActive(!isOwned);
+        // if(lockedIndicator != null)
+        //     lockedIndicator.SetActive(!isOwned);
         
         //Set the equipped indicator depending on the isEquipped status
         if(equippedIndicator != null)

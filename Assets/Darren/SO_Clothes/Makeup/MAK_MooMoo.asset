@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: MAK_MooMoo
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Moo Moo Look
-  itemDescription: 
+  itemDescription: A loveable and sweet look that melts others' hearts.
   clothingType: 8
   feetType: 0
-  house: 0
+  house: 5
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 2900
   statEntries:
   - stat: 0
     value: 3

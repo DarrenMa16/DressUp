@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: TOP_DarkCorset_Brown
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Dark Corset (Brown)
-  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
+  itemDescription: 'For a cinched waist: please use with caution.'
   clothingType: 1
   feetType: 0
   house: 1
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 8000
   statEntries:
   - stat: 1
     value: 12
@@ -27,3 +29,4 @@ MonoBehaviour:
     value: 7
   icon: {fileID: 1087724386, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

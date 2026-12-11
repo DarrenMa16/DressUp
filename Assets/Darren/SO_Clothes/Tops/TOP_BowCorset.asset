@@ -15,7 +15,11 @@ MonoBehaviour:
   itemName: Bow Corset
   itemDescription: A classic vibe with a cutesy twist.
   clothingType: 1
+  feetType: 0
+  house: 0
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 3300
   statEntries:
   - stat: 0
     value: 9
@@ -25,3 +29,4 @@ MonoBehaviour:
     value: 13
   icon: {fileID: 1087724386, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

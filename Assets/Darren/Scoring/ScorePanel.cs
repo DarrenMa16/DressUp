@@ -1,19 +1,34 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 using TMPro;
+using System.ComponentModel;
 
 public class ScorePanel : MonoBehaviour
 {
     [Header("Source")]
     [SerializeField] private MiniGame miniGame;
+    [SerializeField] private NarrativeGame narrativeGame;
+    [SerializeField] private MoneyDisplay moneyDisplay;
+
+    [Header("Model")]
+    [SerializeField] private GameObject model;
 
     [Header("Score Panel")]
     [SerializeField] private TMP_Text scoreText;
     [SerializeField] private TMP_Text rankText;
+    [SerializeField] private TMP_Text messageText;
+
+    [Header("Vars")]
+    private bool win = false;
 
     void Awake()
     {
-        miniGame.OnOutfitScored += ShowScore;
+        if(miniGame != null)
+            miniGame.OnOutfitScored += ShowScore;
+        
+        if(narrativeGame != null)
+            narrativeGame.OnOutfitScored += ShowScore;
     }
 
     void Start()
@@ -25,14 +40,22 @@ public class ScorePanel : MonoBehaviour
     {
         if(miniGame != null)
             miniGame.OnOutfitScored -= ShowScore;
+        
+        if(narrativeGame != null)
+            narrativeGame.OnOutfitScored -= ShowScore;
     }
 
-    //MiniGame will call this function when Invoke is called
+    //MiniGame or NarrativeGame will call this function when Invoke is called
     public void ShowScore(ScoreBreakdown score)
     {
+        //Turn Off Model
+        model.SetActive(false);
+
         //Debug.Log("ShowScore was called!");
 
         scoreText.text = "Score: " + score.finalScore.ToString("0");
+
+        messageText.text = score.tier.message;
 
         if(score.tier != null) 
             rankText.text = "Rank: " + score.tier.tierName;
@@ -42,8 +65,24 @@ public class ScorePanel : MonoBehaviour
         gameObject.SetActive(true);
     }
 
+    //Win or Lose
+    public void Win(ScoreBreakdown score)
+    {
+        if(score.finalScore >= 60)
+        {
+            win = true;
+        }
+    }
+
     public void ClosePanel()
     {
+        //Turn Off Panel
         gameObject.SetActive(false);
+
+        //Turn On Model
+        model.SetActive(true);
+
+        //Turn on shopping cart
+        moneyDisplay.cartObject.SetActive(true);
     }
 }

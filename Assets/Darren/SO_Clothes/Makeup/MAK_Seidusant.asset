@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: MAK_Seidusant
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: "S\xE9duisant Look"
-  itemDescription: 
+  itemDescription: That's a real seductive look, hm?
   clothingType: 8
   feetType: 0
-  house: 0
+  house: 1
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 2600
   statEntries:
   - stat: 1
     value: 3

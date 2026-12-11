@@ -15,7 +15,11 @@ MonoBehaviour:
   itemName: Button Up
   itemDescription: "A top that pairs well with almost any bottom\u2014a staple in any wardrobe."
   clothingType: 1
+  feetType: 0
+  house: 0
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 2500
   statEntries:
   - stat: 0
     value: 2
@@ -27,3 +31,4 @@ MonoBehaviour:
     value: 5
   icon: {fileID: 1087724386, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

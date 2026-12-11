@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: MAK_Bellaire
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Bellaire Look
-  itemDescription: 
+  itemDescription: A look that screams glamourous.
   clothingType: 8
   feetType: 0
-  house: 0
+  house: 2
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 3200
   statEntries:
   - stat: 0
     value: 2

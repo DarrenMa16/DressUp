@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: BTM_PencilSkirt_Black
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Penciol Skirt (Black)
-  itemDescription: Sexy, glamorous, and irresistible. Not to mention a great way to show off your legs.
+  itemDescription: A classic office staple that is unexplicably sexy.
   clothingType: 2
   feetType: 0
   house: 4
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 7400
   statEntries:
   - stat: 3
     value: 15
@@ -27,3 +29,4 @@ MonoBehaviour:
     value: 5
   icon: {fileID: -147022941, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}
