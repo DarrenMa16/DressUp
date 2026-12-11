@@ -309,6 +309,62 @@ MonoBehaviour:
       m_LigatureGlyphID: 249
     - m_ComponentGlyphIDs: 5000000050000000u
       m_LigatureGlyphID: 249
+    - m_ComponentGlyphIDs: 57000000d80000005d000000u
+      m_LigatureGlyphID: 262
+    - m_ComponentGlyphIDs: 57000000d800000057000000u
+      m_LigatureGlyphID: 261
+    - m_ComponentGlyphIDs: 570000005d000000u
+      m_LigatureGlyphID: 262
+    - m_ComponentGlyphIDs: 5700000057000000u
+      m_LigatureGlyphID: 261
+    - m_ComponentGlyphIDs: 51000000d1000000u
+      m_LigatureGlyphID: 250
+    - m_ComponentGlyphIDs: 5100000051000000u
+      m_LigatureGlyphID: 250
+    - m_ComponentGlyphIDs: 46000000d80000004b000000u
+      m_LigatureGlyphID: 263
+    - m_ComponentGlyphIDs: 46000000d80000004e000000u
+      m_LigatureGlyphID: 257
+    - m_ComponentGlyphIDs: 460000004b000000u
+      m_LigatureGlyphID: 263
+    - m_ComponentGlyphIDs: 460000004e000000u
+      m_LigatureGlyphID: 257
+    - m_ComponentGlyphIDs: 49000000d800000049000000d80000004f000000u
+      m_LigatureGlyphID: 247
+    - m_ComponentGlyphIDs: 49000000d800000049000000d80000004c000000u
+      m_LigatureGlyphID: 246
+    - m_ComponentGlyphIDs: 49000000d800000049000000d800000057000000u
+      m_LigatureGlyphID: 260
+    - m_ComponentGlyphIDs: 49000000d80000004f000000u
+      m_LigatureGlyphID: 245
+    - m_ComponentGlyphIDs: 49000000d80000004c000000u
+      m_LigatureGlyphID: 244
+    - m_ComponentGlyphIDs: 49000000d800000049000000u
+      m_LigatureGlyphID: 243
+    - m_ComponentGlyphIDs: 49000000d800000057000000u
+      m_LigatureGlyphID: 259
+    - m_ComponentGlyphIDs: 49000000d80000004d000000u
+      m_LigatureGlyphID: 258
+    - m_ComponentGlyphIDs: 49000000490000004f000000u
+      m_LigatureGlyphID: 247
+    - m_ComponentGlyphIDs: 490000004900000057000000u
+      m_LigatureGlyphID: 260
+    - m_ComponentGlyphIDs: 49000000490000004c000000u
+      m_LigatureGlyphID: 246
+    - m_ComponentGlyphIDs: 4900000049000000u
+      m_LigatureGlyphID: 243
+    - m_ComponentGlyphIDs: 4900000057000000u
+      m_LigatureGlyphID: 259
+    - m_ComponentGlyphIDs: 490000004c000000u
+      m_LigatureGlyphID: 244
+    - m_ComponentGlyphIDs: 490000004d000000u
+      m_LigatureGlyphID: 258
+    - m_ComponentGlyphIDs: 490000004f000000u
+      m_LigatureGlyphID: 245
+    - m_ComponentGlyphIDs: 4e000000d80000004a000000u
+      m_LigatureGlyphID: 239
+    - m_ComponentGlyphIDs: 24000000d800000028000000u
+      m_LigatureGlyphID: 135
     m_GlyphPairAdjustmentRecords: []
     m_MarkToBaseAdjustmentRecords: []
     m_MarkToMarkAdjustmentRecords: []
