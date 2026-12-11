@@ -8,6 +8,7 @@ public class CharacterDresser : MonoBehaviour
     [SerializeField] private GameObject panties;
     [SerializeField] private GameObject heelsModel;
     [SerializeField] private GameObject flatsModel;
+    [SerializeField] private GameObject nailsModel;
 
     void Start()
     {
@@ -59,6 +60,12 @@ public class CharacterDresser : MonoBehaviour
             panties.SetActive(false);
         }
 
+        //Turn off nails
+        if(item.itemName == "Necklace & Gloves")
+        {
+            nailsModel.SetActive(false);
+        }
+
         SetVisible(item, true);
     }
 
@@ -78,6 +85,12 @@ public class CharacterDresser : MonoBehaviour
         {
             bra.SetActive(true);
             panties.SetActive(true);
+        }
+
+        //Turn on nails
+        if(item.itemName == "Necklace & Gloves")
+        {
+            nailsModel.SetActive(true);
         }
         
         SetVisible(item, false);

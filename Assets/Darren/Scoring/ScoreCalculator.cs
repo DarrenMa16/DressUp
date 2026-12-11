@@ -7,11 +7,14 @@ public static class ScoreCalculator
 {
     [Header("Score Breakdown")]
     public const float maxStatTotal = 100f;
-    public const float clothingMax = 40f;
+    public const float clothingMax = 45f;
     public const float primaryMax = 25f;
-    public const float secondaryMax = 10f;
+    public const float secondaryMax = 15f;
     public const float tertiaryMax = 5f;
     public const float themeBonusMax = 0.10f;
+    public const float baseBonus = 0.20f;
+    public const float houseBonusTwoPiece = 0.10f;
+    public const float houseBonusFull = 0.15f;
 
     [Header("Score Tier Variables")]
     public const float goodScoreMin = 70;
@@ -19,11 +22,13 @@ public static class ScoreCalculator
     [Header("Clothing Item Max Stats")]
     private const float topsMax = 30f;
     private const float bottomsMax = 30f;
+    private const float dressMax = 60f;
     private const float shoesMax = 20f;
     private const float hairMax = 10f;
     private const float headAccessMax = 5f;
     private const float neckAccessMax = 5f;
     private const float faceAccessMax = 5f;
+    private const float makeupMax = 5f;
 
     //Get Outfit Stats
         //Adds up each stat across every worn item
@@ -161,10 +166,12 @@ public static class ScoreCalculator
             case ClothingType.Hair: return hairMax;
             case ClothingType.Tops: return topsMax;
             case ClothingType.Bottoms: return bottomsMax;
+            case ClothingType.Dress: return dressMax;
             case ClothingType.Shoes: return shoesMax;
             case ClothingType.HeadAccess: return headAccessMax;
             case ClothingType.FaceAccess: return faceAccessMax;
             case ClothingType.NeckAccess: return neckAccessMax;
+            case ClothingType.Makeup: return makeupMax;
             default: return 0f;
         }
     }
@@ -203,8 +210,15 @@ public static class ScoreCalculator
         //Pos 2 = Tertiary
     public static float CalculateThemeAttributeScore(Dictionary<Stats, float> outfitStats, ThemeData theme, int position, float maxPoints)
     {
+        //Add a check here to default an empty value to 0f
+        if(theme == null || position >= theme.StatEntries.Count)
+            return 0f;
+
         Dictionary<Stats, float> themeShares = Normalise(theme.stats);
         Stats stat = theme.StatEntries[position].stat;
+
+        //Safe Lookup -> Defaults to 0 if stat is missing
+        themeShares.TryGetValue(stat, out float share);
 
         //Target - theme's share of this stat out of the outfits' max stat total
         float target = themeShares[stat] * maxStatTotal;
@@ -226,6 +240,55 @@ public static class ScoreCalculator
     public static float CalculateThemeBonus(float themeMatch)
     {
         return themeMatch * themeBonusMax;
+    }
+
+    //Base Collection Bonus
+    public static float BaseCollectionBonus()
+    {
+        List<Clothing> equipped = ClosetManager.Instance.GetEquippedItems();
+        
+        for(int i = 0; i < equipped.Count; i++)
+        {
+            if(equipped[i].house != House.Base)
+            {
+                return 0f;
+            }
+        }
+
+        return baseBonus;
+    }
+
+    //House Colleciton Bonus
+    public static float HouseBonus()
+    {
+        List<Clothing> equipped = ClosetManager.Instance.GetEquippedItems();
+
+        for(int i = 0; i < equipped.Count; i++)
+        {
+            switch (equipped[i].house)
+            {
+                case House.Seduisant:
+                    break;
+                
+                case House.Bellaire:
+                    break;
+                
+                case House.Vespera:
+                    break;
+                
+                case House.Splain:
+                    break;
+                
+                case House.MooMoo:
+                    break;
+            }
+
+            if(equipped[i].house == House.Seduisant)
+            {
+                return 0f;
+            }
+        }
+        return 0f;
     }
 
      //Total Scoring

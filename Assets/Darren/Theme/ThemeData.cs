@@ -7,12 +7,12 @@ public enum Style {
     Popstar, 
     Alt, 
     Basic, 
-    Street, 
+    Y2K, 
     Noir, 
     Opulence, 
     Dreamy, 
     Sophisticated,
-    DarkAllure
+    Dark_Allure
 }
 
 [CreateAssetMenu(fileName = "ThemeData", menuName = "Scriptable Objects/ThemeData")]
