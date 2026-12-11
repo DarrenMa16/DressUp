@@ -24,6 +24,7 @@ public class MiniGame : MonoBehaviour
         StartRound();
         CatalogueUnlocker.UnlockAllHouses();
         closetManager.RefreshUI();
+        closetManager.ResetScroll();
     }
 
     public void StartRound()
