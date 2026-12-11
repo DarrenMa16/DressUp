@@ -15,7 +15,11 @@ MonoBehaviour:
   itemName: Black Skirt Frilly
   itemDescription: Frills are cute, but it's the colour that makes it versatile.
   clothingType: 2
+  feetType: 0
+  house: 0
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 350
   statEntries:
   - stat: 0
     value: 10
@@ -27,3 +31,4 @@ MonoBehaviour:
     value: 5
   icon: {fileID: -147022941, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

@@ -540,7 +540,7 @@ PrefabInstance:
     - target: {fileID: -8017449571587430431, guid: 1131b914ae58e4a208fd7196a00cb5ea, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: ac824c6e6f6a14e099435dc41a17d19a, type: 2}
+      objectReference: {fileID: 2100000, guid: 4538077778be9461985110efd9bb9d09, type: 2}
     - target: {fileID: 919132149155446097, guid: 1131b914ae58e4a208fd7196a00cb5ea, type: 3}
       propertyPath: m_Name
       value: TOP_ButtonUp_Black
@@ -724,8 +724,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
-  m_sharedMaterial: {fileID: -7940566916160523756, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1356,8 +1356,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: This is a shirt. It is very basic and musty. Maybe not fit for the runway...
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
-  m_sharedMaterial: {fileID: -7940566916160523756, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2492,8 +2492,11 @@ Transform:
   - {fileID: 2100895206}
   - {fileID: 998458495}
   - {fileID: 995088332}
+  - {fileID: 1555032342}
   - {fileID: 944389708}
+  - {fileID: 1092975471}
   - {fileID: 1399400612}
+  - {fileID: 1031563554}
   m_Father: {fileID: 2043287389}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &369888822
@@ -3960,6 +3963,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -299325509466227476, guid: d1a1709e875d54940a41127911e0b660, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4538077778be9461985110efd9bb9d09, type: 2}
+    - target: {fileID: 433646434140083395, guid: d1a1709e875d54940a41127911e0b660, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4538077778be9461985110efd9bb9d09, type: 2}
     - target: {fileID: 919132149155446097, guid: d1a1709e875d54940a41127911e0b660, type: 3}
       propertyPath: m_Name
       value: BTM_PencilSkirt_Black
@@ -4112,8 +4123,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Basic Shirt
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 26e058e8da64541f98914dd3fcf37cf9, type: 2}
-  m_sharedMaterial: {fileID: -8863806598083125747, guid: 26e058e8da64541f98914dd3fcf37cf9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4526,14 +4537,42 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8017449571587430431, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4538077778be9461985110efd9bb9d09, type: 2}
+    - target: {fileID: -5284453960933378329, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 531e1d32e84a54e69ae8a4a3e1b70bc6, type: 2}
+    - target: {fileID: -4202798675411607032, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ca9b8eb4fdf0745b286931d42f288d5a, type: 2}
+    - target: {fileID: -2223059088918091694, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 531e1d32e84a54e69ae8a4a3e1b70bc6, type: 2}
+    - target: {fileID: -809828480950454423, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ca9b8eb4fdf0745b286931d42f288d5a, type: 2}
     - target: {fileID: 919132149155446097, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
       propertyPath: m_Name
-      value: furry leather jacket
+      value: TOP_LeatherJacket_Black
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1918462042684736036, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ca9b8eb4fdf0745b286931d42f288d5a, type: 2}
+    - target: {fileID: 7025692604453515383, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 531e1d32e84a54e69ae8a4a3e1b70bc6, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4632,7 +4671,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
       propertyPath: m_Name
-      value: cunty spiked top
+      value: TOP_DarkCorset_Brown
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
       propertyPath: m_IsActive
@@ -4852,8 +4891,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Continue
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
-  m_sharedMaterial: {fileID: -7940566916160523756, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5178,6 +5217,80 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 4d977ac7303ab422383df29e72c302c9, type: 3}
   m_PrefabInstance: {fileID: 1031197436}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1031563553
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 364705480}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -2147470902259350936, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f29eb3a92973e4e96add592356ba551a, type: 2}
+    - target: {fileID: 919132149155446097, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_Name
+      value: DRE_Ballgown_White
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4321038213675523614, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f29eb3a92973e4e96add592356ba551a, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+--- !u!4 &1031563554 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
+  m_PrefabInstance: {fileID: 1031563553}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1048984228 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2654468998691876518, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
@@ -5231,6 +5344,100 @@ Transform:
   - {fileID: 1579300922}
   m_Father: {fileID: 1172804161}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1092975470
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 364705480}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8017449571587430431, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ca9b8eb4fdf0745b286931d42f288d5a, type: 2}
+    - target: {fileID: -5284453960933378329, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 531e1d32e84a54e69ae8a4a3e1b70bc6, type: 2}
+    - target: {fileID: -4202798675411607032, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 635c64e22887742a3913e05b90bee56a, type: 2}
+    - target: {fileID: -2223059088918091694, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 531e1d32e84a54e69ae8a4a3e1b70bc6, type: 2}
+    - target: {fileID: -809828480950454423, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 635c64e22887742a3913e05b90bee56a, type: 2}
+    - target: {fileID: 919132149155446097, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_Name
+      value: TOP_LeatherJacket_Brown
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1918462042684736036, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 635c64e22887742a3913e05b90bee56a, type: 2}
+    - target: {fileID: 7025692604453515383, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 531e1d32e84a54e69ae8a4a3e1b70bc6, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+--- !u!4 &1092975471 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+  m_PrefabInstance: {fileID: 1092975470}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1114223129
 GameObject:
   m_ObjectHideFlags: 0
@@ -5290,8 +5497,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
-  m_sharedMaterial: {fileID: -7940566916160523756, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5746,8 +5953,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: done
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
-  m_sharedMaterial: {fileID: -7940566916160523756, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -6179,8 +6386,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Secondary Stat:'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
-  m_sharedMaterial: {fileID: -7940566916160523756, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -6439,8 +6646,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Theme
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 26e058e8da64541f98914dd3fcf37cf9, type: 2}
-  m_sharedMaterial: {fileID: -8863806598083125747, guid: 26e058e8da64541f98914dd3fcf37cf9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -6577,7 +6784,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
       propertyPath: m_Name
-      value: diamond encrusted ballgown
+      value: DRE_Ballgown_Blue
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 2856f6050a6d54878bf78bd20057927f, type: 3}
       propertyPath: m_IsActive
@@ -6958,6 +7165,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScorePanel
   miniGame: {fileID: 0}
+  narrativeGame: {fileID: 895514704}
   model: {fileID: 2043287390}
   scoreText: {fileID: 129813031}
   rankText: {fileID: 2025836270}
@@ -6988,6 +7196,80 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!1001 &1555032341
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 364705480}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -5891652139597114617, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4538077778be9461985110efd9bb9d09, type: 2}
+    - target: {fileID: -4312251195775942252, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 94f7f8b1cc7ad44598ff9945d8d0818f, type: 2}
+    - target: {fileID: 919132149155446097, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_Name
+      value: TOP_DarkCorset_Black
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+--- !u!4 &1555032342 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e7c46f7be63e74c56a2bcd3fe1654225, type: 3}
+  m_PrefabInstance: {fileID: 1555032341}
+  m_PrefabAsset: {fileID: 0}
 --- !u!137 &1556186305 stripped
 SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: -4396642182433536433, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
@@ -7222,8 +7504,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Primary Stat: '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
-  m_sharedMaterial: {fileID: -7940566916160523756, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -7359,8 +7641,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Theme description
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
-  m_sharedMaterial: {fileID: -7940566916160523756, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8747,8 +9029,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
-  m_sharedMaterial: {fileID: -7940566916160523756, guid: 97766975cf7164d99b9054f0f331c69a, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9214,18 +9496,18 @@ PrefabInstance:
     - target: {fileID: -299325509466227476, guid: d1a1709e875d54940a41127911e0b660, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 0649ba61ed9e94eacb385821bbbe9246, type: 2}
+      objectReference: {fileID: 2100000, guid: 531e1d32e84a54e69ae8a4a3e1b70bc6, type: 2}
     - target: {fileID: 433646434140083395, guid: d1a1709e875d54940a41127911e0b660, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 0649ba61ed9e94eacb385821bbbe9246, type: 2}
+      objectReference: {fileID: 2100000, guid: 531e1d32e84a54e69ae8a4a3e1b70bc6, type: 2}
     - target: {fileID: 919132149155446097, guid: d1a1709e875d54940a41127911e0b660, type: 3}
       propertyPath: m_Name
       value: BTM_PencilSkirt_Grey
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: d1a1709e875d54940a41127911e0b660, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
