@@ -13,13 +13,13 @@ MonoBehaviour:
   m_Name: MAK_Vespera
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Vespera Look
-  itemDescription: 
+  itemDescription: A dark yet alluring look.
   clothingType: 8
   feetType: 0
-  house: 0
+  house: 3
   itemOwned: 1
   itemUnlocked: 0
-  itemCost: 800
+  itemCost: 3000
   statEntries:
   - stat: 2
     value: 3

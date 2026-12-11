@@ -31,17 +31,20 @@ public class ShopManager : MonoBehaviour
     }
 
     // Connect this to the shopping cart button
-    public void ConfirmOutfit()
+    public bool ConfirmBuyOutfit()
     {
         float total = GetTotalEquippedPrice();
 
         if (!PlayerWallet.TrySpend(total))
         {
             OnPurchaseFailed?.Invoke();
-            moneyDisplay.ShowPopup();
-            return;
+            moneyDisplay.InsufficientFund_ShowPopup();
+            return false;
         }
-
-        // Outfit accepted -> continue to next step
+        else
+        {
+            moneyDisplay.cartObject.SetActive(false);
+            return true;
+        }
     }
 }

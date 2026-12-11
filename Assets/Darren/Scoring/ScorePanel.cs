@@ -9,6 +9,7 @@ public class ScorePanel : MonoBehaviour
     [Header("Source")]
     [SerializeField] private MiniGame miniGame;
     [SerializeField] private NarrativeGame narrativeGame;
+    [SerializeField] private MoneyDisplay moneyDisplay;
 
     [Header("Model")]
     [SerializeField] private GameObject model;
@@ -80,5 +81,8 @@ public class ScorePanel : MonoBehaviour
 
         //Turn On Model
         model.SetActive(true);
+
+        //Turn on shopping cart
+        moneyDisplay.cartObject.SetActive(true);
     }
 }

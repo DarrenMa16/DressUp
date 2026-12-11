@@ -12,6 +12,7 @@ public class MoneyDisplay : MonoBehaviour
     [SerializeField] private TMP_Text budgetText;
 
     [Header("Bottom: Cart")]
+    [SerializeField] public GameObject cartObject;
     [SerializeField] private TMP_Text cartText;
     [SerializeField] private Image cartImage;
     [SerializeField] private Color cartNormalColor = Color.white;
@@ -19,6 +20,7 @@ public class MoneyDisplay : MonoBehaviour
 
     [Header("Popup")]
     [SerializeField] private GameObject notEnoughMoneyPopup;
+    [SerializeField] private GameObject wearClothesPopup;
 
     void Start()
     {
@@ -30,7 +32,8 @@ public class MoneyDisplay : MonoBehaviour
         RefreshCart();
 
         //Turn off popup
-        notEnoughMoneyPopup.SetActive(false);
+        InsufficientFund_ClosePopup();
+        WearClothes_ClosePopup();
     }
 
     void OnDestroy()
@@ -53,19 +56,30 @@ public class MoneyDisplay : MonoBehaviour
         RefreshCart();
     }
 
-    public void ShowPopup()
+    public void InsufficientFund_ShowPopup()
     {
         notEnoughMoneyPopup.SetActive(true);
     }
-    public void ClosePopup()
+
+    public void InsufficientFund_ClosePopup()
     {
         notEnoughMoneyPopup.SetActive(false);
+    }
+
+    public void WearClothes_ShowPopup()
+    {
+        wearClothesPopup.SetActive(true);
+    }
+
+    public void WearClothes_ClosePopup()
+    {
+        wearClothesPopup.SetActive(false);
     }
 
     private void RefreshBudget()
     {
         if (budgetText == null) return;
-        budgetText.text = "$" + PlayerWallet.Budget.ToString();
+        budgetText.text = "$" + PlayerWallet.Budget.ToString("N0");
     }
 
     private void RefreshCart()

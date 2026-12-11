@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: HAR_HalfUpHalfDown_Blonde
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Half Up Half Down (Blonde)
-  itemDescription: 
+  itemDescription: Simply cute and charming.
   clothingType: 0
   feetType: 0
   house: 4
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 3400
   statEntries:
   - stat: 0
     value: 3
@@ -25,3 +27,4 @@ MonoBehaviour:
     value: 7
   icon: {fileID: -740977202, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

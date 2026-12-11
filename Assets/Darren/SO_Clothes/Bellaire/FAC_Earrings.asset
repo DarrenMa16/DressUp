@@ -13,12 +13,13 @@ MonoBehaviour:
   m_Name: FAC_Earrings
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Earrings
-  itemDescription: 
+  itemDescription: Dazzling and elegant, it heightens any look.
   clothingType: 5
   feetType: 0
   house: 2
   itemOwned: 1
   itemUnlocked: 0
+  itemCost: 7000
   statEntries:
   - stat: 4
     value: 4

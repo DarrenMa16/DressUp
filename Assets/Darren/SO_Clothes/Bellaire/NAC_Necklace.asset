@@ -13,12 +13,13 @@ MonoBehaviour:
   m_Name: NAC_Necklace
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Necklace
-  itemDescription: 
+  itemDescription: Bling, bling, bling!
   clothingType: 6
   feetType: 0
   house: 2
   itemOwned: 1
   itemUnlocked: 0
+  itemCost: 6000
   statEntries:
   - stat: 4
     value: 4

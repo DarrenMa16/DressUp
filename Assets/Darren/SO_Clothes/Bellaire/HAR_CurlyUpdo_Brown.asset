@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: HAR_CurlyUpdo_Brown
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Curly Updo (Brown)
-  itemDescription: 
+  itemDescription: A style that really shows off your face card.
   clothingType: 0
   feetType: 0
   house: 2
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 3000
   statEntries:
   - stat: 1
     value: 1
@@ -27,3 +29,4 @@ MonoBehaviour:
     value: 6
   icon: {fileID: -740977202, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

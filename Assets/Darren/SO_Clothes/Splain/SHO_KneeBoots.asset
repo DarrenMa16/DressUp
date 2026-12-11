@@ -13,12 +13,13 @@ MonoBehaviour:
   m_Name: SHO_KneeBoots
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Knee-High Boots
-  itemDescription: 
+  itemDescription: Shows off your legs and may send you on a trip to HR.
   clothingType: 3
   feetType: 1
   house: 4
   itemOwned: 1
   itemUnlocked: 0
+  itemCost: 6700
   statEntries:
   - stat: 3
     value: 10

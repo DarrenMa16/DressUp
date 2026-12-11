@@ -13,12 +13,13 @@ MonoBehaviour:
   m_Name: HAC_FrillyHat
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Frlly Hat
-  itemDescription: 
+  itemDescription: Offers some shade with a hint of Victorian charm.
   clothingType: 4
   feetType: 0
   house: 5
   itemOwned: 1
   itemUnlocked: 0
+  itemCost: 3800
   statEntries:
   - stat: 0
     value: 4

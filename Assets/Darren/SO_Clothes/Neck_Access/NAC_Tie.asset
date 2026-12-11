@@ -19,7 +19,7 @@ MonoBehaviour:
   house: 0
   itemOwned: 1
   itemUnlocked: 0
-  itemCost: 200
+  itemCost: 1800
   statEntries:
   - stat: 1
     value: 1

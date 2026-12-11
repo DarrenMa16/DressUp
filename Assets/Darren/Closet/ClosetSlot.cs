@@ -78,7 +78,7 @@ public class ClosetSlot : MonoBehaviour
         //Set the price
         if(price != null)
         {
-            price.text = "$" + item.itemCost.ToString();
+            price.text = "$" + item.itemCost.ToString("N0");
         }
 
         //Set the house icon

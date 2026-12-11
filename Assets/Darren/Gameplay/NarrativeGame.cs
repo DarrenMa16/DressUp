@@ -6,6 +6,7 @@ public class NarrativeGame : MonoBehaviour
 {
     [Header("Reference")]
     [SerializeField] public ClosetManager closetManager;
+    [SerializeField] public MoneyDisplay moneyDisplay;
     [SerializeField] public ShopManager shopManager;
     [SerializeField] public SoundManager soundManager;
     [SerializeField] private List<ThemeData> themes = new List<ThemeData>();
@@ -36,7 +37,7 @@ public class NarrativeGame : MonoBehaviour
     public void ConfirmOutfit()
     {
         //Before anything is done -> CHECK PRICE
-        //if (!shopManager.IsWithinBudget()) return;
+        if(shopManager.ConfirmBuyOutfit() == false) return;
 
         //Ensure there is a theme
         if (CurrentTheme == null)
@@ -58,6 +59,7 @@ public class NarrativeGame : MonoBehaviour
         //Nothing worn -> don't score it
         if(outfit.Count == 0) {
             Debug.Log("Wear something before confirming!");
+            moneyDisplay.WearClothes_ShowPopup();
             return;
         }
 

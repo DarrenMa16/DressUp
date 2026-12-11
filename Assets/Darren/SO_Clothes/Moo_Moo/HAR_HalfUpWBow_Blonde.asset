@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: HAR_HalfUpWBow_Blonde
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Half Up w/ Bow (Blonde)
-  itemDescription: 
+  itemDescription: Styled like the gift that you are!
   clothingType: 0
   feetType: 0
   house: 5
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 3200
   statEntries:
   - stat: 0
     value: 6
@@ -25,3 +27,4 @@ MonoBehaviour:
     value: 4
   icon: {fileID: -740977202, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

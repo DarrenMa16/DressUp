@@ -13,12 +13,13 @@ MonoBehaviour:
   m_Name: DRE_Ballgown_Blue
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Ballgown (Blue)
-  itemDescription: 
+  itemDescription: A gown even Cinderella would be jealous of.
   clothingType: 7
   feetType: 0
   house: 2
   itemOwned: 1
   itemUnlocked: 0
+  itemCost: 13000
   statEntries:
   - stat: 4
     value: 40
