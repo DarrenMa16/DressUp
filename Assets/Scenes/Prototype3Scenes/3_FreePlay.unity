@@ -7819,8 +7819,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: NarrativeGame, Assembly-CSharp
+      - m_Target: {fileID: 1619733262}
+        m_TargetAssemblyTypeName: MiniGame, Assembly-CSharp
         m_MethodName: ConfirmOutfit
         m_Mode: 1
         m_Arguments:
@@ -8904,15 +8904,7 @@ MonoBehaviour:
   shopManager: {fileID: 537809245}
   soundManager: {fileID: 1853819860}
   themes:
-  - {fileID: 11400000, guid: 2c307188702334d2eae06112f287018d, type: 2}
-  - {fileID: 11400000, guid: 8304aefd47fd4416495ac4e630643292, type: 2}
-  - {fileID: 11400000, guid: a7b3a6ddc5e0d4cf8897bd1b9387b46d, type: 2}
-  - {fileID: 11400000, guid: eb3a275097793416da09d2778451b319, type: 2}
-  - {fileID: 11400000, guid: 71eb1f3a5ff3149d0b918725e58728ae, type: 2}
-  - {fileID: 11400000, guid: 1f40d4bb130c34915991ce890276d673, type: 2}
-  - {fileID: 11400000, guid: c0727e5f0f8fd43e6a5171e449932738, type: 2}
-  - {fileID: 11400000, guid: dfcf4ee5e312645069cb7e820e9ab37f, type: 2}
-  - {fileID: 11400000, guid: fff873ac8836f4ad2802a0d57ed5c463, type: 2}
+  - {fileID: 11400000, guid: 38e7ef390a4234be7a10401872e4b400, type: 2}
   tierData: {fileID: 11400000, guid: 34f58603ba7e445a4ad4864771110457, type: 2}
 --- !u!1001 &1654067207
 PrefabInstance:

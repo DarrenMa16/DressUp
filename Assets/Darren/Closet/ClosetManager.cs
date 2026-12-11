@@ -63,8 +63,6 @@ public class ClosetManager : MonoBehaviour
             if (item != null && item.itemOwned)
                 owned.Add(item);
         }
-
-        ResetScroll();
     }
 
     void Start()
@@ -281,7 +279,7 @@ public class ClosetManager : MonoBehaviour
     }
 
     //--- Scroll Rect ---//
-    private void ResetScroll()
+    public void ResetScroll()
     {
         if(scrollRect == null) return;
         Canvas.ForceUpdateCanvases();
