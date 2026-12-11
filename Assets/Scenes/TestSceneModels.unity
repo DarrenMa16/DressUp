@@ -468,6 +468,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Blair
       objectReference: {fileID: 0}
+    - target: {fileID: 7072395713338341620, guid: ee27d420d46184cbc91f83958772d840, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7813636712559383857, guid: ee27d420d46184cbc91f83958772d840, type: 3}
       propertyPath: m_LocalPosition.x
       value: 29.965649
