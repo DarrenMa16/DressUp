@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: HAR_BraidsWBuns_Brown
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Braids w Buns (Brown)
-  itemDescription: 
+  itemDescription: Intricately designed and remembered stylishly.
   clothingType: 0
   feetType: 0
   house: 1
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 3900
   statEntries:
   - stat: 0
     value: 4
@@ -25,3 +27,4 @@ MonoBehaviour:
     value: 6
   icon: {fileID: -740977202, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}

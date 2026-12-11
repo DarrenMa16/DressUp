@@ -63,6 +63,8 @@ public class ClosetManager : MonoBehaviour
             if (item != null && item.itemOwned)
                 owned.Add(item);
         }
+
+        ResetScroll();
     }
 
     void Start()

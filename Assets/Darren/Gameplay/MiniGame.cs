@@ -6,6 +6,8 @@ public class MiniGame : MonoBehaviour
 {
     [Header("Reference")]
     [SerializeField] public ClosetManager closetManager;
+    [SerializeField] public MoneyDisplay moneyDisplay;
+    [SerializeField] public ShopManager shopManager;
     [SerializeField] public SoundManager soundManager;
     [SerializeField] private List<ThemeData> themes = new List<ThemeData>();
     [SerializeField] private ScoreTierData tierData;
@@ -35,6 +37,9 @@ public class MiniGame : MonoBehaviour
 
     public void ConfirmOutfit()
     {
+        //Before anything is done -> CHECK PRICE
+        if(shopManager.ConfirmBuyOutfit() == false) return;
+
         //Ensure there is a theme
         if (CurrentTheme == null)
         {
@@ -55,6 +60,7 @@ public class MiniGame : MonoBehaviour
         //Nothing worn -> don't score it
         if(outfit.Count == 0) {
             Debug.Log("Wear something before confirming!");
+            moneyDisplay.WearClothes_ShowPopup();
             return;
         }
 

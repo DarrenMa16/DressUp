@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: HAR_ShortWavey_Brown
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Short Wavey (Brown)
-  itemDescription: 
+  itemDescription: Hair that gives the soft look of a fawn.
   clothingType: 0
   feetType: 0
   house: 1
   itemOwned: 1
+  itemUnlocked: 0
+  itemCost: 3800
   statEntries:
   - stat: 1
     value: 5
@@ -27,3 +29,4 @@ MonoBehaviour:
     value: 4
   icon: {fileID: -740977202, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
+  makeupFaceMaterial: {fileID: 0}
