@@ -435,6 +435,7 @@ GameObject:
   - component: {fileID: 8897629453967047276}
   - component: {fileID: 2130812411520459734}
   - component: {fileID: 7577725844167801746}
+  - component: {fileID: 5612334047410260641}
   - component: {fileID: 3936437119224817829}
   m_Layer: 5
   m_Name: MooMoo
@@ -571,7 +572,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7581483598116243732}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 5612334047410260641}
+        m_TargetAssemblyTypeName: PhoneCallScript, Assembly-CSharp
+        m_MethodName: pressed
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &7577725844167801746
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -586,6 +599,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.15
   lerpSpeed: 10
+--- !u!114 &5612334047410260641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1251342703905239571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bf12946d80123240911c08422f397bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhoneCallScript
+  inkFileToPlay: {fileID: 6231892579173505729, guid: b9c2e04ce34d38045a60091e8ecda20b, type: 3}
+  alreadyCalledFile: {fileID: 6231892579173505729, guid: 48cd62d995417ef4d9525370dc542252, type: 3}
+  uiManager: {fileID: 0}
 --- !u!114 &3936437119224817829
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -615,6 +643,7 @@ GameObject:
   - component: {fileID: 663093364173843379}
   - component: {fileID: 4829947033328167421}
   - component: {fileID: 207658455252971039}
+  - component: {fileID: 2690028009743640171}
   - component: {fileID: 3698408392262586496}
   m_Layer: 5
   m_Name: Seduisant
@@ -751,7 +780,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4586499825438421456}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2690028009743640171}
+        m_TargetAssemblyTypeName: PhoneCallScript, Assembly-CSharp
+        m_MethodName: pressed
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &207658455252971039
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -766,6 +807,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.15
   lerpSpeed: 10
+--- !u!114 &2690028009743640171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1273156959275213838}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bf12946d80123240911c08422f397bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhoneCallScript
+  inkFileToPlay: {fileID: 6231892579173505729, guid: 155099c774bc43346bc2a1d63576fe86, type: 3}
+  alreadyCalledFile: {fileID: 6231892579173505729, guid: 48cd62d995417ef4d9525370dc542252, type: 3}
+  uiManager: {fileID: 0}
 --- !u!114 &3698408392262586496
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1285,6 +1341,7 @@ GameObject:
   - component: {fileID: 1027218468882462788}
   - component: {fileID: 7248723072076236087}
   - component: {fileID: 1099505985968407786}
+  - component: {fileID: 4401906799875708926}
   - component: {fileID: 5454136094731365981}
   m_Layer: 5
   m_Name: Splain
@@ -1421,7 +1478,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7933173360162804954}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 4401906799875708926}
+        m_TargetAssemblyTypeName: PhoneCallScript, Assembly-CSharp
+        m_MethodName: pressed
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1099505985968407786
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1436,6 +1505,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.15
   lerpSpeed: 10
+--- !u!114 &4401906799875708926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5077470596343556385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bf12946d80123240911c08422f397bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhoneCallScript
+  inkFileToPlay: {fileID: 6231892579173505729, guid: 674c7eeb50d185d49bb4ed0204595b98, type: 3}
+  alreadyCalledFile: {fileID: 6231892579173505729, guid: 48cd62d995417ef4d9525370dc542252, type: 3}
+  uiManager: {fileID: 0}
 --- !u!114 &5454136094731365981
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1876,6 +1960,7 @@ GameObject:
   - component: {fileID: 4524964713172925996}
   - component: {fileID: 793384223085228954}
   - component: {fileID: 3635986064993926771}
+  - component: {fileID: 1385406008770067035}
   - component: {fileID: 5400556032965374974}
   m_Layer: 5
   m_Name: Vespera
@@ -2012,7 +2097,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5340596345055702707}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1385406008770067035}
+        m_TargetAssemblyTypeName: PhoneCallScript, Assembly-CSharp
+        m_MethodName: pressed
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &3635986064993926771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2027,6 +2124,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.15
   lerpSpeed: 10
+--- !u!114 &1385406008770067035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6499690924616040424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bf12946d80123240911c08422f397bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhoneCallScript
+  inkFileToPlay: {fileID: 6231892579173505729, guid: d6c77871f3c98984eba5148a8ee5d9be, type: 3}
+  alreadyCalledFile: {fileID: 6231892579173505729, guid: 48cd62d995417ef4d9525370dc542252, type: 3}
+  uiManager: {fileID: 0}
 --- !u!114 &5400556032965374974
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2587,6 +2699,7 @@ GameObject:
   - component: {fileID: 9022575302301927207}
   - component: {fileID: 5466149622851225822}
   - component: {fileID: 4022623266774946094}
+  - component: {fileID: 599379483399542301}
   - component: {fileID: 8631795477834830431}
   m_Layer: 5
   m_Name: Bellaire
@@ -2723,7 +2836,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1219037061744538113}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 599379483399542301}
+        m_TargetAssemblyTypeName: PhoneCallScript, Assembly-CSharp
+        m_MethodName: pressed
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &4022623266774946094
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2738,6 +2863,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.15
   lerpSpeed: 10
+--- !u!114 &599379483399542301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9002656105299043201}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bf12946d80123240911c08422f397bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhoneCallScript
+  inkFileToPlay: {fileID: 6231892579173505729, guid: 88a44027b42d0b64587a7da6fa68cdd1, type: 3}
+  alreadyCalledFile: {fileID: 6231892579173505729, guid: 48cd62d995417ef4d9525370dc542252, type: 3}
+  uiManager: {fileID: 0}
 --- !u!114 &8631795477834830431
 MonoBehaviour:
   m_ObjectHideFlags: 0
