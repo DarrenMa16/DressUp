@@ -17,7 +17,7 @@ MonoBehaviour:
   statEntries:
   - stat: 1
     value: 55
-  - stat: 0
+  - stat: 2
     value: 35
   - stat: 4
     value: 15

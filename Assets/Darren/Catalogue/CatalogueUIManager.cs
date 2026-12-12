@@ -11,6 +11,12 @@ public class CatalogueUIManager : MonoBehaviour
     [SerializeField] private GameObject cataloguePanel;
     [SerializeField] private GameObject phonePanel;
     [SerializeField] private GameObject model;
+    [SerializeField] private GameObject catalogueButton;
+    [SerializeField] private GameObject phoneButton;
+    private Button phoneButtonComponent;
+    private Button catalogueButtonComponent;
+    private OnHover phoneHover;
+    private OnHover catalogueHover;
 
     [Header("Catalogue UI Bar")]
     [SerializeField] private Button seidusant;
@@ -39,6 +45,31 @@ public class CatalogueUIManager : MonoBehaviour
         vesperaPage.SetActive(false);
         splainPage.SetActive(false);
         moomooPage.SetActive(false);
+
+        //Get Ref for Phone Button Components
+        if(phoneButton != null)
+        {
+            phoneButtonComponent = phoneButton.GetComponent<Button>();
+            phoneHover = phoneButton.GetComponent<OnHover>();
+        }
+
+        //Get Ref for Catalogue Button Components
+        if(catalogueButton != null)
+        {
+            catalogueButtonComponent = catalogueButton.GetComponent<Button>();
+            catalogueHover = catalogueButton.GetComponent<OnHover>();
+        }
+    }
+
+    void Update()
+    {
+        bool canInteract = !DialogueManager.IsDialogueActive;
+
+        if (phoneButtonComponent != null) phoneButtonComponent.interactable = canInteract;
+        if (catalogueButtonComponent != null) catalogueButtonComponent.interactable = canInteract;
+
+        if (phoneHover != null) phoneHover.enabled = canInteract;
+        if (catalogueHover != null) catalogueHover.enabled = canInteract;
     }
 
     //Open & Close Catalogue / Phone Panels
@@ -58,7 +89,7 @@ public class CatalogueUIManager : MonoBehaviour
     }
     public void OpenPhonePanel()
     {
-
+        
         if (DialogueManager.IsDialogueActive)
         {
             return;
