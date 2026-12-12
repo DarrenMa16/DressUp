@@ -3,7 +3,17 @@ guid: c79cb73f8c5f6414ea66b2630e5d012f
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_hairties
+    second: {fileID: 2100000, guid: e5c0e9a66c4ba426c8d3592e3e3c6b9c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: e224349d253044b68aa4d3e273fe49bd, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

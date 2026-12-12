@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: HAR_Pigtails_Blonde
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Pigtails (Blonde)
+  itemName: 'Pigtails '
   itemDescription: Cutesy and youthful, perfect for when you want a charming look.
   clothingType: 0
   feetType: 0

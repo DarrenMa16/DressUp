@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: HAR_CurlyUpdo_Blonde
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Curly Updo (Blonde)
+  itemName: Curly Updo
   itemDescription: It's not just curly, but cute. Brings a polished yet youthful vibe.
   clothingType: 0
   feetType: 0
