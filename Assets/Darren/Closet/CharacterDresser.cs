@@ -61,7 +61,7 @@ public class CharacterDresser : MonoBehaviour
         }
 
         //Turn off nails
-        if(item.itemName == "Necklace & Gloves")
+        if(item.itemName == "Necklace & Gloves (Blue)" || item.itemName == "Necklace & Gloves (White)")
         {
             nailsModel.SetActive(false);
         }
