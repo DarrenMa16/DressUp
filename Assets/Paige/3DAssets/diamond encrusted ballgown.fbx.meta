@@ -3,7 +3,27 @@ guid: 2bfc887e150fc4ac28c6cf9b62627149
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: color 2
+    second: {fileID: 2100000, guid: b7e1716166506473c90f9b519f581e7b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fabric
+    second: {fileID: 2100000, guid: 5661701e9daa64e5793b172470dc0f46, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light blue
+    second: {fileID: 2100000, guid: c0d13819666c14c568497e88665076fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: translucent tule
+    second: {fileID: 2100000, guid: 6f42bdee2ea0a4f628e5e1de80c1ffdc, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
