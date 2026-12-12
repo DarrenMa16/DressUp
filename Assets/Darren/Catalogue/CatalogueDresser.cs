@@ -1,7 +1,5 @@
 using UnityEngine;
 using System;
-using System.IO.Pipes;
-using System.Diagnostics;
 
 public class CatalogueDresser : MonoBehaviour
 {
@@ -14,8 +12,14 @@ public class CatalogueDresser : MonoBehaviour
     }
 
     [SerializeField] private Piece[] pieces;
+
     private int currentPiece = -1;
-    public bool showingAlt = false;
+    private bool showingAlt;
+
+    void Awake()
+    {
+        HideAll();
+    }
 
     public void Select(GameObject piece)
     {
