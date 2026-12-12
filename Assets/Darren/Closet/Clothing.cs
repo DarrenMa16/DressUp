@@ -67,4 +67,5 @@ public class Clothing : ScriptableObject
     public Sprite icon;
     public GameObject itemModel;
     public Material makeupFaceMaterial;
+    public Material makeupEyeMaterial;
 }

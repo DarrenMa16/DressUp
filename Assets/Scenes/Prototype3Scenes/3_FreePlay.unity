@@ -3985,6 +3985,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MakeupApplier
   faceRenderer: {fileID: 1556186305}
+  eyeRenderer: {fileID: 2043287392}
   faceIndex: 0
 --- !u!1 &741448708
 GameObject:
@@ -10666,7 +10667,7 @@ PrefabInstance:
     - target: {fileID: -4396642182433536433, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 6a4ed6b1d613d471c8754180fc2fa64f, type: 2}
+      objectReference: {fileID: 2100000, guid: 5e1f4b224c9a84a07ae0a8201c1a0ddb, type: 2}
     - target: {fileID: -4396642182433536433, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
@@ -10683,6 +10684,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Heel Armature
       objectReference: {fileID: 0}
+    - target: {fileID: 9166954219805106573, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 65f21a7ec32a2439d8be0f9d464efd80, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -10731,6 +10736,11 @@ MonoBehaviour:
   rotationSpeed: 0.4
   damping: 10
   invertDirection: 1
+--- !u!137 &2043287392 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 9166954219805106573, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
+  m_PrefabInstance: {fileID: 2043287388}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2074174495
 GameObject:
   m_ObjectHideFlags: 0

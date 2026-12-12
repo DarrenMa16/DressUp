@@ -1,6 +1,7 @@
 using UnityEngine;
 using System;
 using System.IO.Pipes;
+using System.Diagnostics;
 
 public class CatalogueDresser : MonoBehaviour
 {
@@ -12,20 +13,40 @@ public class CatalogueDresser : MonoBehaviour
         public GameObject altLook;
     }
 
+    [SerializeField] private Piece[] pieces;
+    private int currentPiece = -1;
     public bool showingAlt = false;
 
-    public void Select(int index)
+    public void Select(GameObject piece)
     {
-        if(index < 0 || index >= pieces.Length) return;
+        int index = FindPiece(piece);
 
-        if(index == currentPiece) { 
-            HideAll(); 
-            return; 
+        if(index < 0)
+        {
+            //Invalid index
+            return;
+        }
+
+        if(index == currentPiece)
+        {
+            HideAll();
+            return;
         }
 
         currentPiece = index;
         showingAlt = false;
         ShowCurrent();
+    }
+
+    private int FindPiece(GameObject piece)
+    {
+        for(int i = 0; i < pieces.Length; i++)
+        {
+            if(pieces[i].defaultLook == piece)
+                return i;
+        }
+
+        return -1;
     }
     
     public void ToggleColorWay()
