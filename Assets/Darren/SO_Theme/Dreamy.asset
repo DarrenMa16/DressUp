@@ -15,9 +15,9 @@ MonoBehaviour:
   theme: 7
   themeDescription: A charming and delicate style that surprises you with its surreal cuteness.
   statEntries:
-  - stat: 0
-    value: 55
   - stat: 4
+    value: 55
+  - stat: 0
     value: 35
   - stat: 3
     value: 10
