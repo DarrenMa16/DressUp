@@ -276,7 +276,9 @@ public class DialogueManager : MonoBehaviour
                     BackgroundController.Instance.SetBackground(param);
                     break;
 
-                case "glitch":
+                case "anim":
+                    if(activeCharacter != null)
+                        activeCharacter.PlayAnimation(param);
                     break;
                 
                 //Add more tags here
