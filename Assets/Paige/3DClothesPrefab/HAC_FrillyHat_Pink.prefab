@@ -48,6 +48,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4202798675411607032, guid: 90d98ebccb9b94a56b7520b7369b31d4, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4ed721f552b58442e8329db4f23800a5, type: 2}
     - target: {fileID: 919132149155446097, guid: 90d98ebccb9b94a56b7520b7369b31d4, type: 3}
       propertyPath: m_Name
       value: HAC_FrillyHat_Pink
