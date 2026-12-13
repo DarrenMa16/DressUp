@@ -12,7 +12,7 @@ public class ClosetSlot : MonoBehaviour
 {
     [Header("Scripts")]
     [SerializeField] private AttributeIcons icons;
-    private SoundManager soundManager;
+    //private SoundManager soundManager;
 
     [Header("References")]
     [SerializeField] private Button button;
@@ -42,7 +42,7 @@ public class ClosetSlot : MonoBehaviour
 
     void Start()
     {
-        soundManager = FindFirstObjectByType<SoundManager>();
+       // soundManager = FindFirstObjectByType<SoundManager>();
     }
 
     //Called by ClosetManager every time the grid refreshes
@@ -101,7 +101,9 @@ public class ClosetSlot : MonoBehaviour
         button.onClick.AddListener(() =>
         {
             onClick?.Invoke(item);
-            soundManager.PlayEquipItem();
+            //soundManager.PlayEquipItem();
+            if(SoundManager.Instance != null)
+                SoundManager.Instance.PlayEquipItem();
         });
     }
 
