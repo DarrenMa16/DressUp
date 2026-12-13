@@ -75,6 +75,156 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &137209967123002705
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5650126034733909802}
+  - component: {fileID: 6800583395650685169}
+  - component: {fileID: 4610934961139281192}
+  m_Layer: 5
+  m_Name: Earrings
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &5650126034733909802
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 137209967123002705}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.6344265, y: 0.6344265, z: 0.6344265}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7105438436291040859}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -149, y: -270}
+  m_SizeDelta: {x: 213, y: 329}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &6800583395650685169
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 137209967123002705}
+  m_CullTransparentMesh: 1
+--- !u!114 &4610934961139281192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 137209967123002705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -539433731, guid: ad3ca7b5ca40743ec85d199bb17751c1, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!1 &264776226920695383
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 260314238924960925}
+  - component: {fileID: 3150216921070984070}
+  - component: {fileID: 303661319629808539}
+  m_Layer: 5
+  m_Name: Necklace
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &260314238924960925
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 264776226920695383}
+  m_LocalRotation: {x: -0, y: -0, z: -0.020136913, w: 0.9997972}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.637488, y: 0.637488, z: 0.637488}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 7105438436291040859}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -2.308}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -126, y: -58}
+  m_SizeDelta: {x: 375, y: 208}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &3150216921070984070
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 264776226920695383}
+  m_CullTransparentMesh: 1
+--- !u!114 &303661319629808539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 264776226920695383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 720773640, guid: ad3ca7b5ca40743ec85d199bb17751c1, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &744160145631567714
 GameObject:
   m_ObjectHideFlags: 0
@@ -90,7 +240,7 @@ GameObject:
   - component: {fileID: 1051664591317482702}
   - component: {fileID: 7828363121590689123}
   m_Layer: 5
-  m_Name: Jeans
+  m_Name: Hat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -196,7 +346,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8211978403922432459}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CatalogueDresser, Assembly-CSharp
+        m_MethodName: Select
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1051664591317482702
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -313,6 +475,7 @@ GameObject:
   - component: {fileID: 2208788080956596043}
   - component: {fileID: 21496573315617102}
   - component: {fileID: 2870480757887082044}
+  - component: {fileID: 7643893478106036917}
   m_Layer: 5
   m_Name: Vespera
   m_TagString: Untagged
@@ -334,9 +497,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2206389465188924659}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 456.51202, y: -86.735}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 150, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2208788080956596043
@@ -433,6 +596,20 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &7643893478106036917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887057739731081544}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03f19ef455724a96bcd365fd8f80524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnHover
+  hoverScale: 1.08
+  lerpSpeed: 10
 --- !u!1 &1143543844377142516
 GameObject:
   m_ObjectHideFlags: 0
@@ -445,6 +622,7 @@ GameObject:
   - component: {fileID: 7950621695276145140}
   - component: {fileID: 7452689209698684750}
   - component: {fileID: 8733103752021273660}
+  - component: {fileID: 4577589904141234772}
   m_Layer: 5
   m_Name: MooMoo
   m_TagString: Untagged
@@ -466,9 +644,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2206389465188924659}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 818.02405, y: -86.735}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 150, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7950621695276145140
@@ -565,6 +743,20 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &4577589904141234772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1143543844377142516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03f19ef455724a96bcd365fd8f80524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnHover
+  hoverScale: 1.08
+  lerpSpeed: 10
 --- !u!1 &1187052404517624908
 GameObject:
   m_ObjectHideFlags: 0
@@ -592,7 +784,11 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.99967295, y: 0.99967295, z: 0.99967295}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 117185258264956624}
+  - {fileID: 5650126034733909802}
+  - {fileID: 260314238924960925}
+  - {fileID: 2644876293717004431}
   m_Father: {fileID: 2888848871643645414}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -665,7 +861,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Its newest collection features a fresh take on the classic leather jacket and kinderwhore-inspired pieces such as ribbon jeans and a collaboration piece with Moo Moo. In an interview, lead designer S\xE9bastion Pierre remarked, \u201CA lot of people think traditional fashion houses can\u2019t keep up with trends. And to that, I say, you\u2019ve got it backwards. We are the ones who set the trends. Not the other way around."
+  m_text: "Its latest collection is inspired by the Lolita style, pulling from both trendy street fashion in Tokyo and traditional Victorian dress-making techniques. In an interview with Moo Moo\u2019s lead designer, Momo Sakurai, she said: \u201COur newest collection is some of our best work. It strikes a careful balance between contemporary and couture fashion, while still maintaining that cute essence which is key to our artistic vision. We sincerely hope you love it.\u201D\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1148c73e89b6642ebaadf83850ee220c, type: 2}
   m_sharedMaterial: {fileID: -2651373581229392585, guid: 1148c73e89b6642ebaadf83850ee220c, type: 2}
@@ -692,8 +888,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22
-  m_fontSizeBase: 22
+  m_fontSize: 20
+  m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -841,7 +1037,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 0.36205056, g: 0.51939994, b: 0.6792453, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -917,7 +1113,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -352, y: 10}
+  m_AnchoredPosition: {x: -352, y: -158}
   m_SizeDelta: {x: 271.67, y: 243.59}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6302877734630732117
@@ -948,7 +1144,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A French house built on allure, S\xE9duire has been surprising the masses with its sexy and grunge aesthetics since 1908. Popular amongst the youth, S\xE9duire\u2019s recent collection is inspired by both  feminine silhouettes and an edgy, trendy look.\n"
+  m_text: "Classic, timeless, and effortlessly gorgeous, House Bellaire is the quintessential house for glamour. Following Laurent Bellaire\u2019s separation from Vespera, he went on to create his own house in 1971, which was met with wild success. \n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9e39cb7d842894a2e9c6d51457118057, type: 2}
   m_sharedMaterial: {fileID: 5583130109806822206, guid: 9e39cb7d842894a2e9c6d51457118057, type: 2}
@@ -957,8 +1153,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4278717771
+  m_fontColor: {r: 0.29411766, g: 0.050980393, b: 0.03137255, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1020,6 +1216,81 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!1 &1558686418553989203
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2644876293717004431}
+  - component: {fileID: 4641631764161985361}
+  - component: {fileID: 5106963495590312577}
+  m_Layer: 5
+  m_Name: Color
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2644876293717004431
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1558686418553989203}
+  m_LocalRotation: {x: -0, y: -0, z: -0.020136913, w: 0.9997972}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.637488, y: 0.637488, z: 0.637488}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 7105438436291040859}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -2.308}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 460, y: -96}
+  m_SizeDelta: {x: 152, y: 172}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &4641631764161985361
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1558686418553989203}
+  m_CullTransparentMesh: 1
+--- !u!114 &5106963495590312577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1558686418553989203}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -955655154, guid: ad3ca7b5ca40743ec85d199bb17751c1, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &1612022885035756701
 GameObject:
   m_ObjectHideFlags: 0
@@ -1169,6 +1440,7 @@ GameObject:
   - component: {fileID: 2797285219223235400}
   - component: {fileID: 161871748095203647}
   - component: {fileID: 7330424102151309365}
+  - component: {fileID: 8916083279960486662}
   m_Layer: 5
   m_Name: Splain
   m_TagString: Untagged
@@ -1190,9 +1462,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2206389465188924659}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 637.26807, y: -86.735}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 150, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2797285219223235400
@@ -1289,6 +1561,20 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8916083279960486662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1631098840853112763}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03f19ef455724a96bcd365fd8f80524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnHover
+  hoverScale: 1.08
+  lerpSpeed: 10
 --- !u!1 &1684469279485461004
 GameObject:
   m_ObjectHideFlags: 0
@@ -1304,7 +1590,7 @@ GameObject:
   - component: {fileID: 7776451579870707142}
   - component: {fileID: 113875864647136721}
   m_Layer: 5
-  m_Name: Corsett
+  m_Name: Dress
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1410,7 +1696,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 15894369690380624}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CatalogueDresser, Assembly-CSharp
+        m_MethodName: Select
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &7776451579870707142
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1758,7 +2056,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 411, y: -42}
+  m_AnchoredPosition: {x: 411, y: 160}
   m_SizeDelta: {x: 302.1, y: 311.58}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2253993327718807556
@@ -1789,7 +2087,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Its newest collection features a fresh take on the classic leather jacket and kinderwhore-inspired pieces such as ribbon jeans and a collaboration piece with Moo Moo. In an interview, lead designer S\xE9bastion Pierre remarked, \u201CA lot of people think traditional fashion houses can\u2019t keep up with trends. And to that, I say, you\u2019ve got it backwards. We are the ones who set the trends. Not the other way around."
+  m_text: "With a focus on gowns and exquisite evening wear, Bellaire\u2019s newest collection is the final work of the late designer, carefully refined by his prot\xE9g\xE9, Daniel Bellaire, and inspired by the fairytale of Cinderella. The collection debuted to critical acclaim and was highly anticipated by many. Daniel\u2019s comments to ROGUE leave the audience wondering, hungry for more: \u201CThe collection is an ode to my mentor, but it\u2019s also a statement. House Bellaire will continue its legacy on the world\u2019s biggest stage.\u201D"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9e39cb7d842894a2e9c6d51457118057, type: 2}
   m_sharedMaterial: {fileID: 5583130109806822206, guid: 9e39cb7d842894a2e9c6d51457118057, type: 2}
@@ -1798,8 +2096,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4278848843
+  m_fontColor: {r: 0.29411766, g: 0.050980393, b: 0.039215688, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1855,7 +2153,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -0.00015258789, w: -68.808426}
+  m_margin: {x: -146.98097, y: 0, z: -0.00015258789, w: -68.808426}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1875,7 +2173,7 @@ GameObject:
   - component: {fileID: 6701831522009092094}
   - component: {fileID: 1483767382546727833}
   m_Layer: 5
-  m_Name: Jeans
+  m_Name: Skirt
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1981,7 +2279,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 8885703302431594633}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CatalogueDresser, Assembly-CSharp
+        m_MethodName: Select
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1483767382546727833
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2008,6 +2318,7 @@ GameObject:
   - component: {fileID: 266870197445435996}
   - component: {fileID: 120960192223593533}
   - component: {fileID: 5371721446322841214}
+  - component: {fileID: 8183524135787155561}
   m_Layer: 5
   m_Name: Bellaire
   m_TagString: Untagged
@@ -2029,9 +2340,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2206389465188924659}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 275.756, y: -86.735}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 150, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &266870197445435996
@@ -2128,6 +2439,20 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8183524135787155561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3173256207007639597}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03f19ef455724a96bcd365fd8f80524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnHover
+  hoverScale: 1.08
+  lerpSpeed: 10
 --- !u!1 &3276845288708791549
 GameObject:
   m_ObjectHideFlags: 0
@@ -2343,7 +2668,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Its newest collection features a fresh take on the classic leather jacket and kinderwhore-inspired pieces such as ribbon jeans and a collaboration piece with Moo Moo. In an interview, lead designer S\xE9bastion Pierre remarked, \u201CA lot of people think traditional fashion houses can\u2019t keep up with trends. And to that, I say, you\u2019ve got it backwards. We are the ones who set the trends. Not the other way around."
+  m_text: "Their current designer is the legendary Federico Hernandez, who had this to say when asked about Splain\u2019s new collection: \u201CIt\u2019s love for the work, really. You love the clothes, and to love the clothes, you must love the work that comes with it. Good fashion only looks good. Great fashion looks great, and it feels like una maravilla. That\u2019s always the goal.\u201D\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a7144996c1cc94e509f4fed9a510e6d4, type: 2}
   m_sharedMaterial: {fileID: 6968624327639682620, guid: a7144996c1cc94e509f4fed9a510e6d4, type: 2}
@@ -2810,7 +3135,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Its newest collection features a fresh take on the classic leather jacket and kinderwhore-inspired pieces such as ribbon jeans and a collaboration piece with Moo Moo. In an interview, lead designer S\xE9bastion Pierre remarked, \u201CA lot of people think traditional fashion houses can\u2019t keep up with trends. And to that, I say, you\u2019ve got it backwards. We are the ones who set the trends. Not the other way around."
+  m_text: "But it\u2019s the mystery regarding Vespera\u2019s founder, Dorian Rosetti, and the alleged affair with Laurent Bellaire that continues to drive conversations outside of fashion. Vespera\u2019s newest collection features romantic pieces with classic motifs, sparking speculations about Rosetti\u2019s inspiration, especially given Bellaire\u2019s recent passing. Despite the collection\u2019s popularity and critical acclaim, Vespera declined all interview requests.\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: bdc1eb19d1fe44ac287b79be833e8bff, type: 2}
   m_sharedMaterial: {fileID: 4081384334427321770, guid: bdc1eb19d1fe44ac287b79be833e8bff, type: 2}
@@ -3188,7 +3513,7 @@ GameObject:
   - component: {fileID: 5800989967548740525}
   - component: {fileID: 4402224372450656953}
   m_Layer: 5
-  m_Name: Corsett (1)
+  m_Name: Colour
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3210,7 +3535,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -162, y: -290}
+  m_AnchoredPosition: {x: 444, y: -264}
   m_SizeDelta: {x: 205, y: 173}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7580313707988805702
@@ -3294,7 +3619,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2273033617342371989}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CatalogueDresser, Assembly-CSharp
+        m_MethodName: ToggleColorWay
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &4402224372450656953
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3324,7 +3661,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1976585417219496188
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3575,7 +3912,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &3106669470658306129
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3649,7 +3986,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &8166048981096038524
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3739,7 +4076,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A French house built on allure, S\xE9duire has been surprising the masses with its sexy and grunge aesthetics since 1908. Popular amongst the youth, S\xE9duire\u2019s recent collection is inspired by both  feminine silhouettes and an edgy, trendy look.\n"
+  m_text: "The famous Romanian house founded in 1964 is best known for its goth-inspired looks, with its rich colour palette and intricate designs. Its long history rooted in European culture has kept it at the forefront of the fashion world, reinventing \u201Cgoth\u201D year after year. "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: bdc1eb19d1fe44ac287b79be833e8bff, type: 2}
   m_sharedMaterial: {fileID: 4081384334427321770, guid: bdc1eb19d1fe44ac287b79be833e8bff, type: 2}
@@ -3826,7 +4163,7 @@ GameObject:
   - component: {fileID: 6627262511185592575}
   - component: {fileID: 5824155070993933613}
   m_Layer: 5
-  m_Name: Jeans
+  m_Name: LeahterJacket
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3932,7 +4269,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 773037516275092375}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CatalogueDresser, Assembly-CSharp
+        m_MethodName: Select
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &6627262511185592575
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4069,6 +4418,7 @@ RectTransform:
   - {fileID: 7637885554026522382}
   - {fileID: 6933875985490935901}
   - {fileID: 2189000764042980518}
+  - {fileID: 8579487724400301086}
   m_Father: {fileID: 2888848871643645414}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -4141,7 +4491,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A French house built on allure, S\xE9duire has been surprising the masses with its sexy and grunge aesthetics since 1908. Popular amongst the youth, S\xE9duire\u2019s recent collection is inspired by both  feminine silhouettes and an edgy, trendy look.\n"
+  m_text: "Founded 1913 in Tokyo, Moo Moo is most well-known for its cute, dream-like pieces. Weaving together lightweight fabrics and pastel colours, the house has presented dozens of pieces over the years that impress with their charm. \n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1148c73e89b6642ebaadf83850ee220c, type: 2}
   m_sharedMaterial: {fileID: -2651373581229392585, guid: 1148c73e89b6642ebaadf83850ee220c, type: 2}
@@ -4168,8 +4518,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22
-  m_fontSizeBase: 22
+  m_fontSize: 21
+  m_fontSizeBase: 21
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -4213,6 +4563,81 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!1 &7178985108722199769
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8579487724400301086}
+  - component: {fileID: 8320199906029826408}
+  - component: {fileID: 537235482561807495}
+  m_Layer: 5
+  m_Name: DesignerLogo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8579487724400301086
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7178985108722199769}
+  m_LocalRotation: {x: -0, y: -0, z: 0.020713726, w: 0.9997855}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 2.2321317, y: 2.2321317, z: 2.2321317}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8770639175845879737}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 2.374}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -438, y: 267}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &8320199906029826408
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7178985108722199769}
+  m_CullTransparentMesh: 1
+--- !u!114 &537235482561807495
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7178985108722199769}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.29411766, g: 0.050980393, b: 0.03529412, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -1013611301, guid: 1192898e429204f6592128a189963bc0, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &7266224721771476563
 GameObject:
   m_ObjectHideFlags: 0
@@ -4240,14 +4665,14 @@ RectTransform:
   m_GameObject: {fileID: 7266224721771476563}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.8409, y: 0.8409, z: 0.8409}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 8770639175845879737}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -265, y: 251}
+  m_AnchoredPosition: {x: -256, y: 58}
   m_SizeDelta: {x: 537.44, y: 99.01}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6941490093090990337
@@ -4287,8 +4712,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4279045451
+  m_fontColor: {r: 0.29411766, g: 0.050980393, b: 0.050980393, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -4311,7 +4736,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
@@ -4363,6 +4788,7 @@ GameObject:
   - component: {fileID: 7567465909852085608}
   - component: {fileID: 5319754459351339892}
   - component: {fileID: 1799933888898211839}
+  - component: {fileID: 6535014320017850549}
   m_Layer: 5
   m_Name: Skull
   m_TagString: Untagged
@@ -4486,6 +4912,20 @@ MonoBehaviour:
   m_EffectColor: {r: 0, g: 0, b: 0, a: 0.5}
   m_EffectDistance: {x: 10, y: -10}
   m_UseGraphicAlpha: 1
+--- !u!114 &6535014320017850549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7392786036108943761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03f19ef455724a96bcd365fd8f80524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnHover
+  hoverScale: 1.15
+  lerpSpeed: 10
 --- !u!1 &7408833411750376544
 GameObject:
   m_ObjectHideFlags: 0
@@ -4500,7 +4940,7 @@ GameObject:
   - component: {fileID: 8343325043289126374}
   - component: {fileID: 4691426681790598543}
   m_Layer: 5
-  m_Name: Corsett
+  m_Name: Boots
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4606,7 +5046,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5783600184092589599}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CatalogueDresser, Assembly-CSharp
+        m_MethodName: Select
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &4691426681790598543
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4892,7 +5344,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2063796896532908076}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CatalogueDresser, Assembly-CSharp
+        m_MethodName: ToggleColorWay
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &6610809323004024830
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4956,7 +5420,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -329, y: -206}
+  m_AnchoredPosition: {x: -329, y: -185}
   m_SizeDelta: {x: 271.67, y: 243.59}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5510980632054533282
@@ -4987,7 +5451,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A French house built on allure, S\xE9duire has been surprising the masses with its sexy and grunge aesthetics since 1908. Popular amongst the youth, S\xE9duire\u2019s recent collection is inspired by both  feminine silhouettes and an edgy, trendy look.\n"
+  m_text: "Originating from Spain with a history of over 150 years, Splain is the love child between simple, plain, and timeless fashion. With a focus on formal and business attire, Splain\u2019s vision is to capture the beauty in simplicity, making it a versatile house that holds many iconic staple pieces. Its latest collection is inspired by women in the workforce, focusing not only on beauty but functionality. \n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a7144996c1cc94e509f4fed9a510e6d4, type: 2}
   m_sharedMaterial: {fileID: 6968624327639682620, guid: a7144996c1cc94e509f4fed9a510e6d4, type: 2}
@@ -5345,6 +5809,7 @@ GameObject:
   - component: {fileID: 1827175012355733782}
   - component: {fileID: 9162208165166391843}
   - component: {fileID: 2349620190955433041}
+  - component: {fileID: 5181712227226267928}
   m_Layer: 5
   m_Name: "S\xE9duisant"
   m_TagString: Untagged
@@ -5366,9 +5831,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2206389465188924659}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 95, y: -86.735}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 150, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1827175012355733782
@@ -5465,6 +5930,20 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &5181712227226267928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8249092935884165721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03f19ef455724a96bcd365fd8f80524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnHover
+  hoverScale: 1.08
+  lerpSpeed: 10
 --- !u!1 &8385435078915257492
 GameObject:
   m_ObjectHideFlags: 0
@@ -5480,7 +5959,7 @@ GameObject:
   - component: {fileID: 6388013646972338828}
   - component: {fileID: 6345550052796300853}
   m_Layer: 5
-  m_Name: Corsett (2)
+  m_Name: Makeup
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5737,7 +6216,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4920671434115750528}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CatalogueDresser, Assembly-CSharp
+        m_MethodName: Select
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1400435469080126932
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5822,7 +6313,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2888848871643645414
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5981,6 +6472,81 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!1 &8873966996850485706
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 117185258264956624}
+  - component: {fileID: 6155564514517452881}
+  - component: {fileID: 8388384623911189004}
+  m_Layer: 5
+  m_Name: Dress
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &117185258264956624
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8873966996850485706}
+  m_LocalRotation: {x: -0, y: -0, z: 0.047252215, w: 0.99888307}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.85858, y: 0.85858, z: 0.85858}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7105438436291040859}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 5.417}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 290, y: -217}
+  m_SizeDelta: {x: 605, y: 442}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &6155564514517452881
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8873966996850485706}
+  m_CullTransparentMesh: 1
+--- !u!114 &8388384623911189004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8873966996850485706}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 5938222080125985735, guid: ad3ca7b5ca40743ec85d199bb17751c1, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &8907048600401669119
 GameObject:
   m_ObjectHideFlags: 0
@@ -6229,7 +6795,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -305, y: 369.99997}
+  m_AnchoredPosition: {x: -64, y: 205}
   m_SizeDelta: {x: 470, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8109453943949364813
@@ -6260,7 +6826,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Bellaire
+  m_text: ellaire
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9e39cb7d842894a2e9c6d51457118057, type: 2}
   m_sharedMaterial: {fileID: 5583130109806822206, guid: 9e39cb7d842894a2e9c6d51457118057, type: 2}
@@ -6269,8 +6835,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4279112266
+  m_fontColor: {r: 0.2901961, g: 0.07058824, b: 0.05490196, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:

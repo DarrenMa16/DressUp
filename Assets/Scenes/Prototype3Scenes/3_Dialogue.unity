@@ -343,8 +343,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4279574604
+  m_fontColor: {r: 0.29803923, g: 0.1254902, b: 0.08235294, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1377,7 +1377,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
   snd_DressupMusic: {fileID: 8300000, guid: 147f34e670ef44a02997c4ac3e5f162c, type: 3}
-  musicVolume: 0.7
+  musicVolume: 0.2
   snd_ButtonPress: {fileID: 0}
   buttonVolume: 0.4
   snd_EquipItem: {fileID: 0}
@@ -1896,8 +1896,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4278258247
+  m_fontColor: {r: 0.2784314, g: 0.039215688, b: 0.003921569, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:

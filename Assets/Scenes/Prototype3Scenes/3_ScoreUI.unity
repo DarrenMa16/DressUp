@@ -1987,7 +1987,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 6.914}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -364.99994, y: -162}
+  m_AnchoredPosition: {x: -365, y: -162}
   m_SizeDelta: {x: 800, y: 100}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &129813031
@@ -17844,15 +17844,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.1005397
+      value: -0.17622569
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.9949331
+      value: 0.9843498
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: m_LocalRotation.z
@@ -17864,7 +17864,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 191.54
+      value: 200.3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -18764,6 +18764,7 @@ MonoBehaviour:
   miniGame: {fileID: 1619733262}
   narrativeGame: {fileID: 0}
   moneyDisplay: {fileID: 1988356747}
+  dressupContainer: {fileID: 0}
   model: {fileID: 2043287390}
   scoreText: {fileID: 129813031}
   rankText: {fileID: 2025836270}

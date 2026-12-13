@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 6742b0e2bf1bf41c29a5d11365790d9b
+guid: 8d6761b10cae34a3aa35e86b04725616
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
@@ -7,13 +7,13 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Material
-    second: {fileID: 2100000, guid: 34669b56824dd4cd59643ae4ccda8340, type: 2}
+      name: leg warmers
+    second: {fileID: 2100000, guid: da44cc5f3f2e045e69cf9864432fb866, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Material.001
-    second: {fileID: 2100000, guid: 45957a28a90a240f4a57205b6c7e0806, type: 2}
+      name: ugg
+    second: {fileID: 2100000, guid: c848ae31dd75a4c65bee72b4387b8c43, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

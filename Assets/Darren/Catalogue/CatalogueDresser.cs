@@ -15,9 +15,12 @@ public class CatalogueDresser : MonoBehaviour
     }
 
     [SerializeField] private Piece[] pieces;
+    
+    //one slot per type, -1 = nothing shown
+    private int[] currentPiece;
 
-    private int[] currentPiece;   // one slot per type, -1 = nothing shown
-    private bool[] showingAlt;    // one slot per type
+    //one slot per type
+    private bool[] showingAlt;
 
     void Awake()
     {
@@ -28,7 +31,7 @@ public class CatalogueDresser : MonoBehaviour
         HideAll();
     }
 
-    // Buttons call this, dragging in the piece's default look object
+    //Buttons call this, dragging in the piece's default look object
     public void Select(GameObject piece)
     {
         int index = FindPiece(piece);
