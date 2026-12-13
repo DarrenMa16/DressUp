@@ -58,21 +58,20 @@ public class CatalogueDresser : MonoBehaviour
         RefreshType(t);
     }
 
-    //Flips the colourway on every mannequin that has a piece showing
-    public void ToggleColorWay()
+    //Toggle Each Piece's Colourway
+    //Drag in the default look into the button
+    public void ToggleColorWay(GameObject piece)
     {
-        for (int t = 0; t < currentPiece.Length; t++)
-            ToggleColorWay(t);
-    }
+        int index = FindPiece(piece);
+        if(index < 0) return;
 
-    //Flips one type only (0 = Torso, 1 = Bot, 2 = Arm, 3 = Head)
-    public void ToggleColorWay(int typeIndex)
-    {
-        if (typeIndex < 0 || typeIndex >= currentPiece.Length) return;
-        if (currentPiece[typeIndex] < 0) return;
+        int t = (int)pieces[index].type;
 
-        showingAlt[typeIndex] = !showingAlt[typeIndex];
-        RefreshType(typeIndex);
+        //Only works if the exact piece is the one showing ont he mannequin
+        if(currentPiece[t] != index) return;
+
+        showingAlt[t] = !showingAlt[t];
+        RefreshType(t);
     }
 
     public void HideAll()

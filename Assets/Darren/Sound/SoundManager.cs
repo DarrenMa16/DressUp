@@ -13,7 +13,7 @@ public class SoundManager : MonoBehaviour
 
     [Header("SFX")]
     [SerializeField] private AudioClip snd_ButtonPress;
-    [Range(0f, 1f)]
+    [Range(0f, 2f)]
     [SerializeField] private float buttonVolume = 0.4f;
     [SerializeField] private AudioClip snd_EquipItem;
     [Range(0f, 1f)]
