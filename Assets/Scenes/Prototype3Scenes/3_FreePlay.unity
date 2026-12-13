@@ -2347,6 +2347,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d9626e5f78f5e4176b3e5586aa41165e, type: 2}
   - {fileID: 11400000, guid: 879b7bbd26506490fb42d3939430275c, type: 2}
   - {fileID: 11400000, guid: c0d2f2ef7806448b9aa402e4e25516a4, type: 2}
+  - {fileID: 11400000, guid: 7488f4059080740ec9d7663f89301e1a, type: 2}
+  - {fileID: 11400000, guid: 3f4b80583532848cbafc7f115c83930e, type: 2}
   houseIcons: {fileID: 11400000, guid: 6614f490bb42b4f1a82c13b2964c5ca2, type: 2}
   closetMenu: {fileID: 1286291825}
   slotPrefab: {fileID: 2971113211480997653, guid: e1890c21a044c4acf99baa2d93ed2479, type: 3}
@@ -7923,6 +7925,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 1619733262}
+    - target: {fileID: 5798080700955635011, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -170.59998
+      objectReference: {fileID: 0}
     - target: {fileID: 7056161246587891319, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_Name
       value: ScorePanel

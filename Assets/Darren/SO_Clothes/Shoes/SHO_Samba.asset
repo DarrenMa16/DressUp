@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SHO_Samba
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
   itemName: Samba
-  itemDescription: 
+  itemDescription: Simple, comfortable, hip.
   clothingType: 3
   feetType: 2
   house: 0
@@ -30,3 +30,4 @@ MonoBehaviour:
   icon: {fileID: 1031955795, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
   makeupFaceMaterial: {fileID: 0}
+  makeupEyeMaterial: {fileID: 0}
