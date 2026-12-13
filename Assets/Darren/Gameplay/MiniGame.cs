@@ -45,7 +45,6 @@ public class MiniGame : MonoBehaviour
         if(shopManager.ConfirmBuyOutfit() == false) {
            Debug.Log("MiniGame.ConfirmOutfit was called");
             return;
-
         }
 
         //Ensure there is a theme
@@ -125,15 +124,9 @@ public class MiniGame : MonoBehaviour
 
         //Hand the numbers to the UI
         LastScore = score;
+        //Debug.Log("About to invoke OnOutfitScored");
         OnOutfitScored?.Invoke(score);
-
-        Debug.Log("TOTAL SCORE: " + score.finalScore);
-
-        
-        LastScore = score;
-        Debug.Log("About to invoke OnOutfitScored");
-        OnOutfitScored?.Invoke(score);
-        Debug.Log("Invoked OnOutfitScored");
+        //Debug.Log("Invoked OnOutfitScored");
 
         if(SoundManager.Instance != null)
         {
@@ -148,7 +141,7 @@ public class MiniGame : MonoBehaviour
         }
 
         //Last Step - Start Next Round
-        StartRound();
+        //StartRound();
     }
 
     private void PickRandomTheme()

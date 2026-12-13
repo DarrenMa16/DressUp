@@ -23,6 +23,7 @@ public class NarrativeGame : MonoBehaviour
     {
         StartRound();
         closetManager.RefreshUI();
+        closetManager.ResetScroll();
     }
 
     public void StartRound()
@@ -34,11 +35,13 @@ public class NarrativeGame : MonoBehaviour
         closetManager.UnequipAll();
     }
 
+    public void EndRound()
+    {
+        closetManager.UnequipAll();
+    }
+
     public void ConfirmOutfit()
     {
-
-        Debug.Log("ConfirmOutfit was called");
-
         // Before anything is done -> CHECK PRICE
         if(shopManager.ConfirmBuyOutfit() == false) {
 

@@ -233,7 +233,6 @@ public class ClosetManager : MonoBehaviour
     }
 
     // --- UI --- //
-
     public void RefreshUI()
     {
         if (slotContainer == null || slotPrefab == null)
