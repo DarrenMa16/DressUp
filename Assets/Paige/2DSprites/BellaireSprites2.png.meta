@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: ad3ca7b5ca40743ec85d199bb17751c1
+guid: c4e1d966b55f64153a5cf7e4dde3a7e8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5938222080125985735
-    second: Untitled_Artwork 59_0
+      213: -2134607280452235223
+    second: Untitled_Artwork 63_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,7 +115,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Untitled_Artwork 59_0
+      name: Untitled_Artwork 63_0
       rect:
         serializedVersion: 2
         x: 25
@@ -130,20 +130,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7c36a43158dc86250800000000000000
-      internalID: 5938222080125985735
+      spriteID: 9209ea1fcf95062e0800000000000000
+      internalID: -2134607280452235223
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Untitled_Artwork 59_1
+      name: Untitled_Artwork 63_1
       rect:
         serializedVersion: 2
-        x: 654
-        y: 540
-        width: 152
-        height: 172
+        x: 613
+        y: 603
+        width: 110
+        height: 125
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,20 +152,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ac95cc23fd83b42b39151573ce6ec48a
-      internalID: -955655154
+      spriteID: e4c4acdaf8c8a4f8fa315c40478d0c3b
+      internalID: -1016793098
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Untitled_Artwork 59_2
+      name: Untitled_Artwork 63_2
       rect:
         serializedVersion: 2
-        x: 872
-        y: 401
-        width: 213
-        height: 329
+        x: 932
+        y: 480
+        width: 162
+        height: 250
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,20 +174,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 810c98831f6d24276b4c463ea52e6da2
-      internalID: -539433731
+      spriteID: 473aa61d75e84484abada0a85073513a
+      internalID: -619168820
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Untitled_Artwork 59_3
+      name: Untitled_Artwork 63_3
       rect:
         serializedVersion: 2
-        x: 684
-        y: 70
-        width: 375
-        height: 208
+        x: 674
+        y: 232
+        width: 394
+        height: 228
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -196,8 +196,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0ba0fab7f0fbe4ed29777b255e184d9f
-      internalID: 720773640
+      spriteID: 3a46c4ace5ca04efe8ddc48713cfd784
+      internalID: -1030589698
       vertices: []
       indices: 
       edges: []
@@ -206,7 +206,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 981d600d9f0c145b68e638ec6b414a6f
+    spriteID: ed79e4492eab44325b0e59741d6ff454
     internalID: 0
     vertices: []
     indices: 
@@ -218,10 +218,10 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Untitled_Artwork 59_0: 5938222080125985735
-      Untitled_Artwork 59_1: -955655154
-      Untitled_Artwork 59_2: -539433731
-      Untitled_Artwork 59_3: 720773640
+      Untitled_Artwork 63_0: -2134607280452235223
+      Untitled_Artwork 63_1: -1016793098
+      Untitled_Artwork 63_2: -619168820
+      Untitled_Artwork 63_3: -1030589698
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

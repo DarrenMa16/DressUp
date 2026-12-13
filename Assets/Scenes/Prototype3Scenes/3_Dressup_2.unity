@@ -7478,41 +7478,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1043359811}
     - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 895514704}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
-      value: 
-      objectReference: {fileID: 2136280243}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: EndRound
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: ClosePanel
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: NarrativeGame, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: ScorePanel, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
     - target: {fileID: 7056161246587891319, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_Name
       value: ScorePanel
@@ -7607,17 +7575,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 7980400915818727106, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
   m_PrefabInstance: {fileID: 2136280241}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2136280243 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1455561138944526071, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-  m_PrefabInstance: {fileID: 2136280241}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bcbbbd67f2c34e71b5af3201ef5e432, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ScorePanel
 --- !u!1 &2139490143
 GameObject:
   m_ObjectHideFlags: 0
