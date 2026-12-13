@@ -48,6 +48,8 @@ public class ScorePanel : MonoBehaviour
     //MiniGame or NarrativeGame will call this function when Invoke is called
     public void ShowScore(ScoreBreakdown score)
     {
+        
+        Debug.Log("ShowScore was called");
         //Turn Off Model
         model.SetActive(false);
 
@@ -76,6 +78,20 @@ public class ScorePanel : MonoBehaviour
 
     public void ClosePanel()
     {
+
+
+        // close panel + move to next scene
+
+        if(SceneManager.GetActiveScene().name.StartsWith("3_Dressup"))
+        {
+            if(SceneManagerScript.Instance != null){
+               
+                SceneManagerScript.Instance.LoadNextScene();
+
+            }
+        }
+
+    //FREEPLAY ONLY STUFF
         //Turn Off Panel
         gameObject.SetActive(false);
 

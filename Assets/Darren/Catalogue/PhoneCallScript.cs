@@ -14,6 +14,7 @@ public class PhoneCallScript : MonoBehaviour
     void Awake()
     {
         alreadyCalled = false;
+        CatalogueUnlocker.LockAllHouses();
     }
 
     public void pressed(){

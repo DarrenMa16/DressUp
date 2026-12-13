@@ -42,7 +42,7 @@ public static class CatalogueState
 
     //Reset everytime we Play
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    private static void ResetState()
+    public static void ResetState()
     {
         unlockedHouses.Clear();
     }

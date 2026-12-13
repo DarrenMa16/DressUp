@@ -3862,6 +3862,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MakeupApplier
   faceRenderer: {fileID: 1556186305}
   faceIndex: 0
+  eyeRenderer: {fileID: 0}
+  eyeIndex: 0
 --- !u!1 &741448708
 GameObject:
   m_ObjectHideFlags: 0
@@ -4643,7 +4645,6 @@ MonoBehaviour:
   closetManager: {fileID: 376532875}
   moneyDisplay: {fileID: 1988356747}
   shopManager: {fileID: 537809245}
-  soundManager: {fileID: 1853819860}
   themes:
   - {fileID: 11400000, guid: c0727e5f0f8fd43e6a5171e449932738, type: 2}
   tierData: {fileID: 11400000, guid: 34f58603ba7e445a4ad4864771110457, type: 2}
@@ -9025,6 +9026,7 @@ MonoBehaviour:
   panties: {fileID: 383179495}
   heelsModel: {fileID: 2015410842}
   flatsModel: {fileID: 784679640}
+  nailsModel: {fileID: 0}
 --- !u!1 &1734086216
 GameObject:
   m_ObjectHideFlags: 0

@@ -9,7 +9,7 @@ public class MiniGame : MonoBehaviour
     [SerializeField] public ClosetManager closetManager;
     [SerializeField] public MoneyDisplay moneyDisplay;
     [SerializeField] public ShopManager shopManager;
-    [SerializeField] public SoundManager soundManager;
+    //[SerializeField] public SoundManager soundManager;
     [SerializeField] private List<ThemeData> themes = new List<ThemeData>();
     [SerializeField] private ScoreTierData tierData;
 
@@ -42,12 +42,16 @@ public class MiniGame : MonoBehaviour
     public void ConfirmOutfit()
     {
         //Before anything is done -> CHECK PRICE
-        if(shopManager.ConfirmBuyOutfit() == false) return;
+        if(shopManager.ConfirmBuyOutfit() == false) {
+           Debug.Log("MiniGame.ConfirmOutfit was called");
+            return;
 
+        }
 
         //Ensure there is a theme
         if (CurrentTheme == null)
         {
+            Debug.Log("Stopped: Current theme is null");
             //Debug.LogWarning("No theme has been chosen yet!");
             return;
         }
@@ -110,18 +114,38 @@ public class MiniGame : MonoBehaviour
         }
 
         //Temporary Sound Placement
-        if (ScoreCalculator.GoodScore(score.finalScore))
-        {
-            soundManager.PlayGoodScore();
-        }
-        else
-        {
-            soundManager.PlayBadScore();
-        }
+        // if (ScoreCalculator.GoodScore(score.finalScore))
+        // {
+        //     soundManager.PlayGoodScore();
+        // }
+        // else
+        // {
+        //     soundManager.PlayBadScore();
+        // }
 
         //Hand the numbers to the UI
         LastScore = score;
         OnOutfitScored?.Invoke(score);
+
+        Debug.Log("TOTAL SCORE: " + score.finalScore);
+
+        
+        LastScore = score;
+        Debug.Log("About to invoke OnOutfitScored");
+        OnOutfitScored?.Invoke(score);
+        Debug.Log("Invoked OnOutfitScored");
+
+        if(SoundManager.Instance != null)
+        {
+            if (ScoreCalculator.GoodScore(score.finalScore))
+            {
+                SoundManager.Instance.PlayGoodScore();
+            }
+            else
+            {
+                SoundManager.Instance.PlayBadScore();
+            }
+        }
 
         //Last Step - Start Next Round
         StartRound();
