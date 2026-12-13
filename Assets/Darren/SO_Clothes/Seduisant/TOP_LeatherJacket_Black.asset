@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: TOP_LeatherJacket_Black
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Leather Jacket
+  itemName: Black Leather Jacket
   itemDescription: A cool look with a protective cover.
   clothingType: 1
   feetType: 0

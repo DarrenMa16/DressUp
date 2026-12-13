@@ -8,6 +8,7 @@ public class Character : MonoBehaviour
     public string characterName;
 
     //Default Portrait for Character
+    [Header("2D Option")]
     public Image portrait;
 
     //Default Expression
@@ -19,6 +20,16 @@ public class Character : MonoBehaviour
     //Dictionary of Expressions + List to Enter them through Inspector
     public List<ExpressionEntry> expressionList = new List<ExpressionEntry>();
     private Dictionary<string, Sprite> expressions = new Dictionary<string, Sprite>();
+
+    [Header("3D Option")]
+    [SerializeField] private Animator animator;
+    [SerializeField] private float crossFadeTime = 0.2f;
+    [SerializeField] private SkinnedMeshRenderer face;
+    public List<BlendShapeExpression> blendShapeExpressions = new List<BlendShapeExpression>();
+    private Dictionary<string, int> blendShapes = new Dictionary<string, int>();
+    public Transform cameraTarget;   // where a camera should look when this character speaks
+
+
 
     //Fade In & Fade Out
     public CanvasGroup canvasGroup;

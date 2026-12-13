@@ -10,25 +10,24 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
-  m_Name: BTM_BootyShorts
+  m_Name: NAC_Tie_Black
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Booty Shorts
-  itemDescription: Don't be shy, show some cheek! Just not too much, or it'll cause a scandal...
-  clothingType: 2
+  itemName: Black Tie
+  itemDescription: Perfect for formals and pulling off that put-together look.
+  clothingType: 6
   feetType: 0
   house: 0
   itemOwned: 1
   itemUnlocked: 0
-  itemCost: 1250
+  itemCost: 1800
   statEntries:
-  - stat: 0
-    value: 2
   - stat: 1
-    value: 13
+    value: 1
   - stat: 2
-    value: 8
-  - stat: 3
+    value: 1
+  - stat: 4
     value: 3
-  icon: {fileID: -147022941, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+  icon: {fileID: 462755244, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
   makeupFaceMaterial: {fileID: 0}
+  makeupEyeMaterial: {fileID: 0}

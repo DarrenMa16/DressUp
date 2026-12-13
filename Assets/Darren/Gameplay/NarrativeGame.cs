@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 using System;
+using UnityEngine.SceneManagement;
 
 public class NarrativeGame : MonoBehaviour
 {
@@ -23,6 +24,7 @@ public class NarrativeGame : MonoBehaviour
     {
         StartRound();
         closetManager.RefreshUI();
+        closetManager.ResetScroll();
     }
 
     public void StartRound()
@@ -34,10 +36,20 @@ public class NarrativeGame : MonoBehaviour
         closetManager.UnequipAll();
     }
 
+    public void EndRound()
+    {
+        closetManager.UnequipAll();
+    }
+
     public void ConfirmOutfit()
     {
-        //Before anything is done -> CHECK PRICE
-        if(shopManager.ConfirmBuyOutfit() == false) return;
+        // Before anything is done -> CHECK PRICE
+        if(shopManager.ConfirmBuyOutfit() == false) {
+
+            moneyDisplay.cartObject.SetActive(true);
+            return;
+
+        }
 
         //Ensure there is a theme
         if (CurrentTheme == null)
@@ -52,6 +64,7 @@ public class NarrativeGame : MonoBehaviour
             Debug.LogWarning("Theme needs 3 stats to proceed");
             return;
         }
+
 
         //Make a list and fill it with all the currently equipped items
         List<Clothing> outfit = ClosetManager.Instance.GetEquippedItems();
@@ -96,7 +109,17 @@ public class NarrativeGame : MonoBehaviour
         // saving score
         if(GameProgressSave.Instance != null)
         {
-            GameProgressSave.Instance.SetLevel1Score(score.finalScore);
+
+            string sceneName = SceneManager.GetActiveScene().name;
+
+            if(sceneName == "3_Dressup_1")
+            {
+                GameProgressSave.Instance.SetLevel1Score(score.finalScore);
+            }
+            else if(sceneName == "3_Dressup_2")
+            {
+                GameProgressSave.Instance.SetLevel2Score(score.finalScore);
+            }
         }
 
         Debug.Log($"TOTAL SCORE: {score.finalScore} TIER: {score.tier.tierName}");
