@@ -36,8 +36,16 @@ public class NarrativeGame : MonoBehaviour
 
     public void ConfirmOutfit()
     {
-        //Before anything is done -> CHECK PRICE
-        if(shopManager.ConfirmBuyOutfit() == false) return;
+
+        Debug.Log("ConfirmOutfit was called");
+
+        // Before anything is done -> CHECK PRICE
+        if(shopManager.ConfirmBuyOutfit() == false) {
+
+            moneyDisplay.cartObject.SetActive(true);
+            return;
+
+        }
 
         //Ensure there is a theme
         if (CurrentTheme == null)
@@ -52,6 +60,7 @@ public class NarrativeGame : MonoBehaviour
             Debug.LogWarning("Theme needs 3 stats to proceed");
             return;
         }
+
 
         //Make a list and fill it with all the currently equipped items
         List<Clothing> outfit = ClosetManager.Instance.GetEquippedItems();

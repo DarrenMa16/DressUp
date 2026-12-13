@@ -3,27 +3,7 @@
 === Start ===
 
 #speaker Narrator
-Sitting in the waiting room, my hands start to get sweaty. The probation period for my styling job starts today.
-
-#speaker ?
-Blair? Do we have a Blair here?
-
-#speaker Narrator
-I look up from my seat to find a brunette woman calling my name.
-
-#speaker Blair
-That's would be me.
-
-#speaker Narrator
-The woman lets out a laugh.
-
-#speaker ?
-Name's Eliza. Come with me.
-
-->MeetEstelle
-=== MeetEstelle ===
-#speaker Narrator
-We wait for Estelle in a private room.
+Sitting in the waiting room with Eliza— Estelle's manager—my hands start to get sweaty. The probation period for my styling job starts today.
 
 #speaker Narrator
 Estelle Fanning, the rising actress everyone has their eyes on; it'll be an honour to style her.
@@ -34,20 +14,11 @@ Finally, I hear the click of a lock, and I turn around to find Estelle stepping 
 #speaker Narrator
 Blonde hair pinned up with a pink flush across her cheeks, she looks every bit as sweet in person as she does on camera.
 
-#speaker Estelle
-You're the new hire?
-
-#speaker Estelle
-Or I guess, you're on probation job period, right?
-
-#speaker Narrator
-I nod.
-
 #speaker Narrator
 Estelle spares me a look, then rolls her eyes.
 
 #speaker Estelle
-And what's your name?
+New hire? What's your name?
 
 #speaker Blair
 I'm Blair. It's so nice to—
@@ -62,10 +33,10 @@ Clarie, was it?
 Just let Clarie know about the situation.
 
 #speaker Estelle
-In detail.
-
-#speaker Estelle
 I do not want a situation like last year.
+
+#speaker Eliza
+Yes, of course.
 
 #speaker Narrator
 Then, without another word, Estelle disappears back into the change room, where a staff member was waiting.
@@ -83,16 +54,10 @@ What's the assignment she's referring to?
 Well, your first assignment is to dress Estelle for New York Fashion Week.
 
 #speaker Eliza
-As you know, she's an actress, not a model.
-
-#speaker Eliza
-And her public image is very clean and sweet.
+As you know, her public image is very clean and sweet.
 
 #speaker Eliza
 But with her upcoming project, this is a chance to show that Estelle Fanning is more than just a sweet girl.
-
-#speaker Eliza
-Do you understand?
 
 #speaker Blair
 So more of a sexy vibe?

@@ -39,8 +39,28 @@ public class SoundManager : MonoBehaviour
         //Only one SoundManager in the scene
         if(Instance != null && Instance != this)
         {
+            if(Instance.snd_ButtonPress == null)
+            {
+                Instance.snd_ButtonPress = snd_ButtonPress;
+            }
+            if(Instance.snd_EquipItem == null)
+            {
+                Instance.snd_EquipItem = snd_EquipItem;
+            }
+            if(Instance.snd_GoodScore == null)
+            {
+                Instance.snd_GoodScore = snd_GoodScore;
+            }
+            if(Instance.snd_BadScore == null)
+            {
+                Instance.snd_BadScore = snd_BadScore;
+            }
+
+            // default
+            Instance.PlayMusic(snd_DressupMusic);
+
             Destroy(gameObject);
-            //return;
+            return;
         }
         Instance = this;
         DontDestroyOnLoad(gameObject);
