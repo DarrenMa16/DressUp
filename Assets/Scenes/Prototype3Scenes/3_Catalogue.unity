@@ -1076,11 +1076,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6027841818456765556, guid: 2b273acbcb6aa421db9021d4cd62fa09, type: 3}
   m_PrefabInstance: {fileID: 333383566}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &346886770 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 761892485212179538, guid: 3a1d1e03a2e7c43499516adda402732d, type: 3}
-  m_PrefabInstance: {fileID: 1137786443}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &391743950
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1360,8 +1355,8 @@ MonoBehaviour:
     altLook: {fileID: 2018632208}
   - pieceName: Ballgown
     type: 0
-    defaultLook: {fileID: 1227339431}
-    altLook: {fileID: 346886770}
+    defaultLook: {fileID: 0}
+    altLook: {fileID: 0}
   - pieceName: Necklace & Gloves
     type: 2
     defaultLook: {fileID: 1753948158}
@@ -3262,6 +3257,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8754592962755420232, guid: 3a1d1e03a2e7c43499516adda402732d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3269,7 +3268,7 @@ PrefabInstance:
   m_SourcePrefab: {fileID: 100100000, guid: 3a1d1e03a2e7c43499516adda402732d, type: 3}
 --- !u!4 &1137786444 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 133165706373813992, guid: 3a1d1e03a2e7c43499516adda402732d, type: 3}
+  m_CorrespondingSourceObject: {fileID: 8229588652244318962, guid: 3a1d1e03a2e7c43499516adda402732d, type: 3}
   m_PrefabInstance: {fileID: 1137786443}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1155017445
@@ -3515,11 +3514,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1216897587}
   m_CullTransparentMesh: 1
---- !u!1 &1227339431 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 62928611308281414, guid: e0cae921690db490d9ddc66a9fecd5c6, type: 3}
-  m_PrefabInstance: {fileID: 1695616980}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1233007396
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4691,6 +4685,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2568110521082754056, guid: e0cae921690db490d9ddc66a9fecd5c6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4698,7 +4696,7 @@ PrefabInstance:
   m_SourcePrefab: {fileID: 100100000, guid: e0cae921690db490d9ddc66a9fecd5c6, type: 3}
 --- !u!4 &1695616981 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 834363924304184572, guid: e0cae921690db490d9ddc66a9fecd5c6, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2947626043737173682, guid: e0cae921690db490d9ddc66a9fecd5c6, type: 3}
   m_PrefabInstance: {fileID: 1695616980}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1708398118 stripped
