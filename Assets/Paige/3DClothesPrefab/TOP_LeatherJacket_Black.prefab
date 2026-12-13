@@ -64,6 +64,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TOP_LeatherJacket_Black
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1918462042684736036, guid: 704e6ca3fec7444dfadea344b727919f, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

@@ -29,6 +29,19 @@ public class Character : MonoBehaviour
     private Dictionary<string, int> blendShapes = new Dictionary<string, int>();
     public Transform cameraTarget;   // where a camera should look when this character speaks
 
+    [System.Serializable]
+    public class BlendShapeExpression
+    {
+        public string id;
+        public int blendShapeIndex;
+    }
+
+    [System.Serializable]
+    public class ExpressionEntry
+    {
+        public string id;
+        public Sprite sprite;
+    }
 
 
     //Fade In & Fade Out
@@ -41,12 +54,34 @@ public class Character : MonoBehaviour
            canvasGroup = GetComponent<CanvasGroup>();
 
         //Build dictionary for quick lookup of expressions
-        foreach (var entry in expressionList)
-            expressions[entry.id.ToLower()] = entry.sprite;
+        for (int i = 0; i < expressionList.Count; i++)
+            expressions[expressionList[i].id.ToLower()] = expressionList[i].sprite;
 
         //Set Default Portrait
         if(portrait != null)
             portrait.sprite = defaultPortrait;
+        
+        //Fill in blendShapes Dictionary
+        //ToLower since expressionID is lowercased
+        for (int i = 0; i < blendShapeExpressions.Count; i++)
+            blendShapes[blendShapeExpressions[i].id.ToLower()] = blendShapeExpressions[i].blendShapeIndex;
+    }
+
+    //Play Animation
+    //Called by #anim tag
+    public void PlayAnimation(string stateName)
+    {
+        if(animator == null) return;
+
+        int hash = Animator.StringToHash(stateName);
+
+        if(!animator.HasState(0, hash))
+        {
+            Debug.LogWarning($"{characterName}: no animator state '{stateName}'");
+            return;
+        }
+
+        animator.CrossFade(hash, crossFadeTime);
     }
 
     //Play Animations, Switch Expression, etc
@@ -54,28 +89,40 @@ public class Character : MonoBehaviour
     {
         expressionID = expressionID.ToLower();
 
+        //2D Sprite Expression Setup
         //if expresison is found
-        if(expressions.ContainsKey(expressionID))
+        if(portrait != null && expressions.TryGetValue(expressionID, out Sprite sprite))
         {
-            portrait.sprite = expressions[expressionID];
-            Debug.Log($"{characterName} expression set to {expressionID}");
+            portrait.sprite = sprite;
+            return;
         }
-        else
+        //3D Sprite Expression Setup
+        //TryGetValue:
+        //Returns true or false for if key was found
+        //Found = Value into out var (index)
+        //Not Found = Index = 0
+        if(face != null && blendShapes.TryGetValue(expressionID, out int index))
         {
-            Debug.LogWarning($"Expression '{expressionID}' not found for {characterName}");
-        }
-    }
+            //Reset all expression shpaes to 0
+            for(int i = 0; i < blendShapeExpressions.Count; i++)
+            {
+                face.SetBlendShapeWeight(blendShapeExpressions[i].blendShapeIndex, 0f);
+            }
 
-    [System.Serializable]
-    public class ExpressionEntry
-    {
-        public string id;
-        public Sprite sprite;
+            //Turn on chosen expression
+            face.SetBlendShapeWeight(index, 100f);
+            return;
+        }
+
+        //If no expression found
+        Debug.LogWarning($"Expression '{expressionID}' not found for {characterName}");
     }
 
     //Fade to targetAlpha over duration of time
     public IEnumerator FadeTo(float targetAlpha, float duration)
     {
+        if(canvasGroup == null) yield break;
+
         float start = canvasGroup.alpha;
         float time = 0f;
 
