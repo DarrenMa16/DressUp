@@ -7477,6 +7477,10 @@ PrefabInstance:
       propertyPath: dressupContainer
       value: 
       objectReference: {fileID: 1043359811}
+    - target: {fileID: 2609070433743413764, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 2
@@ -7512,6 +7516,10 @@ PrefabInstance:
     - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 5736760866944784634, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7056161246587891319, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_Name
@@ -7596,6 +7604,10 @@ PrefabInstance:
     - target: {fileID: 7980400915818727106, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8388675306592357517, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
