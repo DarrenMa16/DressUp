@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 using System;
+using UnityEngine.SceneManagement;
 
 public class NarrativeGame : MonoBehaviour
 {
@@ -105,7 +106,17 @@ public class NarrativeGame : MonoBehaviour
         // saving score
         if(GameProgressSave.Instance != null)
         {
-            GameProgressSave.Instance.SetLevel1Score(score.finalScore);
+
+            string sceneName = SceneManager.GetActiveScene().name;
+
+            if(sceneName == "3_Dressup_1")
+            {
+                GameProgressSave.Instance.SetLevel1Score(score.finalScore);
+            }
+            else if(sceneName == "3_Dressup_2")
+            {
+                GameProgressSave.Instance.SetLevel2Score(score.finalScore);
+            }
         }
 
         Debug.Log($"TOTAL SCORE: {score.finalScore} TIER: {score.tier.tierName}");
