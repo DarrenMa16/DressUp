@@ -774,6 +774,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 8083674553006817442, guid: d9bc65d3d1bcb427bae2ee5e092f0aad, type: 3}
   m_PrefabInstance: {fileID: 213613082}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &213613084 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4767178247846677052, guid: d9bc65d3d1bcb427bae2ee5e092f0aad, type: 3}
+  m_PrefabInstance: {fileID: 213613082}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1 &225308979
 GameObject:
   m_ObjectHideFlags: 0
@@ -1415,6 +1426,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1043359812}
     m_Modifications:
+    - target: {fileID: 165617165652856846, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1853819860}
+    - target: {fileID: 165617165652856846, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: PlayButtonPress
+      objectReference: {fileID: 0}
+    - target: {fileID: 165617165652856846, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: SoundManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 165617165652856846, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 251693794958922374, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1592,6 +1619,22 @@ PrefabInstance:
       value: SoundManager, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4130033250139270513, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663904250597921001, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1853819860}
+    - target: {fileID: 4663904250597921001, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: PlayButtonPress
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663904250597921001, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: SoundManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4663904250597921001, guid: c56669fd72d4a439fad064cb442e6d95, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
@@ -6259,11 +6302,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
   snd_DressupMusic: {fileID: 8300000, guid: c273097441e544df7876325af2874b2a, type: 3}
-  musicVolume: 0.7
+  musicVolume: 0.15
   snd_ButtonPress: {fileID: 8300000, guid: bc5065f122a9e4525bf7ef5ff1d30b62, type: 3}
-  buttonVolume: 0.4
+  buttonVolume: 1
   snd_EquipItem: {fileID: 8300000, guid: 9f08edd9adf974858bec7a9da0c57de5, type: 3}
-  equipVolume: 0.45
+  equipVolume: 0.65
   snd_GoodScore: {fileID: 8300000, guid: 570b262bc4fdd409da245acfddadbdb6, type: 3}
   goodScoreVolume: 0.7
   snd_BadScore: {fileID: 8300000, guid: 1b04a9f377d7645b287fe5f787d57544, type: 3}
@@ -6700,7 +6743,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoneyDisplay
   shop: {fileID: 537809245}
-  budgetText: {fileID: 0}
+  budgetText: {fileID: 213613084}
   cartObject: {fileID: 1399866158}
   cartText: {fileID: 225308981}
   cartImage: {fileID: 741448710}
