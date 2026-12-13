@@ -48,6 +48,50 @@ public class GameProgressSave : MonoBehaviour
         }
     }
 
+    // level 2
+
+     public void SetLevel2Score(float score)
+    {
+        level2Score = score;
+    }
+
+    public float GetLevel2Score()
+    {
+        return level2Score;
+    }
+
+    public bool IsLevel2Played()
+    {
+        if(level2Score >= 0f)
+        {
+            return true;
+        } else
+        {
+            return false;
+        }
+    }
+
+    public float GetTotalScore()
+    {
+        float total = 0f;
+
+        if (IsLevel1Played())
+        {
+            total += level1Score;
+        }
+        if (IsLevel2Played())
+        {
+            total += level2Score;
+        }
+        return total;
+
+    }
+
+    public void ResetScores()
+    {
+        level1Score = -1f;
+        level2Score = -1f;
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
