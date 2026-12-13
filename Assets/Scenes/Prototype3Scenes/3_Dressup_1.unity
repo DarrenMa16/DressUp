@@ -6440,7 +6440,7 @@ MonoBehaviour:
   miniGame: {fileID: 0}
   narrativeGame: {fileID: 895514704}
   moneyDisplay: {fileID: 1988356747}
-  model: {fileID: 0}
+  model: {fileID: 2043287390}
   scoreText: {fileID: 129813031}
   rankText: {fileID: 2025836270}
   messageText: {fileID: 1114223131}

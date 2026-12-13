@@ -7141,6 +7141,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6430463725613760383, guid: bf73bade68a4940d28ae4d5793954df3, type: 3}
+      propertyPath: m_Name
+      value: DRE_Ballgown_Blue (1)
+      objectReference: {fileID: 0}
     - target: {fileID: 8360543956524613012, guid: bf73bade68a4940d28ae4d5793954df3, type: 3}
       propertyPath: m_Name
       value: Clothes
