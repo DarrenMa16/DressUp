@@ -2,6 +2,12 @@
 
 === Start ===
 #speaker Narrator
+. . .
+
+#speaker Narrator
+Days passed.
+
+#speaker Narrator
 Eliza called me into her office this morning.
 
 #speaker Narrator
