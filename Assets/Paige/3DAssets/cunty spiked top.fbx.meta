@@ -23,7 +23,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: black
-    second: {fileID: 2100000, guid: 57ef9d1b6de1c4e2783fc961d131da60, type: 2}
+    second: {fileID: 2100000, guid: 2b4a41d9d460d460ab5cc77a7cf4faae, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
