@@ -48,6 +48,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -2147470902259350936, guid: 2bfc887e150fc4ac28c6cf9b62627149, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 227609ab32a1440b898265d0cfc0f8db, type: 2}
     - target: {fileID: 919132149155446097, guid: 2bfc887e150fc4ac28c6cf9b62627149, type: 3}
       propertyPath: m_Name
       value: DRE_Ballgown_Blue
@@ -56,6 +60,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3915147147979736196, guid: 2bfc887e150fc4ac28c6cf9b62627149, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5661701e9daa64e5793b172470dc0f46, type: 2}
+    - target: {fileID: 4321038213675523614, guid: 2bfc887e150fc4ac28c6cf9b62627149, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 227609ab32a1440b898265d0cfc0f8db, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
