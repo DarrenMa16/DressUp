@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: e1d4cda7c09e448a1b1d9d570a2f5bd5
+guid: 2bfc887e150fc4ac28c6cf9b62627149
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
@@ -8,22 +8,22 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: color 2
-    second: {fileID: 2100000, guid: cfcf27dc20b414ac3ac7feb2b91a3c58, type: 2}
+    second: {fileID: 2100000, guid: b7e1716166506473c90f9b519f581e7b, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: fabric
-    second: {fileID: 2100000, guid: 11d07f6f160c54ae9acd0a801557e2b4, type: 2}
+    second: {fileID: 2100000, guid: 5661701e9daa64e5793b172470dc0f46, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: light blue
-    second: {fileID: 2100000, guid: 4a0722b968fd64c878cd424141dffead, type: 2}
+    second: {fileID: 2100000, guid: c0d13819666c14c568497e88665076fc, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: translucent tule
-    second: {fileID: 2100000, guid: 12234b280fd9549a9a3ccf7dff919656, type: 2}
+    second: {fileID: 2100000, guid: 6f42bdee2ea0a4f628e5e1de80c1ffdc, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

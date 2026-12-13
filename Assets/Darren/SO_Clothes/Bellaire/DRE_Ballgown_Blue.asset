@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: DRE_Ballgown_Blue
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Blue Ballgown
+  itemName: Ballgown (Blue)
   itemDescription: A gown even Cinderella would be jealous of.
   clothingType: 7
   feetType: 0
@@ -30,4 +30,3 @@ MonoBehaviour:
   icon: {fileID: 443396536, guid: 6da2af6e9b12e4cf6814eb0dcd53293b, type: 3}
   itemModel: {fileID: 0}
   makeupFaceMaterial: {fileID: 0}
-  makeupEyeMaterial: {fileID: 0}
