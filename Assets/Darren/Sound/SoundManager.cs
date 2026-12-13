@@ -40,7 +40,7 @@ public class SoundManager : MonoBehaviour
         if(Instance != null && Instance != this)
         {
             Destroy(gameObject);
-            return;
+            //return;
         }
         Instance = this;
         DontDestroyOnLoad(gameObject);
@@ -78,19 +78,20 @@ public class SoundManager : MonoBehaviour
     //Play Specific Sounds
     public void PlayButtonPress()
     {
-        musicSource.PlayOneShot(snd_ButtonPress);
-        musicSource.volume = buttonVolume;
+        // musicSource.PlayOneShot(snd_ButtonPress);
+        // musicSource.volume = buttonVolume;
+
+        musicSource.PlayOneShot(snd_ButtonPress, buttonVolume);
+
     }
     public void PlayEquipItem()
     {
-        musicSource.PlayOneShot(snd_EquipItem);
-        musicSource.volume = equipVolume;
+        musicSource.PlayOneShot(snd_EquipItem, equipVolume);
     }
 
     public void PlayGoodScore()
     {
-        musicSource.PlayOneShot(snd_GoodScore);
-        musicSource.volume = goodScoreVolume;
+        musicSource.PlayOneShot(snd_GoodScore, goodScoreVolume);
 
         if(volumeCoroutine != null)
             StopCoroutine(volumeCoroutine);
@@ -100,8 +101,7 @@ public class SoundManager : MonoBehaviour
 
     public void PlayBadScore()
     {
-        musicSource.PlayOneShot(snd_GoodScore);
-        musicSource.volume = goodScoreVolume;
+        musicSource.PlayOneShot(snd_BadScore, badScoreVolume);
 
         if(volumeCoroutine != null)
             StopCoroutine(volumeCoroutine);

@@ -91,6 +91,21 @@ public class CatalogueUnlocker : MonoBehaviour
         }
     }
 
+    public static void LockAllHouses(){
+
+        CatalogueState.ResetState();
+
+        if(ClosetManager.Instance != null)
+        {
+            for(int i = 0; i < entries.Length; i++)
+            {
+                ClosetManager.Instance.SetHouseUnlocked(entries[i].house, false);
+            }
+        }
+
+
+    }
+
     private void Unbind()
     {
         if (story == null) return;

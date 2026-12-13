@@ -2,15 +2,23 @@ using UnityEngine;
 
 public class MakeupApplier : MonoBehaviour
 {
+    [Header("Face")]
     [SerializeField] private Renderer faceRenderer;
     [SerializeField] private int faceIndex = 0;
 
+    [Header("Eyes")]
+    [SerializeField] private Renderer eyeRenderer;
+    [SerializeField] private int eyeIndex = 0;
+
     private Material defaultFace;
+    private Material defaultEye;
 
     void Awake()
     {
         // Remember the bare-face material so "no makeup" can restore it
         defaultFace = faceRenderer.sharedMaterials[faceIndex];
+
+        if(eyeRenderer != null) defaultEye = eyeRenderer.sharedMaterials[eyeIndex];
     }
 
     void Start()
@@ -42,20 +50,29 @@ public class MakeupApplier : MonoBehaviour
     private void Refresh()
     {
         Clothing makeup = ClosetManager.Instance.GetEquipped(ClothingType.Makeup);
-        Material face;
 
+        //Face
+        Material face = defaultFace;
         if(makeup != null && makeup.makeupFaceMaterial != null)
-        {
             face = makeup.makeupFaceMaterial;
-        }
-        else
-        {
-            face = defaultFace;
-        }
+        
+        SetMaterial(faceRenderer, faceIndex, face);
 
-        // Copy the array, change one slot, assign it back
-        Material[] mats = faceRenderer.sharedMaterials;
-        mats[faceIndex] = face;
-        faceRenderer.sharedMaterials = mats;
+        //Eyes
+        if(eyeRenderer != null)
+        {
+            Material eye = defaultEye;
+            if(makeup != null && makeup.makeupEyeMaterial != null)
+                eye = makeup.makeupEyeMaterial;
+            
+            SetMaterial(eyeRenderer, eyeIndex, eye);
+        }
+    }
+
+    private void SetMaterial(Renderer r, int index, Material mat)
+    {
+        Material[] mats = r.sharedMaterials;
+        mats[index] = mat;
+        r.sharedMaterials = mats;
     }
 }

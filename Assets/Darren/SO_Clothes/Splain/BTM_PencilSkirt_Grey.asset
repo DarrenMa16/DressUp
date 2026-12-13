@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: BTM_PencilSkirt_Grey
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Pencil Skirt (Grey)
+  itemName: Pencil Skirt
   itemDescription: A classic office staple that is unexplicably sexy.
   clothingType: 2
   feetType: 0
@@ -28,3 +28,4 @@ MonoBehaviour:
   icon: {fileID: -147022941, guid: c935ecde2d815479e801ca12fc631495, type: 3}
   itemModel: {fileID: 0}
   makeupFaceMaterial: {fileID: 0}
+  makeupEyeMaterial: {fileID: 0}

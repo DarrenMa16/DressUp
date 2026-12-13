@@ -22,6 +22,13 @@ public class SceneManager1 : MonoBehaviour
 
     public void LoadNextScene()
     {
+
+        if(SceneManager.GetActiveScene().name == "3_DialoguePostLevel2")
+        {
+            SceneManager.LoadScene("3_TitleScreen");
+            return;
+        }
+
         int nextIndex = SceneManager.GetActiveScene().buildIndex + 1;
         SceneManager.LoadScene(nextIndex);
     }

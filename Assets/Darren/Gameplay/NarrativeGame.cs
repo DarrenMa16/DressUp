@@ -8,7 +8,7 @@ public class NarrativeGame : MonoBehaviour
     [SerializeField] public ClosetManager closetManager;
     [SerializeField] public MoneyDisplay moneyDisplay;
     [SerializeField] public ShopManager shopManager;
-    [SerializeField] public SoundManager soundManager;
+   // [SerializeField] public SoundManager soundManager;
     [SerializeField] private List<ThemeData> themes = new List<ThemeData>();
     [SerializeField] private ScoreTierData tierData;
 
@@ -91,24 +91,45 @@ public class NarrativeGame : MonoBehaviour
         score.finalScore = ScoreCalculator.CalculateFinalScore(score.baseScore, score.totalBonus);
         score.tier = tierData.GetTier(score.finalScore);
 
+     //   Debug.Log("ConfirmOutfit was called");
+
+        // saving score
+        if(GameProgressSave.Instance != null)
+        {
+            GameProgressSave.Instance.SetLevel1Score(score.finalScore);
+        }
+
         Debug.Log($"TOTAL SCORE: {score.finalScore} TIER: {score.tier.tierName}");
 
         //Temporary Sound Placement
-        if (ScoreCalculator.GoodScore(score.finalScore))
-        {
-            soundManager.PlayGoodScore();
-        }
-        else
-        {
-            soundManager.PlayBadScore();
-        }
+        // if (ScoreCalculator.GoodScore(score.finalScore))
+        // {
+        //     soundManager.PlayGoodScore();
+        // }
+        // else
+        // {
+        //     soundManager.PlayBadScore();
+        // }
+
 
         //Hand the numbers to the UI
         LastScore = score;
         OnOutfitScored?.Invoke(score);
 
+        if(SoundManager.Instance != null)
+        {
+            if (ScoreCalculator.GoodScore(score.finalScore))
+            {
+                SoundManager.Instance.PlayGoodScore();
+            }
+            else
+            {
+                SoundManager.Instance.PlayBadScore();
+            }
+        }
+
         //Last Step - Start Next Round
-        StartRound();
+        //StartRound();
     }
 
     private void PickRandomTheme()
