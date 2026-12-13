@@ -1,7 +1,7 @@
 using UnityEngine;
 using System;
 
-public enum MannequinType { Torso, Bot, Arm, Head, Shoes}
+public enum MannequinType { Torso, Bot, Arm, Head, Shoes }
 
 public class CatalogueDresser : MonoBehaviour
 {
