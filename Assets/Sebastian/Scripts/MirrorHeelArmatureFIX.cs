@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-public class MirrorHeelArmature : MonoBehaviour
+public class MirrorHeelArmatureFIX : MonoBehaviour
 {
     // the flat foot armature
     public Transform targetArmature;
