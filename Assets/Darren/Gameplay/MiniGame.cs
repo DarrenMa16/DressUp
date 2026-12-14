@@ -150,6 +150,9 @@ public class MiniGame : MonoBehaviour
 
         //Reset Budget
         PlayerWallet.SetRandomBudget(10000f, 30000f);
+
+        //Reset Closet Manager's UI (Refresh)
+        closetManager.RefreshUI();
     }
 
     public void BackToMenu()

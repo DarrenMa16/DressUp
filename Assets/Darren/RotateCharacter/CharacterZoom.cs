@@ -8,6 +8,7 @@ public class CharacterZoom : MonoBehaviour
     [SerializeField] private float lerpSmooth = 8f;
     [SerializeField] private float minZoom = 2.5f;
     [SerializeField] private float maxZoom = 6f;
+    [SerializeField] private float camSize = 5f;
     [SerializeField] private GameObject scoring;
 
     public bool canZoom = true;
@@ -21,7 +22,9 @@ public class CharacterZoom : MonoBehaviour
     private bool isPanning;
     private Vector3 lastMousePos;
 
-    //private bool wasPanelOpen = false;
+    private bool wasPanelOpen = false;
+    // private float savedSize;
+    // private Vector3 savedPosition;
 
     [SerializeField] private float panRangeX = 1f;
     [SerializeField] private float panRangeY = 1.5f;
@@ -32,7 +35,6 @@ public class CharacterZoom : MonoBehaviour
         startPosition = transform.position;
         targetSize = camera.orthographicSize;
         targetPosition = startPosition;
-
     }
 
     public void ResetZoom(){
@@ -55,20 +57,22 @@ public class CharacterZoom : MonoBehaviour
     void Update()
     {
 
-        bool panelOpen = false;
+        bool panelOpen = (scoring != null && scoring.activeSelf);
 
-        if (scoring.activeSelf)
+        if(panelOpen && !wasPanelOpen)
         {
-            panelOpen = true;
-            MoveToPanel();
-            
-            camera.orthographicSize = 5f;
-        }
+            //Reset Camera Size
+            targetSize = camSize;
+            camera.orthographicSize = camSize;
 
-        if (panelOpen)
-        {
+            //Reset Camera Position
+            targetPosition = startPosition;
+            transform.position = startPosition;
+
             isPanning = false;
         }
+
+        wasPanelOpen = panelOpen;
 
         if(canZoom && zoomArea != null && !panelOpen)
         {

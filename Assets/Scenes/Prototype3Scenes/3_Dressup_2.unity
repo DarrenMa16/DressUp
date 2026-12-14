@@ -1375,6 +1375,8 @@ MonoBehaviour:
   lerpSmooth: 8
   minZoom: 1.5
   maxZoom: 6
+  camSize: 5
+  scoring: {fileID: 793553490}
   canZoom: 1
   panRangeX: 1
   panRangeY: 1.5
@@ -2847,6 +2849,11 @@ SkinnedMeshRenderer:
     m_Center: {x: 0, y: -0.20862532, z: 0.1182856}
     m_Extent: {x: 1.3079501, y: 2.941023, z: 0.691882}
   m_DirtyAABB: 0
+--- !u!1 &793553490 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7056161246587891319, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
+  m_PrefabInstance: {fileID: 2136280241}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &892313087
 GameObject:
   m_ObjectHideFlags: 0
@@ -4361,8 +4368,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: 910.00006, y: 0}
-  m_SizeDelta: {x: 700, y: 1080}
+  m_AnchoredPosition: {x: 910.00006, y: -5}
+  m_SizeDelta: {x: 700, y: 1090}
   m_Pivot: {x: 1, y: 0.5}
 --- !u!114 &1286291827
 MonoBehaviour:
@@ -7465,7 +7472,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1455561138944526071, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
   m_PrefabInstance: {fileID: 2136280241}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 793553490}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1bcbbbd67f2c34e71b5af3201ef5e432, type: 3}
