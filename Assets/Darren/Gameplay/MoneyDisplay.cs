@@ -56,6 +56,11 @@ public class MoneyDisplay : MonoBehaviour
         RefreshCart();
     }
 
+    public void ShoppingCart_Show()
+    {
+        cartObject.SetActive(true);
+    }
+
     public void InsufficientFund_ShowPopup()
     {
         notEnoughMoneyPopup.SetActive(true);
