@@ -3340,7 +3340,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d0b8336ed09f40c6af442f0f4276a4a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ThemePanel
-  miniGame: {fileID: 0}
+  miniGame: {fileID: 1517708012}
   narrativeGame: {fileID: 0}
   icons: {fileID: 11400000, guid: 063c5af4747c6453b8de0d7fa6f37b20, type: 2}
   themeNameText: {fileID: 1376415820}

@@ -100,7 +100,7 @@ public class ScorePanel : MonoBehaviour
     public void ClosePanel()
     {
         //Narrative Mode
-            //close panel + move to next scene
+            //close panel + move to next scen e
         if(SceneManager.GetActiveScene().name.StartsWith("3_Dressup"))
         {
             if(SceneManagerScript.Instance != null){
