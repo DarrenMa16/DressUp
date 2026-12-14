@@ -13,7 +13,12 @@ public class TextAnim : MonoBehaviour
 
     private Coroutine animationCoroutine;
 
-    IEnumerator Start()
+    void OnEnable()
+    {
+        StartCoroutine(Init());
+    }
+
+    IEnumerator Init()
     {
         rectTransform = GetComponent<RectTransform>();
 

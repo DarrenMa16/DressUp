@@ -76,7 +76,7 @@ public class ScorePanel : MonoBehaviour
         //Move Model to Place
         MoveToTarget();
 
-        scoreText.text = "Score: " + score.finalScore.ToString("0");
+        scoreText.text = score.finalScore.ToString("0");
 
         messageText.text = score.tier.message;
 
