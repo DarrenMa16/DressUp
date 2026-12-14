@@ -109,19 +109,21 @@ public class ScorePanel : MonoBehaviour
 
             }
         }
+        else
+        {
+            //FREEPLAY ONLY STUFF
+                //Turn Off Panel
+            gameObject.SetActive(false);
 
-        //FREEPLAY ONLY STUFF
-            //Turn Off Panel
-        gameObject.SetActive(false);
+            //Turn Back on Dress Up UI
+            dressupContainer.SetActive(true);
 
-        //Turn Back on Dress Up UI
-        dressupContainer.SetActive(true);
+            //Return Model to Original Position
+            MoveBackToOriginal();
 
-        //Return Model to Original Position
-        MoveBackToOriginal();
-
-        //Turn on shopping cart
-        moneyDisplay.cartObject.SetActive(true);
+            //Turn on shopping cart
+            moneyDisplay.cartObject.SetActive(true);
+        }
     }
 
     //Helper Functions

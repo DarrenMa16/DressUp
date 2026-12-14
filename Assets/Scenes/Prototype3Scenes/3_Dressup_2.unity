@@ -7312,6 +7312,10 @@ PrefabInstance:
       propertyPath: dressupContainer
       value: 
       objectReference: {fileID: 1043359811}
+    - target: {fileID: 1960232293210823861, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2609070433743413764, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_IsActive
       value: 1
