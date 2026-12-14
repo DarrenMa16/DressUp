@@ -308,6 +308,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: elleBodyBase (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6382655684247016789, guid: 46a224fa6bfd64c42b4c9e3732fbdcc9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

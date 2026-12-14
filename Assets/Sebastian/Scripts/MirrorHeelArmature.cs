@@ -8,6 +8,7 @@ public class MirrorHeelArmature : MonoBehaviour
     // the heel armature 
     public Transform sourceArmature;
 
+    // this is how we match the bones between the two armatures
     private List<(Transform source, Transform target)> bonePairs = new List<(Transform, Transform)>();
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -17,13 +18,14 @@ public class MirrorHeelArmature : MonoBehaviour
         {
             return;
         }
+
         Dictionary<string, Transform> sourceBones = new Dictionary<string, Transform>();
         foreach (Transform t in sourceArmature.GetComponentsInChildren<Transform>(true))
         {
-            sourceBones[t.name] = t;
+            sourceBones[t.name] = t; // stores each bone in the dictionary by name
         }
 
-
+        // looops through through all the bones in the armature 
         foreach (Transform targetBone in targetArmature.GetComponentsInChildren<Transform>(true))
         {
             if (targetBone == targetArmature)
@@ -32,7 +34,7 @@ public class MirrorHeelArmature : MonoBehaviour
             }
             if (sourceBones.TryGetValue(targetBone.name, out Transform sourceBone))
             {
-                bonePairs.Add((sourceBone, targetBone));
+                bonePairs.Add((sourceBone, targetBone)); // saves the pair to bonePairs
             }
         }
     }
@@ -42,7 +44,7 @@ public class MirrorHeelArmature : MonoBehaviour
     {
         foreach (var pair in bonePairs)
         {
-            pair.target.localPosition = pair.source.localPosition;
+            pair.target.localPosition = pair.source.localPosition; // copies the local position of the animation
             pair.target.localRotation = pair.source.localRotation;
         }
     }
