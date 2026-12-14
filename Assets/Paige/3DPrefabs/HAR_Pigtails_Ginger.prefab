@@ -52,6 +52,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: HAR_Pigtails_Ginger
       objectReference: {fileID: 0}
+    - target: {fileID: 1317882831367835918, guid: c79cb73f8c5f6414ea66b2630e5d012f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7dd6ddfbc18fa46eb913b9f8b9419a73, type: 2}
+    - target: {fileID: 1317882831367835918, guid: c79cb73f8c5f6414ea66b2630e5d012f, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7dd6ddfbc18fa46eb913b9f8b9419a73, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
