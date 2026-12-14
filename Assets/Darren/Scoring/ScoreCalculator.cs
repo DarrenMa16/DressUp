@@ -7,7 +7,7 @@ public static class ScoreCalculator
 {
     [Header("Score Breakdown")]
     public const float maxStatTotal = 100f;
-    public const float clothingMax = 45f;
+    public const float clothingMax = 55f;
     public const float primaryMax = 25f;
     public const float secondaryMax = 15f;
     public const float tertiaryMax = 5f;
