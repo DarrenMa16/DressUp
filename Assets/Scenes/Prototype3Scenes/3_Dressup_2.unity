@@ -2529,7 +2529,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MakeupApplier
   faceRenderer: {fileID: 1556186305}
   faceIndex: 0
-  eyeRenderer: {fileID: 0}
+  eyeRenderer: {fileID: 2043287392}
   eyeIndex: 0
 --- !u!1 &741448708
 GameObject:
@@ -7046,6 +7046,11 @@ MonoBehaviour:
   damping: 10
   invertDirection: 1
   canTurn: 1
+--- !u!137 &2043287392 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 9166954219805106573, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
+  m_PrefabInstance: {fileID: 2043287388}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2074174495
 GameObject:
   m_ObjectHideFlags: 0
