@@ -1373,7 +1373,7 @@ MonoBehaviour:
   zoomArea: {fileID: 120649323}
   zoomSpeed: 0.5
   lerpSmooth: 8
-  minZoom: 2.5
+  minZoom: 1.5
   maxZoom: 6
   canZoom: 1
   panRangeX: 1
@@ -1984,7 +1984,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 986af54663fd2440e8f1ec0dd609b567, type: 2}
   - {fileID: 11400000, guid: 84b9e08fb45a94bc0947cf43b42f0596, type: 2}
   - {fileID: 11400000, guid: 890fc5bf613bf4e378a9838cf76ef97a, type: 2}
-  - {fileID: 11400000, guid: bfa811d771ead4afd9ea2b546a31f600, type: 2}
   - {fileID: 11400000, guid: b094a7962de00421aabf375b419c7464, type: 2}
   - {fileID: 11400000, guid: 1ab996f7e936c4c8e8c04154d13bb4e8, type: 2}
   - {fileID: 11400000, guid: 3238d0603656941798ac3ef1e9c54940, type: 2}
@@ -2026,8 +2025,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d9626e5f78f5e4176b3e5586aa41165e, type: 2}
   - {fileID: 11400000, guid: 879b7bbd26506490fb42d3939430275c, type: 2}
   - {fileID: 11400000, guid: c0d2f2ef7806448b9aa402e4e25516a4, type: 2}
-  - {fileID: 11400000, guid: 7488f4059080740ec9d7663f89301e1a, type: 2}
-  - {fileID: 11400000, guid: 3f4b80583532848cbafc7f115c83930e, type: 2}
   houseIcons: {fileID: 11400000, guid: 6614f490bb42b4f1a82c13b2964c5ca2, type: 2}
   closetMenu: {fileID: 1286291825}
   slotPrefab: {fileID: 2971113211480997653, guid: e1890c21a044c4acf99baa2d93ed2479, type: 3}
