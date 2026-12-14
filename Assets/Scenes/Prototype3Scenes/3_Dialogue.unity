@@ -733,7 +733,7 @@ MonoBehaviour:
   char_choice: 
   catalogueUnlocker: {fileID: 0}
   typeSource: {fileID: 0}
-  type: {fileID: 0}
+  type: {fileID: 8300000, guid: 930905b220a854fb2b8b1f66a5dc46a0, type: 3}
   maxCallAttempts: 3
   currentCallAttempts: 0
   nextSceneIntro: 1
@@ -1533,8 +1533,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fbc4a0792a51a4a43ac3c1f6d0facd12, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneManager1
-  transitionTime: 1
   transition: {fileID: 491899167}
+  transitionTime: 1
 --- !u!1 &1210984192
 GameObject:
   m_ObjectHideFlags: 0

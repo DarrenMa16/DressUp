@@ -105,6 +105,13 @@ public class DialogueManager : MonoBehaviour
 
         //Declare Vars
         char_choice = (string) story.variablesState["char_choice"];
+
+        //Sound
+        if(typeSource != null && type != null)
+        {
+            typeSource.clip = type;
+            typeSource.loop = true;
+        }
     }
 
     void Update()
