@@ -6453,6 +6453,10 @@ PrefabInstance:
       propertyPath: uiManager
       value: 
       objectReference: {fileID: 933604256}
+    - target: {fileID: 599379483399542301, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
+      propertyPath: inkFileToPlay
+      value: 
+      objectReference: {fileID: 6231892579173505729, guid: 79df5b5bc532cce4fa93a8ca5b4e6950, type: 3}
     - target: {fileID: 793384223085228954, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 2
@@ -6537,6 +6541,10 @@ PrefabInstance:
       propertyPath: uiManager
       value: 
       objectReference: {fileID: 933604256}
+    - target: {fileID: 1385406008770067035, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
+      propertyPath: inkFileToPlay
+      value: 
+      objectReference: {fileID: 6231892579173505729, guid: 5e41100e17ab03d4ca7a3c52c73a7722, type: 3}
     - target: {fileID: 2130812411520459734, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 2
@@ -6585,6 +6593,10 @@ PrefabInstance:
       propertyPath: uiManager
       value: 
       objectReference: {fileID: 933604256}
+    - target: {fileID: 2690028009743640171, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
+      propertyPath: inkFileToPlay
+      value: 
+      objectReference: {fileID: 6231892579173505729, guid: 175316cc06c81514f852223e3f905254, type: 3}
     - target: {fileID: 2885839993011689115, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -6753,6 +6765,10 @@ PrefabInstance:
       propertyPath: uiManager
       value: 
       objectReference: {fileID: 933604256}
+    - target: {fileID: 4401906799875708926, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
+      propertyPath: inkFileToPlay
+      value: 
+      objectReference: {fileID: 6231892579173505729, guid: 3273bb9793268f54fac59e16de129d63, type: 3}
     - target: {fileID: 4829947033328167421, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 2
@@ -6901,6 +6917,10 @@ PrefabInstance:
       propertyPath: uiManager
       value: 
       objectReference: {fileID: 933604256}
+    - target: {fileID: 5612334047410260641, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
+      propertyPath: inkFileToPlay
+      value: 
+      objectReference: {fileID: 6231892579173505729, guid: 88e7bce6fecd6c243bdce883ac39f2af, type: 3}
     - target: {fileID: 6046031439210021078, guid: dc5de6e06336f46c1923bf7168146939, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -8078,7 +8098,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ef26d446097a4ef6a03d13b30a0c6f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
-  inkFile: {fileID: 6231892579173505729, guid: eddb6e0b6301c054cb7aad0eb6d808de, type: 3}
+  inkFile: {fileID: 6231892579173505729, guid: 298db180f37d07e499a914e04f76ce1c, type: 3}
   choicePanel: {fileID: 1483597639}
   choiceButtonPrefab: {fileID: 1901438327551193338, guid: ed14d15bc8bd84e6cbe72065f3eebcca, type: 3}
   dialogueRoot: {fileID: 1266784512}

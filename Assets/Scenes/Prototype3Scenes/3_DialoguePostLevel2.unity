@@ -690,7 +690,7 @@ MonoBehaviour:
   maxCallAttempts: 3
   currentCallAttempts: 0
   nextSceneIntro: 1
-  nextSceneCatalogue: 1
+  nextSceneCatalogue: 0
   catalogueAccessVariables:
   - vespera_catalogue
   - moomoo_catalogue
