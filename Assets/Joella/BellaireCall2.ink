@@ -57,7 +57,7 @@ Then how well does Estelle fit our concept?
 
 === NaturalGlam ===
 
-~ bellarie_catalogue = true
+~ bellaire_catalogue = true
 
 #speaker Blair
 Well, Estelle's face is naturally suited for glam.
