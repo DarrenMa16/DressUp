@@ -8,6 +8,7 @@ public class CharacterZoom : MonoBehaviour
     [SerializeField] private float lerpSmooth = 8f;
     [SerializeField] private float minZoom = 2.5f;
     [SerializeField] private float maxZoom = 6f;
+    [SerializeField] private GameObject scoring;
 
     public bool canZoom = true;
 
@@ -20,6 +21,8 @@ public class CharacterZoom : MonoBehaviour
     private bool isPanning;
     private Vector3 lastMousePos;
 
+    //private bool wasPanelOpen = false;
+
     [SerializeField] private float panRangeX = 1f;
     [SerializeField] private float panRangeY = 1.5f;
 
@@ -29,6 +32,7 @@ public class CharacterZoom : MonoBehaviour
         startPosition = transform.position;
         targetSize = camera.orthographicSize;
         targetPosition = startPosition;
+
     }
 
     public void ResetZoom(){
@@ -40,10 +44,33 @@ public class CharacterZoom : MonoBehaviour
 
     }
 
+    //reset camera
+    public void MoveToPanel()
+    {
+        targetPosition = new Vector3(0, 1, -10);
+        transform.position = targetPosition;
+    }
+
     // Update is called once per frame
     void Update()
     {
-        if(canZoom && zoomArea != null)
+
+        bool panelOpen = false;
+
+        if (scoring.activeSelf)
+        {
+            panelOpen = true;
+            MoveToPanel();
+            
+            camera.orthographicSize = 5f;
+        }
+
+        if (panelOpen)
+        {
+            isPanning = false;
+        }
+
+        if(canZoom && zoomArea != null && !panelOpen)
         {
             
             float scroll = Input.mouseScrollDelta.y;
@@ -79,6 +106,15 @@ public class CharacterZoom : MonoBehaviour
         camera.orthographicSize = Mathf.Lerp(camera.orthographicSize, targetSize, t);
         transform.position = Vector3.Lerp(transform.position, targetPosition, t);
 
+        // if(Mathf.Abs(camera.orthographicSize - targetSize) < 0.1f)
+        // {
+        //     camera.orthographicSize = targetSize;
+        // }
+
+        // if(Vector3.Distance(transform.position, targetPosition) < 0.1f)
+        // {
+        //     transform.position = targetPosition;
+        // }
 
         // panning stuff
 
@@ -94,7 +130,7 @@ public class CharacterZoom : MonoBehaviour
             isPanning = false;
         }
 
-        if(isPanning && Input.GetMouseButton(0) && targetSize < maxZoom)
+        if(!panelOpen && isPanning && Input.GetMouseButton(0) && targetSize < maxZoom)
         {
             Vector3 delta = Input.mousePosition - lastMousePos;
             lastMousePos = Input.mousePosition;

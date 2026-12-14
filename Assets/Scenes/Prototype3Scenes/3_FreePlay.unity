@@ -1375,6 +1375,7 @@ MonoBehaviour:
   lerpSmooth: 8
   minZoom: 1.5
   maxZoom: 6
+  scoring: {fileID: 2136280244}
   canZoom: 1
   panRangeX: 1
   panRangeY: 1.5
@@ -7530,12 +7531,17 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1455561138944526071, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
   m_PrefabInstance: {fileID: 2136280241}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 2136280244}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1bcbbbd67f2c34e71b5af3201ef5e432, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScorePanel
+--- !u!1 &2136280244 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7056161246587891319, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
+  m_PrefabInstance: {fileID: 2136280241}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2139490143
 GameObject:
   m_ObjectHideFlags: 0
