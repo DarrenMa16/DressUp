@@ -27,6 +27,7 @@ MonoBehaviour:
     value: 7
   - stat: 0
     value: 3
-  icon: {fileID: 1031955795, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+  icon: {fileID: 21300000, guid: a3f1f31abc0ff4ce688fc85cb796173f, type: 3}
   itemModel: {fileID: 0}
   makeupFaceMaterial: {fileID: 0}
+  makeupEyeMaterial: {fileID: 0}

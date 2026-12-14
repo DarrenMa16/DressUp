@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0249f2021911c4663aa1d7789e9b0b8c, type: 3}
   m_Name: SHO_BootsLegWarmer
   m_EditorClassIdentifier: Assembly-CSharp::Clothing
-  itemName: Boots
+  itemName: Sheepskin Boots
   itemDescription: Warm, cute, and a nice little detail that shows you know how to brave the cold fashionably.
   clothingType: 3
   feetType: 2
@@ -29,6 +29,7 @@ MonoBehaviour:
     value: 8
   - stat: 4
     value: 1
-  icon: {fileID: 1031955795, guid: c935ecde2d815479e801ca12fc631495, type: 3}
+  icon: {fileID: 21300000, guid: 6460b07678e564e57b47bdd7bf6bbe4d, type: 3}
   itemModel: {fileID: 0}
   makeupFaceMaterial: {fileID: 0}
+  makeupEyeMaterial: {fileID: 0}

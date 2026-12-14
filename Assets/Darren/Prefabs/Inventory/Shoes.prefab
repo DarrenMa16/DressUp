@@ -63,7 +63,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.61960787, g: 0.67058825, b: 0.59607846, a: 1}
+  m_Color: {r: 0.7882353, g: 0.72156864, b: 0.61960787, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -137,7 +137,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TabButton
   clothingType: 3
-  selectedIndicator: {fileID: 0}
+  darkenMultiplier: 0.5
 --- !u!114 &8738366819811822104
 MonoBehaviour:
   m_ObjectHideFlags: 0
