@@ -1776,7 +1776,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
   snd_DressupMusic: {fileID: 8300000, guid: 147f34e670ef44a02997c4ac3e5f162c, type: 3}
-  musicVolume: 0.2
+  musicVolume: 0.25
   snd_ButtonPress: {fileID: 0}
   buttonVolume: 0.4
   snd_EquipItem: {fileID: 0}

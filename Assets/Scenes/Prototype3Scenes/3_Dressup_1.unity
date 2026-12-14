@@ -581,8 +581,8 @@ Transform:
   m_GameObject: {fileID: 120649322}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.2, y: 1.00043, z: 90.06433}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -0.26, y: 1.00043, z: 90.06433}
+  m_LocalScale: {x: 1.491, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -3110,7 +3110,7 @@ MonoBehaviour:
   moneyDisplay: {fileID: 1988356747}
   shopManager: {fileID: 537809245}
   themes:
-  - {fileID: 11400000, guid: 38e7ef390a4234be7a10401872e4b400, type: 2}
+  - {fileID: 11400000, guid: eb3a275097793416da09d2778451b319, type: 2}
   tierData: {fileID: 11400000, guid: 34f58603ba7e445a4ad4864771110457, type: 2}
 --- !u!1 &918398540
 GameObject:
