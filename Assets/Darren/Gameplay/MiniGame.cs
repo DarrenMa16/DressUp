@@ -29,7 +29,7 @@ public class MiniGame : MonoBehaviour
         closetManager.RefreshUI();
         closetManager.ResetScroll();
 
-        PlayerWallet.SetRandomBudget(15000f, 30000f);
+        PlayerWallet.SetRandomBudget(15000f, 40000f);
     }
 
     public void StartRound()
