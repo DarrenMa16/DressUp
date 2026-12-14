@@ -172,9 +172,41 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -1.696
       objectReference: {fileID: 0}
+    - target: {fileID: -4396642182433536433, guid: b43877131f28040bf93ee7dfbfe60658, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e95323bdf947b4d70945a26ef30c6281, type: 2}
+    - target: {fileID: -2641288237696090860, guid: b43877131f28040bf93ee7dfbfe60658, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 33ca1ab6becdb4d73b2f58427a65cae0, type: 2}
     - target: {fileID: 919132149155446097, guid: b43877131f28040bf93ee7dfbfe60658, type: 3}
       propertyPath: m_Name
       value: elizaBodyBase 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1630794972795428178, guid: b43877131f28040bf93ee7dfbfe60658, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2f18aebfac1074cddbce130b9f57cd36, type: 2}
+    - target: {fileID: 7876023681238672744, guid: b43877131f28040bf93ee7dfbfe60658, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876023681238672744, guid: b43877131f28040bf93ee7dfbfe60658, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876023681238672744, guid: b43877131f28040bf93ee7dfbfe60658, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876023681238672744, guid: b43877131f28040bf93ee7dfbfe60658, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7876023681238672744, guid: b43877131f28040bf93ee7dfbfe60658, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

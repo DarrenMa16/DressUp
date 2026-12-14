@@ -2176,6 +2176,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 3cd74c2a0d64a4338bfcc80703109e75, type: 2}
   - {fileID: 11400000, guid: 0c7c02248d06f4bc48d7785ee19c51f8, type: 2}
   - {fileID: 11400000, guid: 8e3bb111933de40e5af43f81294c352c, type: 2}
+  - {fileID: 11400000, guid: e8228e3d6719644f788bf778b6b9e20c, type: 2}
   - {fileID: 11400000, guid: b400c967f4a38474f9d9c5ea5e179608, type: 2}
   - {fileID: 11400000, guid: 0561006a2bba143a39cd55cbd1e983eb, type: 2}
   - {fileID: 11400000, guid: 2f0809c05ccac408fa81454cef939ff9, type: 2}
@@ -2201,6 +2202,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: cc893fcd7263c49bda6d991e09a25946, type: 2}
   - {fileID: 11400000, guid: 365dd24b5860d48e6879a0ee49c6276a, type: 2}
   - {fileID: 11400000, guid: e7e8dee5485fd44808ac2d9fd13c673f, type: 2}
+  - {fileID: 11400000, guid: e2e1b25d7f14e4ff0a202b7868d054f1, type: 2}
   - {fileID: 11400000, guid: 105ff7589cdc64423be55eb8ad5ccf50, type: 2}
   - {fileID: 11400000, guid: 25d25270966114763b18b9b1bf061994, type: 2}
   - {fileID: 11400000, guid: 1ecf2f061a885412ea5a3dc431474eb5, type: 2}
@@ -2228,6 +2230,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d9626e5f78f5e4176b3e5586aa41165e, type: 2}
   - {fileID: 11400000, guid: 879b7bbd26506490fb42d3939430275c, type: 2}
   - {fileID: 11400000, guid: c0d2f2ef7806448b9aa402e4e25516a4, type: 2}
+  - {fileID: 11400000, guid: 7488f4059080740ec9d7663f89301e1a, type: 2}
+  - {fileID: 11400000, guid: 3f4b80583532848cbafc7f115c83930e, type: 2}
   houseIcons: {fileID: 11400000, guid: 6614f490bb42b4f1a82c13b2964c5ca2, type: 2}
   closetMenu: {fileID: 1286291825}
   slotPrefab: {fileID: 2971113211480997653, guid: e1890c21a044c4acf99baa2d93ed2479, type: 3}
@@ -7478,41 +7482,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1043359811}
     - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 895514704}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
-      value: 
-      objectReference: {fileID: 2136280243}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: EndRound
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: ClosePanel
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: NarrativeGame, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: ScorePanel, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
-    - target: {fileID: 4334109781942990729, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
     - target: {fileID: 7056161246587891319, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_Name
       value: ScorePanel
@@ -7607,17 +7579,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 7980400915818727106, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
   m_PrefabInstance: {fileID: 2136280241}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2136280243 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1455561138944526071, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
-  m_PrefabInstance: {fileID: 2136280241}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1bcbbbd67f2c34e71b5af3201ef5e432, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ScorePanel
 --- !u!1 &2139490143
 GameObject:
   m_ObjectHideFlags: 0
