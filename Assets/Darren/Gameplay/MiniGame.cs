@@ -152,6 +152,11 @@ public class MiniGame : MonoBehaviour
         PlayerWallet.SetRandomBudget(10000f, 30000f);
     }
 
+    public void BackToMenu()
+    {
+        SceneManager.LoadScene("3_TitleScreen");
+    }
+
     private void PickRandomTheme()
     {
         ThemeData newTheme;
