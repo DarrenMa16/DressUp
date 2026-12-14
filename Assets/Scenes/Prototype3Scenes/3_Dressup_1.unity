@@ -534,6 +534,59 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 91131421}
   m_CullTransparentMesh: 1
+--- !u!1 &120649322
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 120649324}
+  - component: {fileID: 120649323}
+  m_Layer: 0
+  m_Name: zoomArea
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!65 &120649323
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 120649322}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.7084146, y: 8.176037, z: 1}
+  m_Center: {x: 0.03103733, y: -0.63713765, z: 0}
+--- !u!4 &120649324
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 120649322}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.2, y: 1.00043, z: 90.06433}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &164145574
 GameObject:
   m_ObjectHideFlags: 0
@@ -1178,6 +1231,7 @@ GameObject:
   - component: {fileID: 251358086}
   - component: {fileID: 251358085}
   - component: {fileID: 251358084}
+  - component: {fileID: 251358088}
   - component: {fileID: 251358087}
   m_Layer: 0
   m_Name: Main Camera
@@ -1304,6 +1358,26 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &251358088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251358083}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68ca321d712358a45b3af09821f9fc12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterZoom
+  zoomArea: {fileID: 120649323}
+  zoomSpeed: 0.5
+  lerpSmooth: 8
+  minZoom: 2.5
+  maxZoom: 6
+  canZoom: 1
+  panRangeX: 1
+  panRangeY: 1.5
 --- !u!1 &265354548
 GameObject:
   m_ObjectHideFlags: 0
@@ -3036,7 +3110,7 @@ MonoBehaviour:
   moneyDisplay: {fileID: 1988356747}
   shopManager: {fileID: 537809245}
   themes:
-  - {fileID: 11400000, guid: c0727e5f0f8fd43e6a5171e449932738, type: 2}
+  - {fileID: 11400000, guid: 38e7ef390a4234be7a10401872e4b400, type: 2}
   tierData: {fileID: 11400000, guid: 34f58603ba7e445a4ad4864771110457, type: 2}
 --- !u!1 &918398540
 GameObject:
@@ -4622,6 +4696,18 @@ MonoBehaviour:
       - m_Target: {fileID: 1988356747}
         m_TargetAssemblyTypeName: MoneyDisplay, Assembly-CSharp
         m_MethodName: InsufficientFund_ClosePopup
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1988356747}
+        m_TargetAssemblyTypeName: MoneyDisplay, Assembly-CSharp
+        m_MethodName: ShoppingCart_Show
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -6856,7 +6942,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 90
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: m_LocalRotation.w
@@ -7492,3 +7578,4 @@ SceneRoots:
   - {fileID: 2074174496}
   - {fileID: 1996246882}
   - {fileID: 1853819862}
+  - {fileID: 120649324}
