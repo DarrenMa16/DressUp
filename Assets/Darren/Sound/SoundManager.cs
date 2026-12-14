@@ -36,14 +36,7 @@ public class SoundManager : MonoBehaviour
 
     void Awake()
     {
-        //Only one SoundManager in the scene
-        if(Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            //return;
-        }
         Instance = this;
-        DontDestroyOnLoad(gameObject);
 
         //Ref AudioSource
         musicSource = GetComponent<AudioSource>();
