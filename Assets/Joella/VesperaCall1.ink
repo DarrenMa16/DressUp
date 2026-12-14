@@ -97,7 +97,7 @@ Why do you specifically want to partner with Vespera?
 
 + [I was inspired by your brand's story] ->BrandStory
 + [I want a more glamourous look] ->GlamourousLook
-+ [I wanted something more dark and romantic] ->RomanticGoth
++ [I wanted something more sexy and romantic] ->RomanticGoth
 
 === BrandStory ===
 #speaker Blair
@@ -142,10 +142,10 @@ I can only hope Eliza is right.
 
 === RomanticGoth ===
 #speaker Blair
-I believe Estelle would look great in a more dark and romantic look.
+I believe Estelle would look great in a more sexy and romantic look.
 
 #speaker Blair
-Which you are best at.
+Which you are pretty good at.
 
 #speaker Narrator
 Dorian gives me a long sigh.
