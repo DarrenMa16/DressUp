@@ -31,20 +31,14 @@ public class ShopManager : MonoBehaviour
     }
 
     // Connect this to the shopping cart button
-    public bool ConfirmBuyOutfit()
+    public bool CanAffordOutfit()
     {
-        float total = GetTotalEquippedPrice();
+        return GetTotalEquippedPrice() <= PlayerWallet.Budget;
+    }
 
-        if (!PlayerWallet.TrySpend(total))
-        {
-            OnPurchaseFailed?.Invoke();
-            moneyDisplay.InsufficientFund_ShowPopup();
-            return false;
-        }
-        else
-        {
-            moneyDisplay.cartObject.SetActive(false);
-            return true;
-        }
+    public void PayForOutfit()
+    {
+        PlayerWallet.TrySpend(GetTotalEquippedPrice());
+        moneyDisplay.cartObject.SetActive(false);
     }
 }

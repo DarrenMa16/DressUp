@@ -1,5 +1,5 @@
 
-VAR bellarie_catalogue = false
+VAR bellaire_catalogue = false
 
 ->Start
 

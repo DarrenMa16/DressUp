@@ -55,7 +55,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7874407726311166219}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -95,6 +95,11 @@ MonoBehaviour:
   defaultPortrait: {fileID: 567599012758189377, guid: df2f9a855e84c4ee89df926508efe380, type: 3}
   spriteRenderer: {fileID: 530242647610112986}
   expressionList: []
+  animator: {fileID: 0}
+  crossFadeTime: 0.2
+  face: {fileID: 0}
+  blendShapeExpressions: []
+  cameraTarget: {fileID: 0}
   canvasGroup: {fileID: 133513565380892210}
 --- !u!212 &530242647610112986
 SpriteRenderer:

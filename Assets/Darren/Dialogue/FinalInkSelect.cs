@@ -29,10 +29,12 @@ public class FinalInkSelect : MonoBehaviour
         
         if(total >= goodEndingMinScore)
         {
+            PlayerWallet.ResetBudget();
             return goodEndingInk;
         }
         else
         {
+            PlayerWallet.ResetBudget();
             return badEndingInk;
         }
     }

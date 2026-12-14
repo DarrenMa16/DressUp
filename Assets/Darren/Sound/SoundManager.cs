@@ -22,12 +22,12 @@ public class SoundManager : MonoBehaviour
     [Range(0f, 1f)]
     [SerializeField] private float goodScoreVolume = 0.4f;
     [SerializeField] private AudioClip snd_BadScore;
-    [Range(0f, 1f)]
+    [Range(0f, 5f)]
     [SerializeField] private float badScoreVolume = 0.4f;
 
     [Header("Music Settings")]
-    [SerializeField] private float normalVolume = 0.7f;
-    [SerializeField] private float loweredVolume = 0.1f;
+    [SerializeField] private float normalVolume = 0.15f;
+    [SerializeField] private float loweredVolume = 0.05f;
     [SerializeField] private float fadeDuration = 0.3f;
 
     private Coroutine volumeCoroutine;
@@ -36,14 +36,7 @@ public class SoundManager : MonoBehaviour
 
     void Awake()
     {
-        //Only one SoundManager in the scene
-        if(Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            //return;
-        }
         Instance = this;
-        DontDestroyOnLoad(gameObject);
 
         //Ref AudioSource
         musicSource = GetComponent<AudioSource>();

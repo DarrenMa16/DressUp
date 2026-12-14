@@ -1285,10 +1285,26 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -1774652349871034473, guid: 1dec761f41435485b82ade8bc1113363, type: 3}
+    - target: {fileID: 7316787201290264028, guid: 34098b09fbb464b5b81a95409415d0bf, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8603494924766431543, guid: 34098b09fbb464b5b81a95409415d0bf, type: 3}
+      propertyPath: portrait
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8603494924766431543, guid: 34098b09fbb464b5b81a95409415d0bf, type: 3}
+      propertyPath: canvasGroup
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8603494924766431543, guid: 34098b09fbb464b5b81a95409415d0bf, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 8603494924766431543, guid: 34098b09fbb464b5b81a95409415d0bf, type: 3}
       propertyPath: defaultPortrait
       value: 
-      objectReference: {fileID: -1774652349871034473, guid: 1dec761f41435485b82ade8bc1113363, type: 3}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

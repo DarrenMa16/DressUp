@@ -18,5 +18,7 @@ public class GameBootstrap : MonoBehaviour
         initialized = true;
 
         PlayerWallet.Set(startingBudget);
+
+        PlayerWallet.SetStartingBudget(startingBudget);
     }
 }

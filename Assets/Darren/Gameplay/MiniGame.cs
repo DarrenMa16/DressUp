@@ -28,6 +28,8 @@ public class MiniGame : MonoBehaviour
         CatalogueUnlocker.UnlockAllHouses();
         closetManager.RefreshUI();
         closetManager.ResetScroll();
+
+        PlayerWallet.SetRandomBudget(10000f, 30000f);
     }
 
     public void StartRound()
@@ -41,11 +43,24 @@ public class MiniGame : MonoBehaviour
 
     public void ConfirmOutfit()
     {
-        //Before anything is done -> CHECK PRICE
-        if(shopManager.ConfirmBuyOutfit() == false) {
-           Debug.Log("MiniGame.ConfirmOutfit was called");
+        //Make a list and fill it with all the currently equipped items
+        List<Clothing> outfit = ClosetManager.Instance.GetEquippedItems();
+        
+        //Nothing worn -> don't score it
+        if(outfit.Count == 0) {
+            Debug.Log("Wear something before confirming!");
+            moneyDisplay.WearClothes_ShowPopup();
             return;
         }
+
+        //Check Price
+        if (!shopManager.CanAffordOutfit())
+        {
+            moneyDisplay.InsufficientFund_ShowPopup();
+            return;
+        }
+
+        shopManager.PayForOutfit();
 
         //Ensure there is a theme
         if (CurrentTheme == null)
@@ -59,16 +74,6 @@ public class MiniGame : MonoBehaviour
         if(CurrentTheme.StatEntries.Count < 3)
         {
             Debug.LogWarning("Theme needs 3 stats to proceed");
-            return;
-        }
-
-        //Make a list and fill it with all the currently equipped items
-        List<Clothing> outfit = ClosetManager.Instance.GetEquippedItems();
-        
-        //Nothing worn -> don't score it
-        if(outfit.Count == 0) {
-            Debug.Log("Wear something before confirming!");
-            moneyDisplay.WearClothes_ShowPopup();
             return;
         }
 
@@ -142,6 +147,14 @@ public class MiniGame : MonoBehaviour
 
         //Last Step - Start Next Round
         //StartRound();
+
+        //Reset Budget
+        PlayerWallet.SetRandomBudget(10000f, 30000f);
+    }
+
+    public void BackToMenu()
+    {
+        SceneManager.LoadScene("3_TitleScreen");
     }
 
     private void PickRandomTheme()
