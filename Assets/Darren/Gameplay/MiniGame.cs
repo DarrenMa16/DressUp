@@ -28,6 +28,8 @@ public class MiniGame : MonoBehaviour
         CatalogueUnlocker.UnlockAllHouses();
         closetManager.RefreshUI();
         closetManager.ResetScroll();
+
+        PlayerWallet.SetRandomBudget(5000f, 30000f);
     }
 
     public void StartRound()
@@ -145,6 +147,9 @@ public class MiniGame : MonoBehaviour
 
         //Last Step - Start Next Round
         //StartRound();
+
+        //Reset Budget
+        PlayerWallet.SetRandomBudget(5000f, 30000f);
     }
 
     private void PickRandomTheme()

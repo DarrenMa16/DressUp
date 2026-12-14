@@ -53,6 +53,7 @@ public class NarrativeGame : MonoBehaviour
             return;
         }
 
+        //Check Price
         if (!shopManager.CanAffordOutfit())
         {
             moneyDisplay.InsufficientFund_ShowPopup();
