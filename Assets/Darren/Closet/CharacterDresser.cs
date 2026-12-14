@@ -19,8 +19,8 @@ public class CharacterDresser : MonoBehaviour
         }
 
         //Turn on default foot model
-        heelsModel.SetActive(false);
-        flatsModel.SetActive(true);
+        heelsModel.SetActive(true);
+        flatsModel.SetActive(false);
 
         //Turn on bra & panties
         bra.SetActive(true);
