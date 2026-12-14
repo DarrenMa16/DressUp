@@ -1,18 +1,19 @@
-using System;
+
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-
 public class SceneManagerScript : MonoBehaviour
 {
+    public static SceneManagerScript Instance { get; private set; }
 
-
-     public static SceneManagerScript Instance { get; private set; }
-
+    [Header("Scene Transition")]
+    public Animator transition;
+    public float transitionTime = 1f;
 
     void Awake()
     {
-        if(Instance != null)
+        if (Instance != null)
         {
             Destroy(gameObject);
             return;
@@ -25,25 +26,45 @@ public class SceneManagerScript : MonoBehaviour
     public void LoadNextScene()
     {
         int nextIndex = SceneManager.GetActiveScene().buildIndex + 1;
-       
-        SceneManager.LoadScene(nextIndex);
+        StartCoroutine(PlayTransition(nextIndex));
     }
 
     public void LoadFreeplayScene()
     {
-
-        SceneManager.LoadScene("3_FreePlay");
+        StartCoroutine(PlayTransition("3_FreePlay"));
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    IEnumerator PlayTransition(int sceneIndex)
     {
+       
+        transition.SetTrigger("Start");
+
+        yield return new WaitForSeconds(transitionTime);
+
         
+        SceneManager.LoadScene(sceneIndex);
+
+        
+        yield return null;
+
+        
+        transition.SetTrigger("End");
     }
 
-    // Update is called once per frame
-    void Update()
+    IEnumerator PlayTransition(string sceneName)
     {
         
+        transition.SetTrigger("Start");
+
+        yield return new WaitForSeconds(transitionTime);
+
+       
+        SceneManager.LoadScene(sceneName);
+
+       
+        yield return null;
+
+        
+        transition.SetTrigger("End");
     }
 }
