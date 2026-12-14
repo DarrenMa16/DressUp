@@ -140,7 +140,7 @@ I can only hope Eliza is right.
 
 ->END
 
-=== GlamourousLook ===
+=== RomanticGoth ===
 #speaker Blair
 I believe Estelle would look great in a more dark and romantic look.
 
@@ -161,7 +161,7 @@ Then the call abruptly ends before I can object.
 
 ->END
 
-=== RomanticGoth ===
+=== GlamourousLook ===
 #speaker Blair
 I wanted to give Estelle a more glamourous look.
 
