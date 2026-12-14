@@ -23,7 +23,7 @@ public class CharacterTurner : MonoBehaviour
     {
         if (canTurn)
         {
-            if (Input.GetMouseButtonDown(0))
+            if (Input.GetMouseButtonDown(1))
             {
                 // Prevents spinning when clicking on UI elements
                 if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
@@ -33,7 +33,7 @@ public class CharacterTurner : MonoBehaviour
                 lastMouseX = Input.mousePosition.x;
             }
 
-            if (Input.GetMouseButton(0) && isDragging)
+            if (Input.GetMouseButton(1) && isDragging)
             {
                 // Calculate how many pixels the mouse moved since the last frame
                 float deltaX = Input.mousePosition.x - lastMouseX;
@@ -44,7 +44,7 @@ public class CharacterTurner : MonoBehaviour
                 targetYAngle += deltaX * rotationSpeed * direction;
             }
 
-            if (Input.GetMouseButtonUp(0))
+            if (Input.GetMouseButtonUp(1))
             {
                 isDragging = false;
             }
