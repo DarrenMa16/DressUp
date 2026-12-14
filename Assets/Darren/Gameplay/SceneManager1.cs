@@ -79,7 +79,7 @@ public class SceneManager1 : MonoBehaviour
 
     public void LoadNextScene()
     {
-        if (SceneManager.GetActiveScene().name == "3_DialoguePostLevel2")
+        if (SceneManager.GetActiveScene().name == "3_DialogueEnd")
         {
             StartCoroutine(PlayTransition("3_TitleScreen"));
             return;
