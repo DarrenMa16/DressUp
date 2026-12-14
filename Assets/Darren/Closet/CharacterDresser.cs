@@ -22,6 +22,10 @@ public class CharacterDresser : MonoBehaviour
         heelsModel.SetActive(false);
         flatsModel.SetActive(true);
 
+        //Turn on bra & panties
+        bra.SetActive(true);
+        panties.SetActive(true);
+
         //Listen for equip / unequip events from the ClosetManager
         ClosetManager.Instance.OnItemEquipped += Show;
         ClosetManager.Instance.OnItemUnequipped += Hide;
