@@ -147,6 +147,11 @@ public class MiniGame : MonoBehaviour
         //StartRound();
     }
 
+    public void BackToMenu()
+    {
+        SceneManager.LoadScene("3_TitleScreen");
+    }
+
     private void PickRandomTheme()
     {
         ThemeData newTheme;

@@ -17950,6 +17950,7 @@ MonoBehaviour:
   rotationSpeed: 0.4
   damping: 10
   invertDirection: 1
+  canTurn: 1
 --- !u!1 &1465131745
 GameObject:
   m_ObjectHideFlags: 0
@@ -18764,6 +18765,7 @@ MonoBehaviour:
   miniGame: {fileID: 1619733262}
   narrativeGame: {fileID: 0}
   moneyDisplay: {fileID: 1988356747}
+  characterTurner: {fileID: 0}
   dressupContainer: {fileID: 0}
   model: {fileID: 2043287390}
   scoreText: {fileID: 129813031}
@@ -25061,6 +25063,7 @@ MonoBehaviour:
   rotationSpeed: 0.4
   damping: 10
   invertDirection: 1
+  canTurn: 1
 --- !u!1 &2044275316
 GameObject:
   m_ObjectHideFlags: 0
