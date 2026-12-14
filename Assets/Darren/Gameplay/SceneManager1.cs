@@ -1,16 +1,17 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class SceneManager1 : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public float transitionTime = 1f;
+    public Animator transition;
 
     public static SceneManager1 Instance { get; private set; }
 
-
     void Awake()
     {
-        if(Instance != null)
+        if (Instance != null)
         {
             Destroy(gameObject);
             return;
@@ -22,8 +23,7 @@ public class SceneManager1 : MonoBehaviour
 
     public void LoadNextScene()
     {
-
-        if(SceneManager.GetActiveScene().name == "3_DialoguePostLevel2")
+        if (SceneManager.GetActiveScene().name == "3_DialoguePostLevel2")
         {
             SceneManager.LoadScene("3_TitleScreen");
             return;
@@ -40,19 +40,14 @@ public class SceneManager1 : MonoBehaviour
 
     public void NarrativeMode()
     {
-        //Change this to narrative level 1
         SceneManager.LoadScene("3_Dressup_1");
     }
 
-
     void Start()
     {
-        
     }
 
-    // Update is called once per frame
     void Update()
     {
-        
     }
 }
