@@ -6163,7 +6163,7 @@ MonoBehaviour:
   goodScoreVolume: 0.7
   snd_BadScore: {fileID: 8300000, guid: 1b04a9f377d7645b287fe5f787d57544, type: 3}
   badScoreVolume: 0.7
-  normalVolume: 1
+  normalVolume: 0.15
   loweredVolume: 0.25
   fadeDuration: 0.3
 --- !u!82 &1853819861
@@ -6980,7 +6980,7 @@ PrefabInstance:
     - target: {fileID: -4396642182433536433, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 6a4ed6b1d613d471c8754180fc2fa64f, type: 2}
+      objectReference: {fileID: 2100000, guid: a90c696d9ce1f428d8d15b0e563a0256, type: 2}
     - target: {fileID: -4396642182433536433, guid: b96af4f1cb7f1430db138f0f5acd7760, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
