@@ -13,6 +13,11 @@ public class MiniGame : MonoBehaviour
     [SerializeField] private List<ThemeData> themes = new List<ThemeData>();
     [SerializeField] private ScoreTierData tierData;
 
+    [Header("Free Dress or No Budget")]
+    public bool noBudget = false;
+    public float minBudget = 15000f;
+    public float maxBudget = 50000f;
+
     // progress saving
    
     //C# Events
@@ -29,7 +34,14 @@ public class MiniGame : MonoBehaviour
         closetManager.RefreshUI();
         closetManager.ResetScroll();
 
-        PlayerWallet.SetRandomBudget(15000f, 40000f);
+        if (noBudget)
+        {
+            PlayerWallet.Set(maxBudget);
+        }
+        else
+        {
+            PlayerWallet.SetRandomBudget(minBudget, maxBudget);
+        }
     }
 
     public void StartRound()
@@ -149,7 +161,14 @@ public class MiniGame : MonoBehaviour
         //StartRound();
 
         //Reset Budget
-        PlayerWallet.SetRandomBudget(10000f, 30000f);
+        if (noBudget)
+        {
+            PlayerWallet.Set(maxBudget);
+        }
+        else
+        {
+            PlayerWallet.SetRandomBudget(minBudget, maxBudget);
+        }
 
         //Reset Closet Manager's UI (Refresh)
         closetManager.RefreshUI();

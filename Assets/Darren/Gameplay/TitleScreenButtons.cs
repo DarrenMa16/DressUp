@@ -20,6 +20,11 @@ public class TitleScreenButtons : MonoBehaviour
         SceneManager.LoadScene("3_FreePlay");
     }
 
+    public void OnNoBudgetPlayPressed()
+    {
+        SceneManager.LoadScene("3_FreeDress_NoBudget");
+    }
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

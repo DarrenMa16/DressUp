@@ -628,6 +628,7 @@ GameObject:
   - component: {fileID: 21496573315617102}
   - component: {fileID: 2870480757887082044}
   - component: {fileID: 7643893478106036917}
+  - component: {fileID: 1823652521525669246}
   m_Layer: 5
   m_Name: Vespera
   m_TagString: Untagged
@@ -762,6 +763,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.08
   lerpSpeed: 10
+--- !u!114 &1823652521525669246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887057739731081544}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 0.5}
+  m_EffectDistance: {x: 1, y: -1}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1060121640895797002
 GameObject:
   m_ObjectHideFlags: 0
@@ -850,6 +866,7 @@ GameObject:
   - component: {fileID: 7452689209698684750}
   - component: {fileID: 8733103752021273660}
   - component: {fileID: 4577589904141234772}
+  - component: {fileID: 4479424148173075873}
   m_Layer: 5
   m_Name: MooMoo
   m_TagString: Untagged
@@ -984,6 +1001,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.08
   lerpSpeed: 10
+--- !u!114 &4479424148173075873
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1143543844377142516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 0.5}
+  m_EffectDistance: {x: 1, y: -1}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1187052404517624908
 GameObject:
   m_ObjectHideFlags: 0
@@ -1748,6 +1780,7 @@ GameObject:
   - component: {fileID: 161871748095203647}
   - component: {fileID: 7330424102151309365}
   - component: {fileID: 8916083279960486662}
+  - component: {fileID: 6611140044358451288}
   m_Layer: 5
   m_Name: Splain
   m_TagString: Untagged
@@ -1882,6 +1915,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.08
   lerpSpeed: 10
+--- !u!114 &6611140044358451288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1631098840853112763}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 0.5}
+  m_EffectDistance: {x: 1, y: -1}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1680999094236282141
 GameObject:
   m_ObjectHideFlags: 0
@@ -3001,6 +3049,7 @@ GameObject:
   - component: {fileID: 120960192223593533}
   - component: {fileID: 5371721446322841214}
   - component: {fileID: 8183524135787155561}
+  - component: {fileID: 4818642772317143907}
   m_Layer: 5
   m_Name: Bellaire
   m_TagString: Untagged
@@ -3135,6 +3184,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.08
   lerpSpeed: 10
+--- !u!114 &4818642772317143907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3173256207007639597}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 0.5}
+  m_EffectDistance: {x: 1, y: -1}
+  m_UseGraphicAlpha: 1
 --- !u!1 &3199393590180477806
 GameObject:
   m_ObjectHideFlags: 0
@@ -7503,6 +7567,7 @@ GameObject:
   - component: {fileID: 9162208165166391843}
   - component: {fileID: 2349620190955433041}
   - component: {fileID: 5181712227226267928}
+  - component: {fileID: 4256641325622620385}
   m_Layer: 5
   m_Name: "S\xE9duisant"
   m_TagString: Untagged
@@ -7637,6 +7702,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OnHover
   hoverScale: 1.08
   lerpSpeed: 10
+--- !u!114 &4256641325622620385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8249092935884165721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 0.5}
+  m_EffectDistance: {x: 1, y: -1}
+  m_UseGraphicAlpha: 1
 --- !u!1 &8385435078915257492
 GameObject:
   m_ObjectHideFlags: 0

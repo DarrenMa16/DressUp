@@ -50,5 +50,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Prototype3Scenes/3_FreePlay.unity
     guid: 9f318b7fd1478431eb29fadc83885440
+  - enabled: 1
+    path: Assets/Scenes/Prototype3Scenes/3_FreeDress_NoBudget.unity
+    guid: fac31fce3fbe64c4eaf2b9c9ae903d6c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -31,6 +31,20 @@ public class CatalogueUIManager : MonoBehaviour
     [SerializeField] private GameObject vesperaPage;
     [SerializeField] private GameObject splainPage;
     [SerializeField] private GameObject moomooPage;
+    
+    [Header("Outline Settings")]
+    [SerializeField] private Vector2 outlineThickness = new Vector2(7f, -7f);
+    private readonly string[] outlineHexColours =
+    {
+        "#4E9A78",   // Seduisant
+        "#5A6DB5",   // Bellaire
+        "#9B63BA",   // Vespera
+        "#4F9AA0",   // Splain
+        "#C0607C"    // MooMoo
+    };
+    
+    private Button[] tabButtons;
+    private Outline[] tabOutlines;
 
     void Start()
     {
@@ -59,6 +73,32 @@ public class CatalogueUIManager : MonoBehaviour
             catalogueButtonComponent = catalogueButton.GetComponent<Button>();
             catalogueHover = catalogueButton.GetComponent<OnHover>();
         }
+
+        //Tab Buttons OUtline
+        Button[] tabButtons = { seidusant, bellaire, vespera, splain, moomoo };
+        tabOutlines = new Outline[tabButtons.Length];
+
+        for(int i = 0; i < tabButtons.Length; i++)
+        {
+            if(tabButtons[i] == null) continue;
+
+            // Reuse an Outline if the button has one, otherwise add it
+            Outline outline = tabButtons[i].GetComponent<Outline>();
+            if (outline == null)
+                outline = tabButtons[i].gameObject.AddComponent<Outline>();
+
+            //Tab Colours
+            Color colour = Color.black;   // fallback if the hex is invalid
+            ColorUtility.TryParseHtmlString(outlineHexColours[i], out colour);
+
+            outline.effectColor = colour;
+            outline.effectDistance = outlineThickness;
+            outline.enabled = false;
+
+            tabOutlines[i] = outline;
+        }
+
+        SetActiveTab(0);
     }
 
     void Update()
@@ -109,26 +149,45 @@ public class CatalogueUIManager : MonoBehaviour
     {
         AllCataloguePagesOff();
         seidusantPage.SetActive(true);
+        SetActiveTab(0);
     }
     public void SwitchToBellairePage()
     {
         AllCataloguePagesOff();
         bellairePage.SetActive(true);
+        SetActiveTab(1);
     }
     public void SwitchToVesperaPage()
     {
         AllCataloguePagesOff();
         vesperaPage.SetActive(true);
+        SetActiveTab(2);
     }
     public void SwitchToSplainPage()
     {
         AllCataloguePagesOff();
         splainPage.SetActive(true);
+        SetActiveTab(3);
     }
     public void SwitchToMooMooPage()
     {
         AllCataloguePagesOff();
         moomooPage.SetActive(true);
+        SetActiveTab(4);
+    }
+
+    //Helper
+    private void SetActiveTab(int index)
+    {
+        if(tabOutlines == null) return;
+
+        for(int i = 0; i < tabOutlines.Length; i++)
+        {
+            if(tabOutlines[i] != null)
+            {
+                tabOutlines[i].enabled = (i == index);
+            }
+        }
     }
 
     //Open & Close Panel Helper

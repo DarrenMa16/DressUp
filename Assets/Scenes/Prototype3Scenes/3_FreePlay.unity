@@ -1762,6 +1762,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: dfcf4ee5e312645069cb7e820e9ab37f, type: 2}
   - {fileID: 11400000, guid: fff873ac8836f4ad2802a0d57ed5c463, type: 2}
   tierData: {fileID: 11400000, guid: 34f58603ba7e445a4ad4864771110457, type: 2}
+  noBudget: 0
+  minBudget: 15000
+  maxBudget: 50000
 --- !u!1 &1547304697
 GameObject:
   m_ObjectHideFlags: 0
@@ -2602,6 +2605,10 @@ PrefabInstance:
     - target: {fileID: 593883564775194136, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1042202963304644713, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1455561138944526071, guid: 7656cef3531ab4bd9bb37f0499cca1a7, type: 3}
       propertyPath: model
