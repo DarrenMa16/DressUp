@@ -290,7 +290,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7017433535154938292, guid: 5c930bfa4e62e41449a1030c35df954a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1224
+      value: 1185
       objectReference: {fileID: 0}
     - target: {fileID: 7017433535154938292, guid: 5c930bfa4e62e41449a1030c35df954a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1622,8 +1622,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fbc4a0792a51a4a43ac3c1f6d0facd12, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneManager1
-  transitionTime: 1
   transition: {fileID: 2084893296}
+  transitionTime: 1
 --- !u!1 &1210984192
 GameObject:
   m_ObjectHideFlags: 0
