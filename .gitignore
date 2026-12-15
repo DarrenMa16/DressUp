@@ -112,3 +112,30 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+Assets/Resources/PerformanceTestRunSettings.json.meta
+Assets/Resources/PerformanceTestRunSettings.json
+Assets/Resources/PerformanceTestRunInfo.json.meta
+Assets/Resources/PerformanceTestRunInfo.json
+Assets/Paige/Fonts/ZanyBold-Regular SDF.asset
+Assets/Fonts/UnifrakturMaguntia-Regular SDF.asset
+Assets/Fonts/OPTIRadiant-Bold SDF.asset
+Assets/Fonts/GoogleSansFlex-VariableFont_ROND,opsz,slnt,wdth,wght SDF.asset
+Assets/Fonts/Fredoka-VariableFont_wdth,wght SDF.asset
+Assets/Fonts/DMSans-VariableFont_opsz,wght SDF.asset
+Assets/Fonts/Casanova Font Free SDF.asset
+Assets/Fonts/BodoniModa-VariableFont_opsz,wght SDF.asset
+Assets/Fonts/ArchivoBlack-Regular SDF.asset
+Assets/Fonts/ArchivoBlack-Regular SDF.asset
+Assets/Fonts/BodoniModa-VariableFont_opsz,wght SDF.asset
+Assets/Fonts/Casanova Font Free SDF.asset
+Assets/Fonts/DMSans-VariableFont_opsz,wght SDF.asset
+Assets/Fonts/Fredoka-VariableFont_wdth,wght SDF.asset
+Assets/Fonts/GoogleSansFlex-VariableFont_ROND,opsz,slnt,wdth,wght SDF.asset
+Assets/Fonts/OPTIRadiant-Bold SDF.asset
+Assets/Fonts/UnifrakturMaguntia-Regular SDF.asset
+Assets/Paige/Fonts/ZanyBold-Regular SDF.asset
+CoutureChronicles_Mac.zip
+CoutureChronicles_Web.zip
+CoutureChronicles_Web_1280x720/Build/CoutureChronicles_Web_1280x720.data.br
+CoutureChronicles_Web_1280x720/Build/CoutureChronicles_Web_1280x720.wasm.br
+Data/Plugins/lib_burst_generated.wasm
