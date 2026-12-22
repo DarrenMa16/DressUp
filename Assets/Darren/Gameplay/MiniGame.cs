@@ -9,6 +9,7 @@ public class MiniGame : MonoBehaviour
     [SerializeField] public ClosetManager closetManager;
     [SerializeField] public MoneyDisplay moneyDisplay;
     [SerializeField] public ShopManager shopManager;
+    [SerializeField] public TabButton tabButton;
     //[SerializeField] public SoundManager soundManager;
     [SerializeField] private List<ThemeData> themes = new List<ThemeData>();
     [SerializeField] private ScoreTierData tierData;
@@ -169,6 +170,11 @@ public class MiniGame : MonoBehaviour
         {
             PlayerWallet.SetRandomBudget(minBudget, maxBudget);
         }
+
+        //Reset UI so player's selected panel is not the one they last left off but the first one
+        //Update ClosetManager & TabManager
+        closetManager.currentTab = closetManager.startingTab;
+        closetManager.SetTab(ClothingType.Tops);
 
         //Reset Closet Manager's UI (Refresh)
         closetManager.RefreshUI();

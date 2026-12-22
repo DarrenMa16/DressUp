@@ -2,6 +2,7 @@
 using UnityEngine;
 using System.Collections;
 
+[RequireComponent(typeof(RectTransform), typeof(CanvasGroup))]
 public class TextAnim : MonoBehaviour
 {
     public float duration = 0.8f;
@@ -13,17 +14,25 @@ public class TextAnim : MonoBehaviour
 
     private Coroutine animationCoroutine;
 
+    private CanvasGroup canvasGroup;
+
+    void Awake()
+    {
+        canvasGroup = GetComponent<CanvasGroup>();
+        rectTransform = GetComponent<RectTransform>();
+    }
+
     void OnEnable()
     {
+        canvasGroup.alpha = 0f;
         StartCoroutine(Init());
     }
 
     IEnumerator Init()
     {
-        rectTransform = GetComponent<RectTransform>();
-
-        // Wait for Unity's UI layout to finish
+        //Wait 1 frame
         yield return null;
+        canvasGroup.alpha = 1f;
 
         Canvas.ForceUpdateCanvases();
 

@@ -20,16 +20,4 @@ public class DialogueSystem : MonoBehaviour
         instance = this;
         DontDestroyOnLoad(gameObject); // optional but recommended
     }
-
-
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }

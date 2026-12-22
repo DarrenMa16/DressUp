@@ -17,7 +17,7 @@ public class ClosetManager : MonoBehaviour
     [SerializeField] private GameObject closetMenu;
     [SerializeField] private ClosetSlot slotPrefab;
     [SerializeField] private Transform slotContainer;
-    [SerializeField] private ClothingType startingTab = ClothingType.Tops;
+    [SerializeField] public ClothingType startingTab = ClothingType.Tops;
 
     [Header("Scroll Rect")]
     [SerializeField] private ScrollRect scrollRect;
@@ -38,7 +38,7 @@ public class ClosetManager : MonoBehaviour
     // UI state
     private readonly List<ClosetSlot> slotPool = new List<ClosetSlot>();
     private readonly List<Clothing> visibleItems = new List<Clothing>();
-    private ClothingType currentTab;
+    public ClothingType currentTab;
 
     // Events
     public event Action<Clothing> OnItemPurchased;
