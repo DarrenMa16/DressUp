@@ -3,7 +3,27 @@ guid: 6e1c13a10e037440b8f459ae44294f1a
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: color 2
+    second: {fileID: 2100000, guid: a999cd4063aca44caaebea0c17adb3c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: platform
+    second: {fileID: 2100000, guid: 169da96b1118d4c1dab6f01da10a0cdf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shoe
+    second: {fileID: 2100000, guid: c2473d26393d44d3ba5dc88e4d946249, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: socks
+    second: {fileID: 2100000, guid: 6fff211b5100d42df8ecca04578edf4b, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
